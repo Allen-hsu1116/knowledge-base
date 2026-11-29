@@ -3,7 +3,7 @@ title: TradingAgents
 slug: TauricResearch-TradingAgents
 created: 2026-06-02
 updated: 2026-11-23
-stars: 123553
+stars: 124058
 language: Python
 license: Apache-2.0
 topics: [AI Agent, 多Agent交易, LLM, 金融預測]
@@ -11,7 +11,7 @@ topics: [AI Agent, 多Agent交易, LLM, 金融預測]
 
 # TradingAgents
 
-> 多 Agent 金融研究與決策評估框架：以分析師、多空研究員、交易員與風控團隊組成可追蹤的決策流程。不是保證獲利的策略，也不能直接等同於自動下單系統。
+> ⭐124k · 多 Agent 金融研究與決策評估框架：以分析師、多空研究員、交易員與風控團隊組成可追蹤的決策流程。不是保證獲利的策略，也不能直接等同於自動下單系統。
 
 ## 快速導航
 
@@ -136,6 +136,8 @@ tradingagents backtest NVDA,AAPL --start 2026-06-01 --end 2026-08-01 --every 7
 - [[financial-forecasting]]：注意 point-in-time 資料、前視偏誤與不同市場資料可用性。
 - [[AI-Agent]]：以不同角色、工具與狀態編排形成可追蹤流程。
 
+← [[agent-trading]] · [[financial-forecasting]] · [[AI-Agent]]
+
 ## 來源
 
 - [GitHub 專案](https://github.com/TauricResearch/TradingAgents)
@@ -149,8 +151,12 @@ tradingagents backtest NVDA,AAPL --start 2026-06-01 --end 2026-08-01 --every 7
 
 ---
 
-- **Stars**：123553（2026-11-23 查詢快照）
-- **License**：Apache-2.0
-- **初次收錄**：2026-06-02
-- **本次更新**：2026-11-23
-- **查核範圍**：官方 README、GitHub release 與上述實作；未執行框架、回測或券商串接。
+| 欄位 | 內容 |
+|---|---|
+| GitHub | https://github.com/TauricResearch/TradingAgents |
+| Stars | 124,058（2026-11-29 API 快照） |
+| License | Apache-2.0 |
+| Language | Python |
+| 收錄日期 | 2026-06-02 |
+| 最近更新 | 2026-11-23（v0.7.1 / main `9fa1196`） |
+| 查核範圍 | 官方 README、GitHub release 與上述實作；未執行框架、回測或券商串接 |
