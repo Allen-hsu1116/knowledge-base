@@ -2377,3 +2377,9 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 ## 2026-11-23 — update：TradingAgents
 
 更新 [[TauricResearch-TradingAgents]] 至 v0.7.1 release 與 main `9fa1196` 文件／實作快照；補充平行分析師、模型分層、SEC as-filed、持倉、HTML、記憶與網格決策評估；修正模擬交易所表述，標明非完整投組回測。保留舊 raw，新增日期快照；更新專案索引與 [[agent-trading]] 反向連結。未執行付費模型或交易。
+
+## [2026-11-29] lint | 全庫檢查
+
+- 修復 [[TauricResearch-TradingAgents]]：補 `> ⭐124k ·` 摘要、`←` 相關概念行、metadata footer 表格；Stars 依 GitHub API 更新為 124,058（frontmatter 與 projects.md 同步）。
+- 其餘檢查（斷連結、孤兒頁、tags、frontmatter、`$`、merge map、日期排序、未整理 raw）皆通過；待分類區為空。
+- 修改前備份：outputs/pre-lint-2026-11-29.tar.gz；稽核：outputs/lint-audit-2026-11-29.json。
