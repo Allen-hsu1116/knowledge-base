@@ -28,6 +28,9 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
 
 ## 各框架的做法
 
+- **OpenWorker** → Andrew Ng 團隊的本機優先 AI 同事桌面 App 與 Harness SDK，內建核准階梯、稽核與沙箱。
+  👉 詳見 [[andrewyng-openworker\|OpenWorker]]
+
 - [[google-research-paper-orchestra]] — 將研究想法與實驗紀錄轉成 LaTeX 論文稿的多 Agent 寫作流程。
 
 - [[kajisho5-ffmpeg-skill]] — 為 Coding Agent 提供本地 FFmpeg 編輯、機器可讀契約與產物驗證。

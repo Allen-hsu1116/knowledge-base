@@ -29,6 +29,9 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **OpenUI** → 以元件庫產生 prompt、串流 OpenUI Lang 漸進渲染的 Generative UI 框架。
+  👉 詳見 [[thesysdev-openui\|OpenUI]]
+
 - **Solid** → 以細粒度響應式更新真實 DOM 的宣告式 UI 函式庫。 詳見 [[solidjs-solid]]。
 
 - **jQuery** → 提供 DOM、事件與 AJAX 操作的 JavaScript 函式庫。 詳見 [[jquery-jquery]]。

@@ -2383,3 +2383,12 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - 修復 [[TauricResearch-TradingAgents]]：補 `> ⭐124k ·` 摘要、`←` 相關概念行、metadata footer 表格；Stars 依 GitHub API 更新為 124,058（frontmatter 與 projects.md 同步）。
 - 其餘檢查（斷連結、孤兒頁、tags、frontmatter、`$`、merge map、日期排序、未整理 raw）皆通過；待分類區為空。
 - 修改前備份：outputs/pre-lint-2026-11-29.tar.gz；稽核：outputs/lint-audit-2026-11-29.json。
+
+
+## 2026-12-05 — 每日 Trending 收錄
+
+- ingest [[andrewyng-openworker]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（AI-Agent、harness-engineering、sandbox、aisuite）、索引與 known-repos 已更新。
+- ingest [[thesysdev-openui]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（frontend-design、generative-AI、Token-Optimization、AG-UI）、索引與 known-repos 已更新。
+- ingest [[Infisical-infisical]]：🏗 基礎設施；README＋metadata、專案頁、概念 backlinks（prompt-security、self-hosted、open-source-business）、索引與 known-repos 已更新。
+- ingest [[bitcoin-bitcoin]]：🏗 基礎設施；README＋metadata、專案頁、概念 backlinks（self-hosted、privacy、open-source-business）、索引與 known-repos 已更新。
+- ingest [[Universidade-Livre-ciencia-da-computacao]]：📖 學習資源；README＋metadata、專案頁、概念 backlinks（self-education、OSSU）、索引與 known-repos 已更新。

@@ -28,6 +28,9 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **OpenUI** → 讓模型輸出結構化、可互動 UI 而非純文字的 Generative UI 標準。
+  👉 詳見 [[thesysdev-openui\|OpenUI]]
+
 - [[google-research-paper-orchestra]] — 將研究想法與實驗紀錄轉成 LaTeX 論文稿的多 Agent 寫作流程。
 
 - **Postiz** → 將 AI 文案與媒體能力接到社群排程工作流，自架需自備模型金鑰。詳見 [[gitroomhq-postiz-app]]。

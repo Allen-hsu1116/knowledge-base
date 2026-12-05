@@ -31,6 +31,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 
 ## 各框架的做法
 
+- **Bitcoin Core** → 自架全節點可避免錢包查詢洩漏給第三方服務。
+  👉 詳見 [[bitcoin-bitcoin\|Bitcoin Core]]
+
 - [[tailscale-tailcat]] — WireGuard 端對端加密、帶外交換位址；應用層仍須適當驗證。
 
 - [[anomalyco-hex]] — 跨平台本地語音聽寫工具，按住快捷鍵說話，再將文字貼入目前應用。

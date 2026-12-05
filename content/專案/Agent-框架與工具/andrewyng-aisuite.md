@@ -78,7 +78,7 @@ print(response.choices[0].message.content)
 
 ## 相關概念
 
-← [[LLM]] · [[Coding-Agent-CLI]]
+← [[LLM]] · [[Coding-Agent-CLI]] · [[andrewyng-openworker\|OpenWorker]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-06-14）；原欄位 2024-06-30 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
 

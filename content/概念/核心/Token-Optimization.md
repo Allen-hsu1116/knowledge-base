@@ -28,6 +28,9 @@ Token 優化不只是省錢——它直接影響回應品質。當 context 過�
 
 ## 各框架的做法
 
+- **OpenUI Lang** → 以精簡 UI 語言取代 JSON，官方基準約少 52% token。
+  👉 詳見 [[thesysdev-openui\|OpenUI]]
+
 - **billion-context** → [[ranxianglei-billion-context]] 以可還原的增量摘要減少活動上下文，並嘗試保留 prefix cache；官方節省率不應直接當成本地實測或通用保證。
 
 - **LZ4（界線比較）** → [[lz4-lz4]] 壓縮的是儲存與傳輸位元組；解壓後文字不變，不等於減少模型輸入 token，不能直接推算 API 費用節省。

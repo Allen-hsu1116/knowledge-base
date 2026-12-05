@@ -31,6 +31,11 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **Infisical** → 可 Docker 自架的 secrets／PKI／PAM／Agent 存取平台。
+  👉 詳見 [[Infisical-infisical\|Infisical]]
+- **Bitcoin Core** → 自行運行比特幣全節點，獨立驗證區塊與交易。
+  👉 詳見 [[bitcoin-bitcoin\|Bitcoin Core]]
+
 - **Appwrite** → 整合認證、資料庫、儲存與 MCP 的應用後端平台。 詳見 [[appwrite-appwrite]]。
 
 - [[getarcaneapp-arcane]] — 以 Web UI 管理 Docker、Compose 與遠端主機的自架管理平台。

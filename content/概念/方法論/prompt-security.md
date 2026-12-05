@@ -29,6 +29,9 @@ Prompt Security（Prompt 安全）是研究如何保護 LLM 和 AI Agent 免受�
 
 ## 各框架的做法
 
+- **Infisical Agent Vault** → 代理在網路邊界注入真實憑證，被 prompt injection 的 Agent 無秘密可洩漏。
+  👉 詳見 [[Infisical-infisical\|Infisical]]
+
 - [[NVIDIA-SkillEvaluator]] — NVIDIA 的分層技能評估框架，區分靜態品質、語意重疊與實際 Agent 成效。
 
 - **iFixAi** → 將 prompt injection、越權及破壞性操作納入業務政策稽核；評測不能取代執行期沙箱和權限強制。詳見 [[ifixai-ai-iFixAi]]。

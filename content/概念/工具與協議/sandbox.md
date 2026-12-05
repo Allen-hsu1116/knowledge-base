@@ -29,6 +29,9 @@ AI Agent 需要沙箱的原因包括：程式碼生成不可控（AI 產生的�
 
 ## 各框架的做法
 
+- **OpenWorker** → 每個 Agent 一個 OpenShell 容器，金鑰與 connectors 留在牆外；macOS／Windows 另有平台沙箱。
+  👉 詳見 [[andrewyng-openworker\|OpenWorker]]
+
 - **OpenBot（CopilotKit）** → AG-UI 接入與政策 gateway，預設使用者容器和選用 Bot 隔離需分清。見 [[CopilotKit-OpenBot]]。
 - **OpenMausBot** → 本機 CLI Agent 搭配核准卡、雲端／Local VM／宿主操作；宿主權限不是 VM 隔離。見 [[milind-soni-OpenMausBot]]。
 

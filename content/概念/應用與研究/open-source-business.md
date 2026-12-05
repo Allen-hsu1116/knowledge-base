@@ -31,6 +31,11 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **Infisical** → MIT 主體 + `ee/` 企業授權的 open-core 模式。
+  👉 詳見 [[Infisical-infisical\|Infisical]]
+- **Bitcoin Core** → 無單一公司主導、以社群審查驅動的長壽開源專案。
+  👉 詳見 [[bitcoin-bitcoin\|Bitcoin Core]]
+
 - **n8n** → 開源工作流自動化，社群版免費，企業版提供 SSO 和進階功能
   👉 詳見 [[n8n-io-n8n|n8n]]
 - **Plane** → 開源專案管理，自架免費，雲端版訂閱制

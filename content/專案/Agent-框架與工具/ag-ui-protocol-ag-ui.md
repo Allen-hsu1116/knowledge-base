@@ -74,7 +74,7 @@ README 的支援表包含「In Progress」項目，不能將整份清單解讀�
 
 ## 相關概念
 
-← [[AI-Agent]] · [[MCP]]
+← [[AI-Agent]] · [[MCP]] · [[thesysdev-openui\|OpenUI]]
 
 ## 來源
 

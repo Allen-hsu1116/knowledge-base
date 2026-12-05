@@ -17,6 +17,8 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[andrewyng-openworker\|OpenWorker]] | ⭐20,416 | Andrew Ng 團隊本機優先 AI 同事桌面 App＋Harness SDK，核准階梯、稽核與 OpenShell 沙箱。 | 2026-12-05 |
+| [[thesysdev-openui\|OpenUI]] | ⭐17,193 | Generative UI 開放標準：元件庫產生 prompt、串流 OpenUI Lang 漸進渲染，支援 AG-UI。 | 2026-12-05 |
 | [[Tracer-Cloud-opensre\|OpenSRE]] | ⭐13,125 | 以工具呼叫調查 CI/CD 失敗原因並提出可審查修補的 Agent。 | 2026-11-20 |
 | [[google-research-paper-orchestra\|PaperOrchestra]] | ⭐1,522 | 將研究想法與實驗紀錄轉成 LaTeX 論文稿的多 Agent 寫作流程。 | 2026-11-17 |
 | [[ag-ui-protocol-ag-ui\|AG-UI]] | ⭐17,371 | Agent 與前端互動的事件協議、串流及共享狀態；與 MCP 互補。 | 2026-11-15 |
@@ -382,6 +384,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Universidade-Livre-ciencia-da-computacao\|Universidade Livre CC]] | ⭐21,312 | 巴西葡語免費自學資工課綱，7 階段含 AI 與深度學習；非 LLM 框架。 | 2026-12-05 |
 | [[TheAlgorithms-Java\|The Algorithms — Java]] | ⭐67,024 | 以 Java 實作演算法的教學資料庫；不是 LLM 框架。 | 2026-11-12 |
 | [[anthropics-claude-quickstarts\|Claude Quickstarts]] | ⭐19,424 | Anthropic 官方 Claude 應用起始專案，涵蓋桌面／瀏覽器操作、長任務與 Managed Agents。 | 2026-11-09 |
 | [[karpathy-nanochat\|nanochat]] | ⭐59,891 | 以精簡實驗程式串起 tokenizer、預訓練、微調、評估與對話推論的 LLM 訓練專案。 | 2026-11-03 |
@@ -620,6 +623,8 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Infisical-infisical\|Infisical]] | ⭐31,359 | 開源 secrets／PKI／KMS／PAM 平台，Agent Vault 代理注入憑證防 prompt injection 外洩。 | 2026-12-05 |
+| [[bitcoin-bitcoin\|Bitcoin Core]] | ⭐91,030 | 比特幣參考實作全節點，完整驗證區塊與交易；非 LLM 專用工具。 | 2026-12-05 |
 | [[nginx-nginx\|NGINX]] | ⭐32,335 | 提供 Web、反向代理、負載平衡與快取的基礎設施，非 LLM 專用工具。 | 2026-11-20 |
 | [[solidjs-solid\|Solid]] | ⭐36,584 | 以細粒度響應式更新真實 DOM 的宣告式 UI 函式庫。 | 2026-11-19 |
 | [[appwrite-appwrite\|Appwrite]] | ⭐58,227 | 整合認證、資料庫、儲存與 MCP 的應用後端平台。 | 2026-11-19 |

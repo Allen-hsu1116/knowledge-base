@@ -63,7 +63,7 @@ OSSU（Open Source Society University）電腦科學課程是一個完整的自�
 ## 相關概念
 
 
-← [[self-education]] · [[freeCodeCamp-freeCodeCamp]] · [[codecrafters-io-build-your-own-x]]
+← [[self-education]] · [[freeCodeCamp-freeCodeCamp]] · [[codecrafters-io-build-your-own-x]] · [[Universidade-Livre-ciencia-da-computacao\|Universidade Livre CC]]
 
 ## 來源
 
