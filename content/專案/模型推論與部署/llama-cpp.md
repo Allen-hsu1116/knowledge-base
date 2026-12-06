@@ -76,7 +76,7 @@ llama.cpp 是本地 LLM 推理的基礎設施。它的價值在於讓任何人�
 
 ## 相關概念
 
-← [[llm-internals]] · [[LLM]] · [[Token-Optimization]]
+← [[llm-internals]] · [[LLM]] · [[Token-Optimization]] · [[Niko1221-Strata]]
 
 ## 來源
 

@@ -70,7 +70,7 @@ uv pip install "freetoken[accel]"
 
 ## 相關概念
 
-← [[模型推論與部署]] · [[embedded-AI]]
+← [[模型推論與部署]] · [[embedded-AI]] · [[Niko1221-Strata]]
 
 ## 來源
 

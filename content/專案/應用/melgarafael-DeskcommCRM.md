@@ -84,7 +84,7 @@ bash hostgator-setup-kit/install.sh
 
 ## 相關概念
 
-← [[AI-Agent]] · [[self-hosted]]
+← [[AI-Agent]] · [[self-hosted]] · [[ArnasDon-wacrm]]
 
 ## 來源
 

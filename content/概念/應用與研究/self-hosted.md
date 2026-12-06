@@ -149,6 +149,10 @@ language: zh-TW
   👉 詳見 [[debpalash-VoiceStudio\|VoiceStudio]]
 - **portless** → 本機管理 reverse proxy、可信 CA 與具名開發路由
   👉 詳見 [[vercel-labs-portless\|portless]]
+- **Strata** → 免帳號在自己電腦跑大型 MoE 模型，提供 OpenAI／Anthropic 相容 API 給 Coding Agent。
+  👉 詳見 [[Niko1221-Strata]]
+- **wacrm** → fork 後自架的 WhatsApp CRM 模板，資料放自己的 Supabase；WhatsApp 仍走 Meta 官方 Cloud API。
+  👉 詳見 [[ArnasDon-wacrm]]
 
 ## 相關概念
 

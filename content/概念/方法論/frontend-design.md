@@ -64,6 +64,8 @@ language: zh-TW
   👉 詳見 [[penpot-penpot]]
 - **Awesome DESIGN.md** → 73 個知名網站的 DESIGN.md 設計系統文件，AI agent 直接讀取生成一致 UI
   👉 詳見 [[VoltAgent-awesome-design-md]]
+- **Figma MCP Server Guide** → 以 get_design_context／get_variable_defs／Code Connect 讓 Agent 依設計系統還原設計稿。
+  👉 詳見 [[figma-mcp-server-guide]]
 
 ## 相關概念
 

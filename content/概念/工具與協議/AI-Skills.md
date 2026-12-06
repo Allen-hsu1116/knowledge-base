@@ -136,6 +136,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 
 - [[mvanhorn-last30days-skill|last30days]]：以 Agent skill 整合跨平台近期議題研究。
 - [[Graphify-Labs-graphify|Graphify]]：以技能介面建立與查詢專案知識圖譜。
+- **Figma 官方外掛** → 把 MCP 設定、約 18 個 Figma Skills 與規則打包成 Claude Code／Cursor plugin 與 Gemini extension。
+  👉 詳見 [[figma-mcp-server-guide]]
 
 ## 相關概念
 

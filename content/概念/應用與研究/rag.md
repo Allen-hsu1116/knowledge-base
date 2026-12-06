@@ -70,6 +70,8 @@ RAG 可緩解 LLM 的三類限制：**知識截止日**、**幻覺問題**與**�
   👉 詳見 [[langgenius-dify]]
 - **Open WebUI** → LLM + AI Agent + RAG + 向量資料庫，自架平台
   👉 詳見 [[open-webui-open-webui]]
+- **wacrm** → CRM 內的 AI 回覆以自家 FAQ／政策文件為知識庫，Postgres 全文與 pgvector 語意檢索混合。
+  👉 詳見 [[ArnasDon-wacrm]]
 
 ## 相關概念
 

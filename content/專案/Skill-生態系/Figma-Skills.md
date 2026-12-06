@@ -77,7 +77,7 @@ Skills 會根據觸發條件自動載入。當使用者提到 Figma 相關操作
 ## 相關概念
 
 
-← [[openai-skills]] · [[AI-Skills]] · [[AI-Skills]] · [[frontend-design]] · [[frontend-design]]
+← [[openai-skills]] · [[AI-Skills]] · [[AI-Skills]] · [[frontend-design]] · [[frontend-design]] · [[figma-mcp-server-guide]]
 
 ## 來源
 

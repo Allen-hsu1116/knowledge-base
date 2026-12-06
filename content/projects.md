@@ -240,6 +240,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Niko1221-Strata\|Strata]] | ⭐52,003 | GPU／RAM／SSD 分工與 MTP 推測解碼，讓大型 MoE 在消費級電腦本機執行，附桌面 App 與相容 API。 | 2026-12-06 |
 | [[openvinotoolkit-openvino\|OpenVINO]] | ⭐11,327 | 用於模型最佳化與跨 CPU、Intel GPU／NPU 推論部署的工具套件。 | 2026-11-19 |
 | [[ggml-org-ggml\|ggml]] | ⭐15,908 | 低依賴、可攜的 C/C++ 張量運算函式庫，提供量化與多硬體後端。 | 2026-11-16 |
 | [[ashhart-TensorFold\|TensorFold]] | ⭐1,939 | 以 Zig binary 在 Apple Silicon／NVIDIA GPU 執行原生語言模型推論與 API serving。 | 2026-11-13 |
@@ -443,6 +444,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[ArnasDon-wacrm\|wacrm]] | ⭐3,272 | 自架 WhatsApp CRM 模板：共享收件匣、銷售管線、群發、BYOK AI 回覆＋RAG 與唯讀預設 MCP。 | 2026-12-06 |
 | [[DeanChensj-jiangshan-map\|江山時序（jiangshan-map）]] | ⭐6,724 | 具時間軸、古地名查詢及 MCP／Agent 接口的互動歷史地圖。 | 2026-11-17 |
 | [[we-promise-sure\|Sure]] | ⭐11,958 | 自架個人財務管理、可選 AI 助理與 LLM agent 存取。 | 2026-11-11 |
 | [[homeassistant-ai-ha-mcp\|HA-MCP]] | ⭐5,975 | Home Assistant MCP server，裝置控制、自動化、儀表板與安全政策。 | 2026-11-10 |
@@ -540,6 +542,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[figma-mcp-server-guide\|Figma MCP Server Guide]] | ⭐2,396 | Figma 官方 MCP 接入指南與多平台外掛，含設計轉程式碼／寫回畫布 Skills。 | 2026-12-06 |
 | [[mjmirza-app-store-compliance\|App Store Compliance Playbook]] | ⭐1,842 | 將行動應用上架規範整理為 playbook、掃描 guard 與 Coding Agent hooks。 | 2026-11-20 |
 | [[kajisho5-ffmpeg-skill\|ffmpeg-skill]] | ⭐6,732 | 為 Coding Agent 提供本地 FFmpeg 編輯、機器可讀契約與產物驗證。 | 2026-11-17 |
 | [[google-labs-code-stitch-skills\|Stitch Design Skills]] | ⭐9,301 | 把 Google Stitch 的設計、前端建置與設計系統操作封裝成 Agent Skills。 | 2026-11-16 |

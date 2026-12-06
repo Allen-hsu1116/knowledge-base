@@ -129,6 +129,10 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
 
 - **VoiceStudio** → 透過 MCP 將本地語音合成與轉錄能力提供給 Agent 客戶端
   👉 詳見 [[debpalash-VoiceStudio\|VoiceStudio]]
+- **wacrm-mcp** → 業務系統型 MCP：包裝公開 REST API，預設唯讀，寫入與群發需分別 opt-in 並明確 confirm。
+  👉 詳見 [[ArnasDon-wacrm]]
+- **Figma MCP server** → 官方遠端 Streamable HTTP server，提供設計脈絡、變數、截圖工具，並可寫回 Figma 畫布。
+  👉 詳見 [[figma-mcp-server-guide]]
 
 ## 相關概念
 
