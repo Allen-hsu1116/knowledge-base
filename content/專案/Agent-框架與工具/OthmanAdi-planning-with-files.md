@@ -2,7 +2,7 @@
 title: Planning with Files
 slug: OthmanAdi-planning-with-files
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-07
 stars: 24.7k
 language: Python
 topics: ["agent-skills", "claude-code", "context-engineering", "planning", "multi-agent", "codex"]
@@ -79,7 +79,7 @@ Planning with Files 專注於「規劃狀態持久化」這個特定場景，與
 ## 相關概念
 
 
-← [[AI-Skills]] · [[context-engineering-basics]]
+← [[AI-Skills]] · [[context-engineering-basics]] · [[RinDig-icm-architect]]
 
 ## 來源
 

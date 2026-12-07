@@ -2,7 +2,7 @@
 title: DeepSeek Harness
 slug: deepseek-ai-deepseek-harness
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-12-07
 stars: 190755
 language: zh-TW
 topics: [AI-Agent, Harness-Engineering, Coding-Agent-CLI, Plugin-Architecture, Cordis, TypeScript]
@@ -82,12 +82,13 @@ dsh --profile web --dump-config
 | [[anthropics-claude-code\|Claude Code]] | 終端 Coding Agent | CLAUDE.md、Skills、Plugins、MCP | 終端與 IDE 工作流 | Anthropic 生態與 Git 工作流整合 |
 | [[aaif-goose-goose\|Goose]] | 通用本地 Agent | MCP、ACP、Extensions | Desktop + CLI + API | 使用多模型與既有 MCP 工具 |
 | [[anomalyco-opencode\|OpenCode]] | 開源 Coding Agent | Provider、MCP、子 Agent | CLI 與多介面 | 多模型 Coding Agent 與平行工作 |
+| [[ccch1mneyyy-dsh-Go\|DSH Go]] | 社群手機客戶端 | 原生插件介面 SDK | Android 本機引擎 + 遙控電腦 | 在手機上跑或遙控 DSH |
 
 DeepSeek Harness 的差異不只在於提供另一個 Agent UI，而是把產品本身拆成可逆、可疊加、可作用域化的插件圖。若需求是「直接使用成熟 Coding Agent」，Codex 或 Claude Code 的上手路徑較短；若需求是研究或打造自己的 Agent runtime、替換執行層、加入新事件策略或建立多種產品組裝，DeepSeek Harness 的架構彈性更有吸引力。
 
 ## 相關概念
 
-← [[harness-engineering]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[MCP]] · [[prompt-security]]
+← [[harness-engineering]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[MCP]] · [[prompt-security]] · [[ccch1mneyyy-dsh-Go]]
 
 ## 來源
 

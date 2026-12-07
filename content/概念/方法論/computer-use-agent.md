@@ -2,7 +2,7 @@
 title: Computer Use Agent
 slug: computer-use-agent
 created: 2026-05-18
-updated: 2026-11-09
+updated: 2026-12-07
 language: zh-TW
 ---
 
@@ -28,6 +28,8 @@ Computer Use Agent（CUA）是 AI Agent 的進階形態，能直接操控圖形�
 - **錯誤恢復** — 偵測操作失敗（彈窗、載入錯誤）並自動調整策略
 
 ## 各框架的做法
+
+- **DSH Go** → DeepSeek Harness 的 Android 客戶端，開啟無障礙權限後讓本機引擎讀螢幕、點按與輸入，三檔確認並保留敏感操作保護。詳見 [[ccch1mneyyy-dsh-Go]]。
 
 - [[anthropics-claude-quickstarts]] — Anthropic 官方 Claude 應用起始專案，涵蓋桌面／瀏覽器操作、長任務與 Managed Agents。
 

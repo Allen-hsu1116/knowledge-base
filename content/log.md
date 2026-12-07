@@ -2399,3 +2399,11 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[Niko1221-Strata]]：🧠 模型推論與部署；README＋HOW_IT_WORKS＋metadata、專案頁、概念 backlinks（模型推論與部署、self-hosted、llama-cpp、FreeToken）、索引與 known-repos 已更新。
 - ingest [[ArnasDon-wacrm]]：📊 應用；README＋MCP 文件＋metadata、專案頁、概念 backlinks（self-hosted、MCP、rag、DeskcommCRM）、索引與 known-repos 已更新。
 - ingest [[figma-mcp-server-guide]]：🛠 Skill 生態系；README＋metadata、專案頁、概念 backlinks（MCP、AI-Skills、frontend-design、Figma-Skills）、索引與 known-repos 已更新。
+
+
+## 2026-12-07 — 每日 Trending 收錄
+
+- ingest [[ccch1mneyyy-dsh-Go]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（deepseek-ai-deepseek-harness、computer-use-agent）、索引與 known-repos 已更新。
+- ingest [[BitterSecurity-Decepticon]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（pentesting、usestrix-strix、vxcontrol-pentagi）、索引與 known-repos 已更新。
+- ingest [[RinDig-icm-architect]]：🛠 Skill 生態系；README＋metadata、專案頁、概念 backlinks（AI-Skills、context-engineering-basics、OthmanAdi-planning-with-files）、索引與 known-repos 已更新。
+- ingest [[jesdga95-basalt]]：🧠 模型推論與部署；README＋metadata、專案頁、概念 backlinks（模型推論與部署、Niko1221-Strata）、索引與 known-repos 已更新。

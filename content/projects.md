@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 # 專案索引
@@ -17,6 +17,8 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[ccch1mneyyy-dsh-Go\|DSH Go]] | ⭐39,616 | DeepSeek Harness 社群手機 App：Android 內建 Linux 本機跑 DSH、遙控電腦、手機操控與插件介面。 | 2026-12-07 |
+| [[BitterSecurity-Decepticon\|Decepticon]] | ⭐7,826 | 自主紅隊 Agent：16 專家 Agent 在隔離 Kali 沙箱跑完整攻擊鏈，XBOW 98%，可經 MCP 接入。 | 2026-12-07 |
 | [[andrewyng-openworker\|OpenWorker]] | ⭐20,416 | Andrew Ng 團隊本機優先 AI 同事桌面 App＋Harness SDK，核准階梯、稽核與 OpenShell 沙箱。 | 2026-12-05 |
 | [[thesysdev-openui\|OpenUI]] | ⭐17,193 | Generative UI 開放標準：元件庫產生 prompt、串流 OpenUI Lang 漸進渲染，支援 AG-UI。 | 2026-12-05 |
 | [[Tracer-Cloud-opensre\|OpenSRE]] | ⭐13,125 | 以工具呼叫調查 CI/CD 失敗原因並提出可審查修補的 Agent。 | 2026-11-20 |
@@ -240,6 +242,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[jesdga95-basalt\|Basalt]] | ⭐3,414 | Fork 自 Strata 的 Blackwell 專屬本地推論引擎：experts 放 RAM、多 GPU、推測解碼、OpenAI／Anthropic API。 | 2026-12-07 |
 | [[Niko1221-Strata\|Strata]] | ⭐52,003 | GPU／RAM／SSD 分工與 MTP 推測解碼，讓大型 MoE 在消費級電腦本機執行，附桌面 App 與相容 API。 | 2026-12-06 |
 | [[openvinotoolkit-openvino\|OpenVINO]] | ⭐11,327 | 用於模型最佳化與跨 CPU、Intel GPU／NPU 推論部署的工具套件。 | 2026-11-19 |
 | [[ggml-org-ggml\|ggml]] | ⭐15,908 | 低依賴、可攜的 C/C++ 張量運算函式庫，提供量化與多硬體後端。 | 2026-11-16 |
@@ -542,6 +545,7 @@ updated: 2026-11-20
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[RinDig-icm-architect\|icm-architect]] | ⭐7,318 | 以 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區，或重構既有 repo／筆記庫。 | 2026-12-07 |
 | [[figma-mcp-server-guide\|Figma MCP Server Guide]] | ⭐2,396 | Figma 官方 MCP 接入指南與多平台外掛，含設計轉程式碼／寫回畫布 Skills。 | 2026-12-06 |
 | [[mjmirza-app-store-compliance\|App Store Compliance Playbook]] | ⭐1,842 | 將行動應用上架規範整理為 playbook、掃描 guard 與 Coding Agent hooks。 | 2026-11-20 |
 | [[kajisho5-ffmpeg-skill\|ffmpeg-skill]] | ⭐6,732 | 為 Coding Agent 提供本地 FFmpeg 編輯、機器可讀契約與產物驗證。 | 2026-11-17 |

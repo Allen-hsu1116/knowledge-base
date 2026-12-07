@@ -2,7 +2,7 @@
 title: "Strata"
 slug: Niko1221-Strata
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 stars: 52003
 language: zh-TW
 topics: ["模型推論與部署", "llama-cpp", "MoE", "self-hosted", "Token-Optimization"]
@@ -71,10 +71,11 @@ Windows 用 PowerShell：`irm -TimeoutSec 120 https://github.com/Niko1221/Strata
 | [[FlashML-org-FreeToken\|FreeToken]] | CPU／GPU 協同的大型 MoE 引擎 | 方向相近；Strata 另有完整桌面 App、終端機監看與工具串接 |
 | [[FareedKhan-dev-kimi-k3-in-c\|kimi-k3-in-c]] | C99 + 磁碟串流的研究型引擎 | 研究導向、低常駐記憶體；Strata 偏產品化 |
 | [[vLLM]] | 資料中心高吞吐 serving | vLLM 針對多 GPU 伺服器；Strata 針對單機個人電腦 |
+| [[jesdga95-basalt\|Basalt]] | Fork 自 Strata 的 Blackwell 專屬引擎 | Basalt 鎖定 RTX 50／DGX Spark 與 NVFP4；Strata 硬體更廣並附桌面 App |
 
 ## 相關概念
 
-← [[模型推論與部署]] · [[llama-cpp]] · [[self-hosted]] · [[Token-Optimization]] · [[Coding-Agent-CLI]]
+← [[模型推論與部署]] · [[llama-cpp]] · [[self-hosted]] · [[Token-Optimization]] · [[Coding-Agent-CLI]] · [[jesdga95-basalt]]
 
 ## 來源
 

@@ -2,7 +2,7 @@
 title: PentAGI
 slug: vxcontrol-pentagi
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2026-12-07
 stars: 19.4k
 language: Go
 topics: ["ai-agents", "ai-security-tool", "autonomous-agents", "penetration-testing", "multi-agent-system", "security-automation", "self-hosted"]
@@ -78,7 +78,7 @@ PentAGI 與 [[pentesting|滲透測試]] 概念直接相關，代表了 AI Agent 
 ## 相關概念
 
 
-← [[pentesting]] · [[AI-Agent]]
+← [[pentesting]] · [[AI-Agent]] · [[BitterSecurity-Decepticon]]
 
 ## 來源
 

@@ -2,7 +2,7 @@
 title: AI Skills
 slug: AI-Skills
 created: 2026-06-07
-updated: 2026-11-20
+updated: 2026-12-07
 language: zh-TW
 ---
 
@@ -27,6 +27,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 - **與 MCP 互補**：Skills 定義「做什麼」，MCP 定義「怎麼連」，兩者共同構成 Agent 的能力邊界
 
 ## 各框架的做法
+
+- [[RinDig-icm-architect]] — 依 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區（sequence／shelf／catalog），以 walk test 驗收，跨 Agent 可攜。
 
 - [[DeanChensj-jiangshan-map]] — 具時間軸、古地名查詢及 MCP／Agent 接口的互動歷史地圖。
 
