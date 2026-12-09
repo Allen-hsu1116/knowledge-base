@@ -630,6 +630,11 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[prettier-prettier\|Prettier]] | ⭐52,673 | 主觀式多語言程式碼格式化器，可作 Agent 編輯後的確定性格式步驟；非 LLM。 | 2026-12-09 |
+| [[helm-helm\|Helm]] | ⭐30,730 | Kubernetes 套件管理器，Chart 模板化部署、升級與回滾；非 LLM。 | 2026-12-09 |
+| [[goharbor-harbor\|Harbor]] | ⭐30,038 | CNCF 自架 OCI 映像倉庫，RBAC、弱點掃描、簽章與跨倉庫同步。 | 2026-12-09 |
+| [[grafana-loki\|Grafana Loki]] | ⭐29,526 | 只索引 label 的日誌聚合系統，與 Prometheus 共用 label 模型；AGPL。 | 2026-12-09 |
+| [[rancher-rancher\|Rancher]] | ⭐26,216 | 多叢集 Kubernetes 管理平台，集中認證、RBAC 與應用市集。 | 2026-12-09 |
 | [[Infisical-infisical\|Infisical]] | ⭐31,359 | 開源 secrets／PKI／KMS／PAM 平台，Agent Vault 代理注入憑證防 prompt injection 外洩。 | 2026-12-05 |
 | [[bitcoin-bitcoin\|Bitcoin Core]] | ⭐91,030 | 比特幣參考實作全節點，完整驗證區塊與交易；非 LLM 專用工具。 | 2026-12-05 |
 | [[nginx-nginx\|NGINX]] | ⭐32,335 | 提供 Web、反向代理、負載平衡與快取的基礎設施，非 LLM 專用工具。 | 2026-11-20 |

@@ -180,6 +180,8 @@ CLI 模式的核心優勢在於可組合性和自動化。透過 Agent Routing�
 
 - [[zed-industries-zed]] — 以 Rust 打造的多人協作編輯器，整合原生 Agent、ACP 外部 Agent 與終端工作流程。
 
+- [[prettier-prettier]] — 確定性程式碼格式化器，常作為 Agent 編輯後 hook 的格式收尾步驟。
+
 ## 來源
 
 - raw/2026-10-12-lidge-jun-opencodex.md

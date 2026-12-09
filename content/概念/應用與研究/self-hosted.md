@@ -171,6 +171,10 @@ language: zh-TW
 - [[f-prompts.chat\|prompts.chat]] — 可自行部署的開源 Prompt 資料庫
 
 - [[prometheus-prometheus]] — 以多維時間序列、PromQL 與 HTTP 拉取模型進行系統監控。
+- [[helm-helm]] — Kubernetes 套件管理器，用 Chart 安裝、升級與回滾自架服務。
+- [[goharbor-harbor]] — 自架 OCI 映像倉庫，含 RBAC、弱點掃描與跨倉庫同步。
+- [[grafana-loki]] — 只索引 label 的自架日誌聚合系統。
+- [[rancher-rancher]] — 多叢集 Kubernetes 管理平台。
 
 - [[rails-rails]] — 以 MVC 組織資料庫驅動 Web 應用的 Ruby 全端框架。
 

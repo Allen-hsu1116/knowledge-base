@@ -62,6 +62,7 @@ language: zh-TW
 - [[LLM]] — LLM 應用帶來新的觀測需求
 
 - [[prometheus-prometheus]] — 以多維時間序列、PromQL 與 HTTP 拉取模型進行系統監控。
+- [[grafana-loki]] — 「日誌版 Prometheus」，以 label 索引日誌串流，與指標共用 label 模型。
 
 ## 來源
 
