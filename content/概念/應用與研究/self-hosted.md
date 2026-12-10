@@ -177,6 +177,8 @@ language: zh-TW
 - [[rancher-rancher]] — 多叢集 Kubernetes 管理平台。
 
 - [[rails-rails]] — 以 MVC 組織資料庫驅動 Web 應用的 Ruby 全端框架。
+- [[langbot-app-LangBot]] — 自架多平台 IM AI 機器人，一行安裝或 Docker Compose。
+- [[PurpleDoubleD-locally-uncensored]] — 免 Docker 的一站式本地 AI 桌面 App（聊天／生圖影片／Coding Agent）。
 
 ## 來源
 

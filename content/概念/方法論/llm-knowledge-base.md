@@ -82,6 +82,7 @@ LLM 知識庫系統是一種知識管理方法論，核心觀念是讓 LLM 當�
 - [[AI-Agent]] — AI 工作流整體趨勢
 - [[llm-knowledge-base]] — 視覺壓縮記憶（用圖片壓縮軌跡，ACL 2026）
 - [[ConardLi-garden-skills]] — 以有限輪次與來源感知回答封裝本地知識檢索流程
+- [[hindsightai-hindsight]] — 「會學習」的 Agent 記憶：事實／經驗／觀察／心智模型，retain／recall／reflect 三操作。
 
 ## 來源
 

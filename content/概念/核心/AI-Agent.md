@@ -239,6 +239,8 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
 - [[radixark-miles\|Miles]] — 透過 Agent 環境連接器與可驗證 rollout 訓練 coding、computer-use 等多輪 Agent
 
 - [[zed-industries-zed]] — 以 Rust 打造的多人協作編輯器，整合原生 Agent、ACP 外部 Agent 與終端工作流程。
+- [[langbot-app-LangBot]] — 多平台 IM Agent 機器人平台，Discord／Telegram／微信等一套程式碼部署，含工作流與 MCP。
+- [[ethanplusai-sellbird]] — 跑在 Claude／Codex 訂閱上的外展業務 Agent，預設每封信人工核准。
 
 ## 來源
 - 知識庫內 Agent 相關原始資料與專案頁面

@@ -150,6 +150,8 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
 - [[f-prompts.chat\|prompts.chat]] — 以 MCP 暴露 Prompt 搜尋與讀取能力
 
 - [[zed-industries-zed]] — 以 Rust 打造的多人協作編輯器，整合原生 Agent、ACP 外部 Agent 與終端工作流程。
+- [[hindsightai-hindsight]] — 每個記憶庫內建 MCP 端點，把 retain／recall／reflect 暴露為工具。
+- [[langbot-app-LangBot]] — IM 機器人平台，插件系統支援 MCP 工具。
 
 ## 來源
 - MCP 官方規範與相關原始資料

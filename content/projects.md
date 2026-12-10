@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[langbot-app-LangBot\|LangBot]] | ⭐20,622 | 生產級多平台 IM Agent 機器人：13+ 聊天平台、RAG、視覺化工作流、插件與 MCP，可外接 Dify／n8n。 | 2026-12-10 |
 | [[ccch1mneyyy-dsh-Go\|DSH Go]] | ⭐39,616 | DeepSeek Harness 社群手機 App：Android 內建 Linux 本機跑 DSH、遙控電腦、手機操控與插件介面。 | 2026-12-07 |
 | [[BitterSecurity-Decepticon\|Decepticon]] | ⭐7,826 | 自主紅隊 Agent：16 專家 Agent 在隔離 Kali 沙箱跑完整攻擊鏈，XBOW 98%，可經 MCP 接入。 | 2026-12-07 |
 | [[andrewyng-openworker\|OpenWorker]] | ⭐20,416 | Andrew Ng 團隊本機優先 AI 同事桌面 App＋Harness SDK，核准階梯、稽核與 OpenShell 沙箱。 | 2026-12-05 |
@@ -187,6 +188,7 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[hindsightai-hindsight\|Hindsight]] | ⭐68,360 | 會學習的 Agent 記憶：事實／經驗／觀察／心智模型，retain／recall／reflect，LongMemEval SOTA，內建 MCP。 | 2026-12-10 |
 | [[toeverything-AFFiNE\|AFFiNE]] | ⭐75,172 | 整合文件、無邊畫布與 AI 的 local-first 知識工作空間。 | 2026-11-20 |
 | [[garrytan-gbrain\|GBrain]] | ⭐32,152 | 可溯源、可修正的跨 Agent 記憶，keyless 檢索、合成與 MCP。 | 2026-11-10 |
 | [[NVIDIA-auto-ontology\|Auto Ontology]] | ⭐7,338 | 企業語義本體、人工認證、SQL 溯源、MCP 可回答性檢查 | 2026-11-06 |
@@ -242,6 +244,7 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[PurpleDoubleD-locally-uncensored\|Locally Uncensored]] | ⭐6,339 | 一站式本地 AI 桌面 App：聊天、ComfyUI 生圖影片、Coding Agent、MCP Agent 與語音，免 Docker。 | 2026-12-10 |
 | [[jesdga95-basalt\|Basalt]] | ⭐3,414 | Fork 自 Strata 的 Blackwell 專屬本地推論引擎：experts 放 RAM、多 GPU、推測解碼、OpenAI／Anthropic API。 | 2026-12-07 |
 | [[Niko1221-Strata\|Strata]] | ⭐52,003 | GPU／RAM／SSD 分工與 MTP 推測解碼，讓大型 MoE 在消費級電腦本機執行，附桌面 App 與相容 API。 | 2026-12-06 |
 | [[openvinotoolkit-openvino\|OpenVINO]] | ⭐11,327 | 用於模型最佳化與跨 CPU、Intel GPU／NPU 推論部署的工具套件。 | 2026-11-19 |
@@ -388,6 +391,7 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[XiaomingX-ai-money-maker-handbook\|AI 副業賺錢手冊]] | ⭐9,710 | 簡中 AI 副業點子與新創基本功文章合集；非 LLM 工具。 | 2026-12-10 |
 | [[Universidade-Livre-ciencia-da-computacao\|Universidade Livre CC]] | ⭐21,312 | 巴西葡語免費自學資工課綱，7 階段含 AI 與深度學習；非 LLM 框架。 | 2026-12-05 |
 | [[TheAlgorithms-Java\|The Algorithms — Java]] | ⭐67,024 | 以 Java 實作演算法的教學資料庫；不是 LLM 框架。 | 2026-11-12 |
 | [[anthropics-claude-quickstarts\|Claude Quickstarts]] | ⭐19,424 | Anthropic 官方 Claude 應用起始專案，涵蓋桌面／瀏覽器操作、長任務與 Managed Agents。 | 2026-11-09 |
@@ -447,6 +451,7 @@ updated: 2026-12-07
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[ethanplusai-sellbird\|Sellbird]] | ⭐9,809 | 跑在 Claude／Codex 訂閱上的開源外展業務 Agent：找客戶、驗證 email、寫信寄信與回覆，預設人工核准。 | 2026-12-10 |
 | [[ArnasDon-wacrm\|wacrm]] | ⭐3,272 | 自架 WhatsApp CRM 模板：共享收件匣、銷售管線、群發、BYOK AI 回覆＋RAG 與唯讀預設 MCP。 | 2026-12-06 |
 | [[DeanChensj-jiangshan-map\|江山時序（jiangshan-map）]] | ⭐6,724 | 具時間軸、古地名查詢及 MCP／Agent 接口的互動歷史地圖。 | 2026-11-17 |
 | [[we-promise-sure\|Sure]] | ⭐11,958 | 自架個人財務管理、可選 AI 助理與 LLM agent 存取。 | 2026-11-11 |

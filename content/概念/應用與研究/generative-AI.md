@@ -78,6 +78,8 @@ language: zh-TW
 - [[語音辨識]] — 語音合成是音訊生成的基礎
 - [[AI-Agent|AI Agent]] — Agent 驅動生成式模型進行自動化
 - [[ConardLi-garden-skills]] — 將圖片生成與內容出版流程封裝為跨 Agent Skills
+- [[PurpleDoubleD-locally-uncensored]] — 內建 ComfyUI 管理的本地生圖／生影片／角色 LoRA 訓練。
+- [[XiaomingX-ai-money-maker-handbook]] — AI 副業點子合集：AI 圖文、影片、音訊自媒體變現思路。
 
 ## 來源
 
