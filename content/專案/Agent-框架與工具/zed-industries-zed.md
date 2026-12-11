@@ -75,6 +75,8 @@ Zed 的 provider key 不保證同時設定外部 Agent；確認其登入、計�
 
 ← [[Coding-Agent-CLI]] · [[MCP]] · [[AI-Agent]]
 
+- [[zed-industries-gpui|GPUI]] — Zed 底層的 GPU 加速 Rust UI 框架，已獨立開源
+
 ## 來源
 
 - [GitHub](https://github.com/zed-industries/zed)

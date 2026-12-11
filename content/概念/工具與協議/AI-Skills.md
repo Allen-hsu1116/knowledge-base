@@ -140,6 +140,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 - [[Graphify-Labs-graphify|Graphify]]：以技能介面建立與查詢專案知識圖譜。
 - **Figma 官方外掛** → 把 MCP 設定、約 18 個 Figma Skills 與規則打包成 Claude Code／Cursor plugin 與 Gemini extension。
   👉 詳見 [[figma-mcp-server-guide]]
+- **Salesforce 官方 sf-skills** → 把 Apex、Flow、LWC、Agentforce 開發包成 Agent Skills，並以 builder plugin 綁 Hooks、指令與 MCP，支援 Claude Code／Codex／Cursor
+  👉 詳見 [[forcedotcom-sf-skills]]
 
 ## 相關概念
 

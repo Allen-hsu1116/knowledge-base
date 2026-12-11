@@ -2425,3 +2425,9 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[ethanplusai-sellbird]]：📊 應用；README＋metadata、專案頁、概念 backlinks（AI-Agent）、索引與 known-repos 已更新。
 - ingest [[XiaomingX-ai-money-maker-handbook]]：📖 學習資源；README＋metadata、專案頁、概念 backlinks（generative-AI）、索引與 known-repos 已更新。
 - ingest [[PurpleDoubleD-locally-uncensored]]：🧠 模型推論與部署；README＋metadata、專案頁、概念 backlinks（模型推論與部署、self-hosted、generative-AI）、索引與 known-repos 已更新。
+
+## 2026-12-11 — 每日 Trending 收錄
+
+- ingest [[MiniMax-AI-minimax-code]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（Coding-Agent-CLI、harness-engineering）、索引與 known-repos 已更新。
+- ingest [[forcedotcom-sf-skills]]：🛠 Skill 生態系；README＋metadata、專案頁、概念 backlinks（AI-Skills）、索引與 known-repos 已更新。
+- ingest [[zed-industries-gpui]]：🏗 基礎設施（非 LLM）；README＋metadata、專案頁、backlinks（zed-industries-zed、rust-lang-rust）、索引與 known-repos 已更新。

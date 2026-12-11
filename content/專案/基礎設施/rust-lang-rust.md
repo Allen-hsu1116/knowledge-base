@@ -84,6 +84,8 @@ cargo --version
 
 - [[tokio-rs-topcoat]] — Rust 在伺服器渲染與瀏覽器互動上的應用案例。
 
+- [[zed-industries-gpui|GPUI]] — 以 Rust 寫成的 GPU 加速 UI 框架（Zed 底層）
+
 ## 來源
 
 - [GitHub：rust-lang/rust](https://github.com/rust-lang/rust)

@@ -92,6 +92,9 @@ AI Agent = LLM + Harness。Harness 是 LLM 以外的所有程式和框架——�
 - **SwarmForge** → 以獨立 worktree、角色分工、確定性品質工具與 handoff 組織協作；Prompt 提供意圖，工具驗證條件，流程安排核准。專案頁另對照 Uncle Bob 訪談理念與實作界線
   👉 詳見 [[unclebob-swarm-forge|SwarmForge]]
 
+- **MiniMax Code** → 技術報告以同一模型跑 8 個 harness、230 題，證明 token 成本可差近 3 倍；提出 Token／注意力／槓桿三層「整體系統效率」
+  👉 詳見 [[MiniMax-AI-minimax-code|MiniMax Code]]
+
 ### 相關專案實例
 
 - [[walkinglabs-learn-harness-engineering|Learn Harness Engineering]]：以課程與專案練習執行環境、狀態管理和驗證。

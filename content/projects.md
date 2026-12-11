@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-10
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[MiniMax-AI-minimax-code\|MiniMax Code]] | ⭐2,992 | MiniMax 開源 Coding Agent harness＋runtime：PTC 批次工具呼叫、快取友善壓縮、TUI／CLI／SDK／ACP，官方稱比 Claude Code 少 57% token。 | 2026-12-11 |
 | [[langbot-app-LangBot\|LangBot]] | ⭐20,622 | 生產級多平台 IM Agent 機器人：13+ 聊天平台、RAG、視覺化工作流、插件與 MCP，可外接 Dify／n8n。 | 2026-12-10 |
 | [[ccch1mneyyy-dsh-Go\|DSH Go]] | ⭐39,616 | DeepSeek Harness 社群手機 App：Android 內建 Linux 本機跑 DSH、遙控電腦、手機操控與插件介面。 | 2026-12-07 |
 | [[BitterSecurity-Decepticon\|Decepticon]] | ⭐7,826 | 自主紅隊 Agent：16 專家 Agent 在隔離 Kali 沙箱跑完整攻擊鏈，XBOW 98%，可經 MCP 接入。 | 2026-12-07 |
@@ -550,6 +551,7 @@ updated: 2026-12-10
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[forcedotcom-sf-skills\|Salesforce Skills]] | ⭐1,345 | Salesforce 官方 Agent Skills＋builder plugins：Apex、Flow、LWC、Agentforce 開發與部署，支援 Claude Code／Codex／Cursor。 | 2026-12-11 |
 | [[RinDig-icm-architect\|icm-architect]] | ⭐7,318 | 以 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區，或重構既有 repo／筆記庫。 | 2026-12-07 |
 | [[figma-mcp-server-guide\|Figma MCP Server Guide]] | ⭐2,396 | Figma 官方 MCP 接入指南與多平台外掛，含設計轉程式碼／寫回畫布 Skills。 | 2026-12-06 |
 | [[mjmirza-app-store-compliance\|App Store Compliance Playbook]] | ⭐1,842 | 將行動應用上架規範整理為 playbook、掃描 guard 與 Coding Agent hooks。 | 2026-11-20 |
@@ -635,6 +637,7 @@ updated: 2026-12-10
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[zed-industries-gpui\|GPUI]] | ⭐4,542 | Zed 團隊的 GPU 加速 Rust UI 框架，Metal／DX11／wgpu 直繪、類 Tailwind 樣式；非 LLM。 | 2026-12-11 |
 | [[prettier-prettier\|Prettier]] | ⭐52,673 | 主觀式多語言程式碼格式化器，可作 Agent 編輯後的確定性格式步驟；非 LLM。 | 2026-12-09 |
 | [[helm-helm\|Helm]] | ⭐30,730 | Kubernetes 套件管理器，Chart 模板化部署、升級與回滾；非 LLM。 | 2026-12-09 |
 | [[goharbor-harbor\|Harbor]] | ⭐30,038 | CNCF 自架 OCI 映像倉庫，RBAC、弱點掃描、簽章與跨倉庫同步。 | 2026-12-09 |

@@ -182,6 +182,8 @@ CLI 模式的核心優勢在於可組合性和自動化。透過 Agent Routing�
 
 - [[prettier-prettier]] — 確定性程式碼格式化器，常作為 Agent 編輯後 hook 的格式收尾步驟。
 
+- [[MiniMax-AI-minimax-code\|MiniMax Code]] — MiniMax 開源 harness＋runtime：PTC 批次工具呼叫、快取友善壓縮、TUI／CLI／SDK／ACP，官方稱比 Claude Code 少 57% token。
+
 ## 來源
 
 - raw/2026-10-12-lidge-jun-opencodex.md
