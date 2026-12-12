@@ -142,6 +142,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
   👉 詳見 [[figma-mcp-server-guide]]
 - **Salesforce 官方 sf-skills** → 把 Apex、Flow、LWC、Agentforce 開發包成 Agent Skills，並以 builder plugin 綁 Hooks、指令與 MCP，支援 Claude Code／Codex／Cursor
   👉 詳見 [[forcedotcom-sf-skills]]
+- **Khazix Skills** → 卡茲克個人日用 Skills 合集：agent-cast 叫本機其他 CLI Agent 交叉審查、leader 寫 `/goal` 目標任務書、neat-freak 收尾對齊文件與記憶
+  👉 詳見 [[KKKKhazix-khazix-skills]]
 
 ## 相關概念
 

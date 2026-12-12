@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-11
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[MervinPraison-PraisonAI\|PraisonAI]] | ⭐10,046 | 可完全離線／自架的 Python 多 Agent 框架：五層 Agent 堆疊、Bot／Code／MCP／Train 套件、遠端沙箱，主打受監管產業 Private AI。 | 2026-12-12 |
 | [[MiniMax-AI-minimax-code\|MiniMax Code]] | ⭐2,992 | MiniMax 開源 Coding Agent harness＋runtime：PTC 批次工具呼叫、快取友善壓縮、TUI／CLI／SDK／ACP，官方稱比 Claude Code 少 57% token。 | 2026-12-11 |
 | [[langbot-app-LangBot\|LangBot]] | ⭐20,622 | 生產級多平台 IM Agent 機器人：13+ 聊天平台、RAG、視覺化工作流、插件與 MCP，可外接 Dify／n8n。 | 2026-12-10 |
 | [[ccch1mneyyy-dsh-Go\|DSH Go]] | ⭐39,616 | DeepSeek Harness 社群手機 App：Android 內建 Linux 本機跑 DSH、遙控電腦、手機操控與插件介面。 | 2026-12-07 |
@@ -551,6 +552,7 @@ updated: 2026-12-11
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[KKKKhazix-khazix-skills\|Khazix Skills]] | ⭐23,459 | 數字生命卡茲克的 7 個日用 Skills：agent-cast 多模型協作、leader 目標任務書、neat-freak 文件記憶收尾、橫縱分析研究、寫作風格等。 | 2026-12-12 |
 | [[forcedotcom-sf-skills\|Salesforce Skills]] | ⭐1,345 | Salesforce 官方 Agent Skills＋builder plugins：Apex、Flow、LWC、Agentforce 開發與部署，支援 Claude Code／Codex／Cursor。 | 2026-12-11 |
 | [[RinDig-icm-architect\|icm-architect]] | ⭐7,318 | 以 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區，或重構既有 repo／筆記庫。 | 2026-12-07 |
 | [[figma-mcp-server-guide\|Figma MCP Server Guide]] | ⭐2,396 | Figma 官方 MCP 接入指南與多平台外掛，含設計轉程式碼／寫回畫布 Skills。 | 2026-12-06 |
@@ -637,6 +639,7 @@ updated: 2026-12-11
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[weave-os-router\|Weave Router]] | ⭐6,030 | Go 寫的 Agent 模型路由代理：HMM 分類器 <50ms 逐輪選模型，相容 Anthropic／OpenAI／Gemini API，一鍵接 Claude Code／Codex。 | 2026-12-12 |
 | [[zed-industries-gpui\|GPUI]] | ⭐4,542 | Zed 團隊的 GPU 加速 Rust UI 框架，Metal／DX11／wgpu 直繪、類 Tailwind 樣式；非 LLM。 | 2026-12-11 |
 | [[prettier-prettier\|Prettier]] | ⭐52,673 | 主觀式多語言程式碼格式化器，可作 Agent 編輯後的確定性格式步驟；非 LLM。 | 2026-12-09 |
 | [[helm-helm\|Helm]] | ⭐30,730 | Kubernetes 套件管理器，Chart 模板化部署、升級與回滾；非 LLM。 | 2026-12-09 |

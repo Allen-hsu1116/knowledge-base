@@ -86,6 +86,8 @@ CrewAI 之後，Agent 框架從「讓 LLM 自己跑」演進到「讓多個 LLM 
 
 ## 相關概念
 
+- [[MervinPraison-PraisonAI]] — 同樣採 role／goal／backstory 角色化多 Agent，主打離線自架
+
 ← [[AI-Agent]] · [[LLM]] · [[EvoMap-evolver]]
 
 ## 來源

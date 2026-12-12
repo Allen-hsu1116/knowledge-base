@@ -101,6 +101,7 @@ AI Agent = LLM + Harness。Harness 是 LLM 以外的所有程式和框架——�
 
 ## 相關概念
 
+- [[KKKKhazix-khazix-skills]] — leader Skill 的「目標七問」把反作弊、地界、取捨寫進長程任務書；PraisonAI 的 Harness／Loop 層見 [[MervinPraison-PraisonAI]]
 - [[AI-Agent]] — Harness 是 Agent 中 LLM 以外的所有框架
 - [[AI-Skills]] — SKILL.md 是 Harness 中的結構化操作手冊
 - [[agent-persona]] — Persona 是 Harness 中的角色定義層

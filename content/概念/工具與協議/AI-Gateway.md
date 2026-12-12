@@ -46,6 +46,8 @@ AI Gateway 解決的核心問題是多模型管理的複雜度。當團隊同時
   👉 詳見 [[chenyme-grok2api|Grok2API]]
 - **Sub2API** → 聚合 Claude、OpenAI、Gemini、Grok 的訂閱帳號池，提供配額分發、token 計費、支付與並行控制；使用前須確認上游 ToS
   👉 詳見 [[Wei-Shaw-sub2api|Sub2API]]
+- **Weave Router** → 以 HMM 分類器逐輪自動選模型（<50ms），相容 Anthropic／OpenAI／Gemini API，一鍵接 Claude Code／Codex，主打 Coding Agent 省成本
+  👉 詳見 [[weave-os-router]]
 
 ## 相關概念
 

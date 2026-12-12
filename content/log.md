@@ -2431,3 +2431,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[MiniMax-AI-minimax-code]]：🤖 Agent 框架與工具；README＋metadata、專案頁、概念 backlinks（Coding-Agent-CLI、harness-engineering）、索引與 known-repos 已更新。
 - ingest [[forcedotcom-sf-skills]]：🛠 Skill 生態系；README＋metadata、專案頁、概念 backlinks（AI-Skills）、索引與 known-repos 已更新。
 - ingest [[zed-industries-gpui]]：🏗 基礎設施（非 LLM）；README＋metadata、專案頁、backlinks（zed-industries-zed、rust-lang-rust）、索引與 known-repos 已更新。
+
+## 2026-12-12 — 每日 Trending 收錄
+
+- ingest [[KKKKhazix-khazix-skills]]：🛠 Skill 生態系；README＋metadata、專案頁、概念 backlinks（AI-Skills、harness-engineering）、索引與 known-repos 已更新。
+- ingest [[MervinPraison-PraisonAI]]：🤖 Agent 框架與工具；README＋metadata、專案頁、backlinks（AI-Agent、CrewAI、harness-engineering）、索引與 known-repos 已更新。
+- ingest [[weave-os-router]]：🏗 基礎設施（AI Gateway／模型路由）；README＋metadata、專案頁、backlinks（AI-Gateway、litellm）、索引與 known-repos 已更新。
+- 略過 PathOfBuildingCommunity/PathOfBuilding-PoE2：遊戲 build 規劃工具，與 LLM 無關，未收錄。

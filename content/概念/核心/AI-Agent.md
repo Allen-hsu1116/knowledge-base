@@ -210,6 +210,8 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
   👉 詳見 [[unclebob-swarm-forge|SwarmForge]]
 - **StateM** → 將長任務的階段、歷史與驗證 gate 外部化為 Agent 可操作的 YAML 狀態機
   👉 詳見 [[henryqin1997-statem|StateM]]
+- **PraisonAI** → 可完全離線的 Python 多 Agent 框架，以 Prompt／Context／Harness／Loop／Graph 五層堆疊組織 API，附 Bot、Coding Agent、MCP 與微調套件
+  👉 詳見 [[MervinPraison-PraisonAI]]
 
 ## 相關概念
 
