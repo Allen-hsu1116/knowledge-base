@@ -2,7 +2,7 @@
 title: LangBot
 slug: langbot-app-LangBot
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 stars: 20622
 language: Python
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐20.6k · 生產級多平台 IM Agent 機器人平台：一套程式碼接 Discord／Telegram／Slack／LINE／微信／飛書等，內建 RAG、工作流、插件市集與 MCP。
 
-快速導航：[[AI-Agent]] · [[MCP]] · [[rag]] · [[workflow-automation]] · [[self-hosted]]
+## 快速導航
+
+- 🔗 [[AI-Agent]]
+- 🔗 [[MCP]]
+- 🔗 [[rag]]
+- 🔗 [[workflow-automation]]
+- 🔗 [[self-hosted]]
 
 ## 是什麼
 

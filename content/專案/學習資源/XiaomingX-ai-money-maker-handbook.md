@@ -2,7 +2,7 @@
 title: AI 副業賺錢手冊（ai-money-maker-handbook）
 slug: XiaomingX-ai-money-maker-handbook
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 stars: 9710
 language: CSS
 topics:
@@ -16,7 +16,11 @@ topics:
 
 > ⭐9.7k · 簡中社群整理的「用 AI 做副業」點子與文章合集：技術變現、自媒體、圖文音影片副業與新創基本功；屬學習資源，非 LLM 工具或框架。
 
-快速導航：[[generative-AI]] · [[AI-video-generation]] · [[yikart-AiToEarn]]
+## 快速導航
+
+- 🔗 [[generative-AI]]
+- 🔗 [[AI-video-generation]]
+- 🔗 [[yikart-AiToEarn]]
 
 ## 是什麼
 

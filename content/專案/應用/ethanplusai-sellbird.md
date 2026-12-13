@@ -2,7 +2,7 @@
 title: Sellbird
 slug: ethanplusai-sellbird
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 stars: 9809
 language: Python
 topics:
@@ -16,7 +16,12 @@ topics:
 
 > ⭐9.8k · 跑在 Claude／ChatGPT 訂閱上的開源外展業務 Agent：找公司、找決策者、驗證 email、寫個人化開發信、寄送並處理回覆，預設每封都要人工核准。
 
-快速導航：[[AI-Agent]] · [[Coding-Agent-CLI]] · [[MCP]] · [[workflow-automation]]
+## 快速導航
+
+- 🔗 [[AI-Agent]]
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[MCP]]
+- 🔗 [[workflow-automation]]
 
 ## 是什麼
 

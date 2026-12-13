@@ -2,7 +2,7 @@
 title: Khazix Skills（卡茲克 AI Skills 合集）
 slug: KKKKhazix-khazix-skills
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 stars: 23459
 language: Python
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐23.5k · 中文 AI 自媒體「數字生命卡茲克」開源的 7 個日用 Agent Skills：多模型協作（agent-cast）、長程目標任務書（leader）、磁碟清理、AI 日報、文件／記憶收尾（neat-freak）、橫縱分析研究報告與個人寫作風格。
 
-快速導航：[[AI-Skills]] · [[agentskills-agentskills]] · [[harness-engineering]] · [[Coding-Agent-CLI]] · [[llm-knowledge-base]]
+## 快速導航
+
+- 🔗 [[AI-Skills]]
+- 🔗 [[agentskills-agentskills]]
+- 🔗 [[harness-engineering]]
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[llm-knowledge-base]]
 
 ## 是什麼
 

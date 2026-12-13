@@ -2,7 +2,7 @@
 title: Locally Uncensored
 slug: PurpleDoubleD-locally-uncensored
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 stars: 6339
 language: TypeScript
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐6.3k · 一站式本地 AI 桌面工作室：聊天、圖片／影片生成、Coding Agent、Agent 與語音集中在一個 App，免 Docker、免終端機、免設定檔。
 
-快速導航：[[模型推論與部署]] · [[Ollama]] · [[self-hosted]] · [[Coding-Agent-CLI]] · [[computer-use-agent]]
+## 快速導航
+
+- 🔗 [[模型推論與部署]]
+- 🔗 [[Ollama]]
+- 🔗 [[self-hosted]]
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[computer-use-agent]]
 
 ## 是什麼
 

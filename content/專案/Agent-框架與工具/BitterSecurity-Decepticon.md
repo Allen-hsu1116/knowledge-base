@@ -26,7 +26,7 @@ Decepticon 是 BitterSecurity 開源的**自主紅隊（Red Team）Agent**。它
 
 每次 Red 演練都從**操作者核准的目標與交戰規則（RoE）**開始；可選的 Plan 模式會由 Soundwave Agent 討論並產出七份規劃文件，執行編排器擁有 OPPLAN。系統內有 16 個專家 Agent，按 Kill Chain 階段分組（編排、偵察、利用、後滲透、漏洞研究、AD／雲端／智慧合約／逆向／分析等領域專家），每個目標用新的 context window，避免雜訊累積。另有 Blue 模式做本地防禦監控，長期目標是「Offensive Vaccine」——把攻擊發現轉成防禦改進的 attack → defend → verify 迴圈。
 
-技術上它建在 LangGraph 與 Deep Agents 之上，模型閘道用 [[LiteLLM]]，以 Docker Compose 在本機起一套服務。專案目前正**全面移植到 Rust**，並準備 Windows／Linux／macOS 桌面 App；現有 OSS CLI／TUI 仍可用。
+技術上它建在 LangGraph 與 Deep Agents 之上，模型閘道用 [[litellm|LiteLLM]]，以 Docker Compose 在本機起一套服務。專案目前正**全面移植到 Rust**，並準備 Windows／Linux／macOS 桌面 App；現有 OSS CLI／TUI 仍可用。
 
 ## 核心特色
 

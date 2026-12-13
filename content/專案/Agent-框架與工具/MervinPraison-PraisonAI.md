@@ -2,7 +2,7 @@
 title: PraisonAI
 slug: MervinPraison-PraisonAI
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 stars: 10046
 language: Python
 topics:
@@ -17,7 +17,14 @@ topics:
 
 > ⭐10.0k · 主打「可完全離線、自架」的 Python 多 Agent 框架：Agents SDK、Bot（Telegram／Discord／Slack／WhatsApp）、Coding Agent、MCP server、微調工具一套包辦，並以「五層 Agent 堆疊」組織 API。
 
-快速導航：[[AI-Agent]] · [[harness-engineering]] · [[CrewAI]] · [[microsoft-autogen]] · [[Ollama]] · [[MCP]]
+## 快速導航
+
+- 🔗 [[AI-Agent]]
+- 🔗 [[harness-engineering]]
+- 🔗 [[CrewAI]]
+- 🔗 [[microsoft-autogen]]
+- 🔗 [[Ollama]]
+- 🔗 [[MCP]]
 
 ## 是什麼
 

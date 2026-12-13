@@ -2443,3 +2443,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 
 - ingest [[BaaRai-ARTEX]]：🤖 Agent 框架與工具；README＋metadata、專案頁、backlinks（pentesting、vxcontrol-pentagi、BitterSecurity-Decepticon、usestrix-strix）、索引與 known-repos 已更新。
 - 略過 twobirdsfly/Hentai-Park（成人內容聚合客戶端）、PathOfBuildingCommunity/PathOfBuilding-PoE2（遊戲工具）：與 LLM 無關，未收錄。
+
+## [2026-12-13] lint | 全庫檢查
+
+- 10 個專案頁的行內「快速導航：」改為標準 `## 快速導航` bullet 區塊：[[zed-industries-gpui]]、[[KKKKhazix-khazix-skills]]、[[ethanplusai-sellbird]]、[[MervinPraison-PraisonAI]]、[[PurpleDoubleD-locally-uncensored]]、[[hindsightai-hindsight]]、[[weave-os-router]]、[[XiaomingX-ai-money-maker-handbook]]、[[forcedotcom-sf-skills]]、[[langbot-app-LangBot]]、[[MiniMax-AI-minimax-code]]。
+- [[weave-os-router]] 跳脫 `$10` 為 `\$10`；[[BitterSecurity-Decepticon]] 修正斷連結 `[[LiteLLM]]` → `[[litellm|LiteLLM]]`。
+- 其餘檢查（孤兒頁、tags、frontmatter、merge map、日期排序、未整理 raw、日期堆積）皆通過；待分類區為空。
+- 修改前備份：outputs/pre-lint-2026-12-13.tar.gz；稽核：outputs/lint-audit-2026-12-13.json。

@@ -2,7 +2,7 @@
 title: GPUI
 slug: zed-industries-gpui
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-13
 stars: 4542
 language: Rust
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐4.5k · Zed 團隊的 GPU 加速 Rust UI 框架：直接走 Metal／DirectX／wgpu 畫到 120fps，Tailwind 風格樣式＋React 式宣告視圖，支撐 Zed 編輯器；非 LLM。
 
-快速導航：[[zed-industries-zed]] · [[rust-lang-rust]] · [[Coding-Agent-CLI]] · [[vastsa-PI-Desktop]] · [[frontend-design]]
+## 快速導航
+
+- 🔗 [[zed-industries-zed]]
+- 🔗 [[rust-lang-rust]]
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[vastsa-PI-Desktop]]
+- 🔗 [[frontend-design]]
 
 ## 是什麼
 

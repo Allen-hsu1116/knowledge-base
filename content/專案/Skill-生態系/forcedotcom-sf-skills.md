@@ -2,7 +2,7 @@
 title: Salesforce Skills（sf-skills）
 slug: forcedotcom-sf-skills
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-13
 stars: 1345
 language: Python
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐1.3k · Salesforce 官方的 Agent Skills＋Plugins 函式庫：讓 Claude Code、Codex、Cursor、OpenCode 等直接產生並部署 Apex、Flow、LWC、Agentforce Agent 與 Lightning App。
 
-快速導航：[[AI-Skills]] · [[agentskills-agentskills]] · [[anthropics-skills]] · [[MCP]] · [[Coding-Agent-CLI]]
+## 快速導航
+
+- 🔗 [[AI-Skills]]
+- 🔗 [[agentskills-agentskills]]
+- 🔗 [[anthropics-skills]]
+- 🔗 [[MCP]]
+- 🔗 [[Coding-Agent-CLI]]
 
 ## 是什麼
 

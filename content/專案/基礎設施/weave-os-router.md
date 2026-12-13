@@ -2,7 +2,7 @@
 title: Weave Router
 slug: weave-os-router
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 stars: 6030
 language: Go
 topics:
@@ -17,13 +17,18 @@ topics:
 
 > ⭐6.0k · 給 Agent／Coding 工具用的模型路由代理：以 HMM 分類器在 50ms 內替每個請求挑最合適的模型，相容 Anthropic／OpenAI／Gemini API，官方宣稱只換端點即可省 40–70% 成本。
 
-快速導航：[[AI-Gateway]] · [[Token-Optimization]] · [[Coding-Agent-CLI]] · [[litellm]]
+## 快速導航
+
+- 🔗 [[AI-Gateway]]
+- 🔗 [[Token-Optimization]]
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[litellm]]
 
 ## 是什麼
 
 Weave Router 是 weave-os 用 Go 寫的 LLM 請求代理。它不是單純把一個 API 格式轉成另一個，而是「每一輪對話都重新決定該交給哪個模型」：路由器先把這一輪丟給 HMM（隱馬可夫模型）分類策略 sidecar 判斷屬於哪個路由群組，再從已啟用的模型中選一個轉發，支援串流、tool calls 與 vision。目標是讓 Claude Code、Codex 這類長時間跑的 Agent，簡單回合用便宜模型、困難回合才用貴模型。
 
-有兩種用法：官方託管版（`router.weaveos.com`，含持續訓練、線上學習與模型 registry），或用自己的供應商 key 自架（Router＋Postgres＋Dashboard＋HMM sidecar，Docker Compose 一鍵起）。自架版的 HMM 是凍結的精簡版，官方明講最佳體驗是託管版；另有月費 $10 的 Weave Max 主打用開源模型跑。
+有兩種用法：官方託管版（`router.weaveos.com`，含持續訓練、線上學習與模型 registry），或用自己的供應商 key 自架（Router＋Postgres＋Dashboard＋HMM sidecar，Docker Compose 一鍵起）。自架版的 HMM 是凍結的精簡版，官方明講最佳體驗是託管版；另有月費 \$10 的 Weave Max 主打用開源模型跑。
 
 從 `router-v0.2.24` 起改為 Apache-2.0。它屬於 [[AI-Gateway]] 家族，但與 [[litellm]] 這類「統一 API／手動選模型」的閘道不同，重點在「自動選模型」這層策略。
 

@@ -2,7 +2,7 @@
 title: MiniMax Code
 slug: MiniMax-AI-minimax-code
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-13
 stars: 2992
 language: TypeScript
 topics:
@@ -17,7 +17,13 @@ topics:
 
 > ⭐3.0k · MiniMax 開源的 Coding Agent harness 與本地 runtime（`mcode`）：終端 TUI、headless CLI、TS／Python SDK、ACP server，主打「同品質下比 Claude Code 少用 57% token」。
 
-快速導航：[[Coding-Agent-CLI]] · [[harness-engineering]] · [[context-engineering-basics]] · [[anthropics-claude-code]] · [[MCP]]
+## 快速導航
+
+- 🔗 [[Coding-Agent-CLI]]
+- 🔗 [[harness-engineering]]
+- 🔗 [[context-engineering-basics]]
+- 🔗 [[anthropics-claude-code]]
+- 🔗 [[MCP]]
 
 ## 是什麼
 

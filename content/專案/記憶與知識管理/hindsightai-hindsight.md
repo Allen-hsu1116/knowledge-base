@@ -2,7 +2,7 @@
 title: Hindsight
 slug: hindsightai-hindsight
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-13
 stars: 68360
 language: Python
 topics:
@@ -16,7 +16,13 @@ topics:
 
 > ⭐68.4k · 「會學習」的 Agent 記憶系統：retain／recall／reflect 三操作、仿生記憶類型與觀察整合，LongMemEval SOTA，內建 MCP 端點。
 
-快速導航：[[llm-knowledge-base]] · [[AI-Agent]] · [[rag]] · [[Knowledge-Graph]] · [[MCP]]
+## 快速導航
+
+- 🔗 [[llm-knowledge-base]]
+- 🔗 [[AI-Agent]]
+- 🔗 [[rag]]
+- 🔗 [[Knowledge-Graph]]
+- 🔗 [[MCP]]
 
 ## 是什麼
 
