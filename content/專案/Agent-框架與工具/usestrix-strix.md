@@ -106,6 +106,7 @@ jobs:
 | [[browser-use-browser-use\|Browser Use]] | ⭐98k | 瀏覽器自動化 | 單 Agent | ❌ | 網頁互動、Rust 核心 |
 | [[NVIDIA-SkillSpector\|SkillSpector]] | ⭐3.5k | 靜態掃描 | ❌ | ❌ | Skill 安全掃描 |
 | [[BitterSecurity-Decepticon\|Decepticon]] | ⭐7.8k | 真實攻擊鏈 + C2 | ✅ 16 專家 Agent | ❌ | 紅隊演練、Kali 沙箱、XBOW 98% |
+| [[BaaRai-ARTEX\|ARTEX]] | ⭐39.2k | 流量證據綁定 | ✅ Planner＋Worker | ❌ | 雙圖譜、攔截閘門、自架平台 |
 
 ← [[KeygraphHQ-shannon|Shannon]] · [[shuvonsec-claude-bug-bounty|BugHunter]] · [[browser-use-browser-use|Browser Use]] · [[pentesting]]
 
@@ -113,7 +114,7 @@ jobs:
 ## 相關概念
 
 
-← [[KeygraphHQ-shannon]] · [[browser-use-browser-use]] · [[shuvonsec-claude-bug-bounty]] · [[AI-Agent]] · [[BitterSecurity-Decepticon]]
+← [[KeygraphHQ-shannon]] · [[browser-use-browser-use]] · [[shuvonsec-claude-bug-bounty]] · [[AI-Agent]] · [[BitterSecurity-Decepticon]] · [[BaaRai-ARTEX]]
 
 ## 來源
 

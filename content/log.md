@@ -2438,3 +2438,8 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[MervinPraison-PraisonAI]]：🤖 Agent 框架與工具；README＋metadata、專案頁、backlinks（AI-Agent、CrewAI、harness-engineering）、索引與 known-repos 已更新。
 - ingest [[weave-os-router]]：🏗 基礎設施（AI Gateway／模型路由）；README＋metadata、專案頁、backlinks（AI-Gateway、litellm）、索引與 known-repos 已更新。
 - 略過 PathOfBuildingCommunity/PathOfBuilding-PoE2：遊戲 build 規劃工具，與 LLM 無關，未收錄。
+
+## 2026-12-13 — 每日 Trending 收錄
+
+- ingest [[BaaRai-ARTEX]]：🤖 Agent 框架與工具；README＋metadata、專案頁、backlinks（pentesting、vxcontrol-pentagi、BitterSecurity-Decepticon、usestrix-strix）、索引與 known-repos 已更新。
+- 略過 twobirdsfly/Hentai-Park（成人內容聚合客戶端）、PathOfBuildingCommunity/PathOfBuilding-PoE2（遊戲工具）：與 LLM 無關，未收錄。

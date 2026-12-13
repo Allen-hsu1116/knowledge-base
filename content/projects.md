@@ -17,6 +17,7 @@ updated: 2026-12-12
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[BaaRai-ARTEX\|ARTEX]] | ⭐39,237 | 自架自主 AI 滲透測試平台：Planner／Worker 閉環、資產圖＋探索圖雙圖譜、MITM 流量證據綁定、攔截閘門與預算、多 LLM 輪替、MCP | 2026-12-13 |
 | [[MervinPraison-PraisonAI\|PraisonAI]] | ⭐10,046 | 可完全離線／自架的 Python 多 Agent 框架：五層 Agent 堆疊、Bot／Code／MCP／Train 套件、遠端沙箱，主打受監管產業 Private AI。 | 2026-12-12 |
 | [[MiniMax-AI-minimax-code\|MiniMax Code]] | ⭐2,992 | MiniMax 開源 Coding Agent harness＋runtime：PTC 批次工具呼叫、快取友善壓縮、TUI／CLI／SDK／ACP，官方稱比 Claude Code 少 57% token。 | 2026-12-11 |
 | [[langbot-app-LangBot\|LangBot]] | ⭐20,622 | 生產級多平台 IM Agent 機器人：13+ 聊天平台、RAG、視覺化工作流、插件與 MCP，可外接 Dify／n8n。 | 2026-12-10 |

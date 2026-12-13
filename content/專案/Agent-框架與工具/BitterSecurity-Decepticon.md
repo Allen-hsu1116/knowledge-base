@@ -71,11 +71,12 @@ pip install "decepticon[neo4j]"   # 加上知識圖譜攻擊鏈工具
 | Decepticon | 自主紅隊 Agent（全攻擊鏈 + C2） | 16 專家 Agent、tmux 互動 shell、雙網路沙箱、Blue 模式 |
 | [[usestrix-strix\|Strix]] | AI 駭客 Agent，偏應用程式漏洞 | Strix 重動態 PoC 與 CI/CD；Decepticon 重紅隊演練與後滲透 |
 | [[vxcontrol-pentagi\|PentAGI]] | 全自主滲透測試 Agent | 同為多 Agent + 沙箱 + 知識圖譜；Decepticon 加上 C2、AD 與 RoE／OPPLAN 流程 |
+| [[BaaRai-ARTEX\|ARTEX]] | 自架多 Agent 滲透測試平台 | ARTEX 重資產覆蓋與流量證據綁定；Decepticon 重紅隊攻擊鏈與 C2 |
 | [[KeygraphHQ-shannon\|Shannon]] | 白箱 AI 滲透測試 | Shannon 讀原始碼找洞；Decepticon 以黑箱攻擊鏈為主 |
 | [[SnailSploit-Claude-Red\|Claude-Red]] | Claude 紅隊技能包 | Skill 形式掛在 Coding Agent；Decepticon 是完整服務棧，也能用 MCP 反向接入 |
 | [[openai-codex-security\|Codex Security]] | 程式碼安全掃描與修補 | 防守端掃描修補；Decepticon 是攻擊端演練 |
 
-← [[pentesting]] · [[AI-Agent]] · [[sandbox]] · [[MCP]] · [[Knowledge-Graph]] · [[prompt-security]]
+← [[pentesting]] · [[AI-Agent]] · [[sandbox]] · [[MCP]] · [[Knowledge-Graph]] · [[prompt-security]] · [[BaaRai-ARTEX]]
 
 ## 來源
 

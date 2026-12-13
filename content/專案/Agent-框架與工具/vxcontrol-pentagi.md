@@ -2,7 +2,7 @@
 title: PentAGI
 slug: vxcontrol-pentagi
 created: 2026-07-10
-updated: 2026-12-07
+updated: 2026-12-13
 stars: 19.4k
 language: Go
 topics: ["ai-agents", "ai-security-tool", "autonomous-agents", "penetration-testing", "multi-agent-system", "security-automation", "self-hosted"]
@@ -69,6 +69,7 @@ docker compose up -d
 |------|------|----------|------|------|
 | **PentAGI** | 多 Agent 滲透測試 | 全自主 | ✅ | Go |
 | [[usestrix-strix\|Strix]] | AI 駭客 Agent | 半自主 | ✅ | Python |
+| [[BaaRai-ARTEX\|ARTEX]] | 多 Agent 滲透測試＋流量證據 | 全自主（含核准閘門） | ✅ | Go |
 | 傳統 Pentest 工具 | 手動工具集合 | 手動 | N/A | 多種 |
 
 PentAGI 與 [[pentesting|滲透測試]] 概念直接相關，代表了 AI Agent 在資安領域的實際應用。與 [[usestrix-strix|Strix]] 相比，PentAGI 更強調多 Agent 委派和知識圖譜整合，而 Strix 著重於動態 PoC 驗證和 CI/CD 整合。兩者都是 [[AI-Agent|AI Agent]] 在安全領域的具體實踐。
@@ -78,7 +79,7 @@ PentAGI 與 [[pentesting|滲透測試]] 概念直接相關，代表了 AI Agent 
 ## 相關概念
 
 
-← [[pentesting]] · [[AI-Agent]] · [[BitterSecurity-Decepticon]]
+← [[pentesting]] · [[AI-Agent]] · [[BitterSecurity-Decepticon]] · [[BaaRai-ARTEX]]
 
 ## 來源
 
