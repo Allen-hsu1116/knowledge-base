@@ -88,6 +88,7 @@ python maigret.py YOUR_USERNAME
 
 
 - **Sherlock** → 類似的用戶名搜尋工具，Maigret 功能更豐富且支援 AI 分析
+- **Blackbird** → [[antoniaci-blackbird]] username／email 反查 600+ 站，附免費 AI 側寫；比 Maigret 輕量
 - **Reconurge Flowsint** → 圖譜調查導向的 OSINT 工具，Maigret 更專注帳號搜尋
 - **Shadowbroker** → AI Agent 情報平台，Maigret 是更輕量的 CLI 工具
 - **Shannon** → 滲透測試 AI Agent，Maigret 偏向 OSINT 偵察而非攻擊
@@ -103,7 +104,7 @@ python maigret.py YOUR_USERNAME
 ## 相關概念
 
 
-← [[BigBodyCobain-Shadowbroker]] · [[reconurge-flowsint]] · [[pentesting]] · [[KeygraphHQ-shannon]]
+← [[BigBodyCobain-Shadowbroker]] · [[reconurge-flowsint]] · [[pentesting]] · [[KeygraphHQ-shannon]] · [[antoniaci-blackbird]]
 
 ## 來源
 

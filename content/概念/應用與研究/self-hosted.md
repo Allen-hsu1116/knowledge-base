@@ -76,6 +76,8 @@ language: zh-TW
 
 - **Cloudflare OS** → 可本地試用或部署到自己的 Cloudflare 帳號；自有伺服器 workerd 的完整工具與文件仍列為 coming soon，不宜把試用流程當成正式部署。詳見 [[cloudflare-cloudflare-os]]。
 
+- **LibreDesk** → Go 單一執行檔 + PostgreSQL／Redis 的自架客服台，內建知識庫 AI 助理與客服 Copilot，是 Intercom／Zendesk 的自架替代。詳見 [[abhinavxd-libredesk]]。
+
 - **Sentry** → 平台與 self-hosted 部署封裝分離；官方自架 README 定位低流量與概念驗證，應評估資源及維運成本。詳見 [[getsentry-sentry]]。
 
 - **Openship** → 以桌面或常駐控制平面部署應用，Compose 模式的 Docker socket 具有主機級權限；見 [[oblien-openship]]。

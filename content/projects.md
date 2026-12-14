@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 # 專案索引
@@ -302,6 +302,7 @@ updated: 2026-12-12
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[antoniaci-blackbird\|Blackbird]] | ⭐10,868 | username／email 反查 600+ 平台帳號的 OSINT CLI，WhatsMyName 站點庫、PDF／CSV 匯出、免費 AI 側寫；結果需人工核對 | 2026-12-14 |
 | [[XiaoYouChR-Ghost-Downloader-3\|Ghost Downloader 3]] | ⭐12,719 | 多協議、跨平台的下載工具，可支援知識素材蒐集但不是 LLM 框架。 | 2026-11-20 |
 | [[Likely7-Veyra-NRVideo\|Veyra]] | ⭐1,617 | Windows GPU 超解析、降噪、HDR 與補幀；非 LLM 工具。 | 2026-11-14 |
 | [[sherlock-project-sherlock\|Sherlock]] | ⭐100,478 | 跨站公開帳號名稱查詢、OSINT、CSV／XLSX；非 LLM，結果需人工核對 | 2026-11-08 |
@@ -454,6 +455,7 @@ updated: 2026-12-12
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[abhinavxd-libredesk\|LibreDesk]] | ⭐4,207 | Go 單一執行檔自架客服台：email／live chat／WhatsApp 共享收件匣、Help Center 知識庫 AI 助理＋客服 Copilot、SLA／CSAT；Intercom／Zendesk 替代。 | 2026-12-14 |
 | [[ethanplusai-sellbird\|Sellbird]] | ⭐9,809 | 跑在 Claude／Codex 訂閱上的開源外展業務 Agent：找客戶、驗證 email、寫信寄信與回覆，預設人工核准。 | 2026-12-10 |
 | [[ArnasDon-wacrm\|wacrm]] | ⭐3,272 | 自架 WhatsApp CRM 模板：共享收件匣、銷售管線、群發、BYOK AI 回覆＋RAG 與唯讀預設 MCP。 | 2026-12-06 |
 | [[DeanChensj-jiangshan-map\|江山時序（jiangshan-map）]] | ⭐6,724 | 具時間軸、古地名查詢及 MCP／Agent 接口的互動歷史地圖。 | 2026-11-17 |

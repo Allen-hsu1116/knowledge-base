@@ -2450,3 +2450,9 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - [[weave-os-router]] 跳脫 `$10` 為 `\$10`；[[BitterSecurity-Decepticon]] 修正斷連結 `[[LiteLLM]]` → `[[litellm|LiteLLM]]`。
 - 其餘檢查（孤兒頁、tags、frontmatter、merge map、日期排序、未整理 raw、日期堆積）皆通過；待分類區為空。
 - 修改前備份：outputs/pre-lint-2026-12-13.tar.gz；稽核：outputs/lint-audit-2026-12-13.json。
+
+## 2026-12-14 — 每日 Trending 收錄
+
+- ingest [[antoniaci-blackbird]]：🎯 多媒體與爬蟲（OSINT，含 AI 側寫）；README＋metadata、專案頁、backlinks（sherlock-project-sherlock、soxoj-maigret、pentesting）、索引與 known-repos 已更新。
+- ingest [[abhinavxd-libredesk]]：📊 應用（自架客服 + AI 助理）；README＋metadata、專案頁、backlinks（ArnasDon-wacrm、self-hosted）、索引與 known-repos 已更新。
+- 略過 twobirdsfly/Hentai-Park（成人內容聚合客戶端）：與 LLM 無關，未收錄。

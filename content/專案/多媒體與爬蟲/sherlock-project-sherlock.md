@@ -84,6 +84,7 @@ sherlock YOUR_OWN_USERNAME --site GitHub --csv
 | 方案 | 主要用途 | 關係與取捨 |
 | --- | --- | --- |
 | Sherlock | 依名稱檢查多站帳號 | 輸出是候選線索，需人工確認 |
+| [[antoniaci-blackbird\|Blackbird]] | username／email 反查 600+ 站 + AI 側寫 | 多了 email 搜尋與免費 AI 側寫、PDF 報告；同樣需人工核對 |
 | 一般網頁爬蟲 | 遍歷頁面及擷取內容 | 不一定提供跨站使用者名稱規則 |
 | 人工站內搜尋 | 逐站檢視名稱與上下文 | 較慢，但仍是核對候選結果的重要步驟 |
 

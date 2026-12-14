@@ -76,11 +76,12 @@ npm run dev                        # 開 http://localhost:3000
 | [[melgarafael-DeskcommCRM\|DeskcommCRM]] | WhatsApp AI 銷售 CRM | 同樣 WhatsApp + RAG + MCP；DeskcommCRM 更偏 AI 銷售流程與多租戶 |
 | Kommo／Trengo／respond.io／WATI | 商業託管 WhatsApp CRM | 專有訂閱、按座位計費、資料在廠商雲端 |
 | Chatwoot | 開源多通路客服平台 | 通路更多；wacrm 專注 WhatsApp 與銷售管線 |
+| [[abhinavxd-libredesk\|LibreDesk]] | Go 單一執行檔自架客服台 | email／live chat／WhatsApp + Help Center AI 助理；偏客服 SLA，wacrm 偏銷售 |
 | [[supabase-supabase\|Supabase]] | 後端平台 | wacrm 的資料、認證、儲存層 |
 
 ## 相關概念
 
-← [[self-hosted]] · [[MCP]] · [[rag]] · [[AI-Agent]] · [[open-source-business]]
+← [[self-hosted]] · [[MCP]] · [[rag]] · [[AI-Agent]] · [[open-source-business]] · [[abhinavxd-libredesk]]
 
 ## 來源
 
