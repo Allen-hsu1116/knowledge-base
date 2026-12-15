@@ -28,6 +28,9 @@ Context Engineering 是 Prompt Engineering 的進階版——不只是寫好提�
 
 ## 各框架的做法
 
+- **OpenAI Cookbook** → 官方 Notebook 示範 Meta Prompting、Prompt 遷移、GPT-4.1／GPT-5 提示指南與 Prompt Caching，屬廠商綁定的實作參考。
+  👉 詳見 [[openai-openai-cookbook\|OpenAI Cookbook]]
+
 - **Awesome GPT Image 2 Prompts** → 依創作場景整理完整圖像提示詞、範例及來源，適合拆解構圖與限制；它是案例庫而非生成後端。詳見 [[evolinkai-awesome-gpt-image-2-api-and-prompts]]。
 
 - **DSPy** → 透過 Signature、資料集與 metric 將手動提示詞調整改為可評測的最佳化。

@@ -28,6 +28,9 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
 
 ## 各框架的做法
 
+- **OpenAI Cookbook** → 官方 Agents SDK／Agents API 範例（SRE Bot、Slack Bot、資料分析師、沙箱部署與成本最佳化），偏教學參考而非框架。
+  👉 詳見 [[openai-openai-cookbook\|OpenAI Cookbook]]
+
 - **OpenWorker** → Andrew Ng 團隊的本機優先 AI 同事桌面 App 與 Harness SDK，內建核准階梯、稽核與沙箱。
   👉 詳見 [[andrewyng-openworker\|OpenWorker]]
 

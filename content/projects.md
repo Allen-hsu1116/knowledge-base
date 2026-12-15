@@ -395,6 +395,7 @@ updated: 2026-12-14
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[openai-openai-cookbook\|OpenAI Cookbook]] | ⭐78,127 | OpenAI 官方 API 實戰食譜：Embeddings/RAG, Function Calling, Agents SDK, Evals, Realtime 語音, 微調 | 2026-12-15 |
 | [[XiaomingX-ai-money-maker-handbook\|AI 副業賺錢手冊]] | ⭐9,710 | 簡中 AI 副業點子與新創基本功文章合集；非 LLM 工具。 | 2026-12-10 |
 | [[Universidade-Livre-ciencia-da-computacao\|Universidade Livre CC]] | ⭐21,312 | 巴西葡語免費自學資工課綱，7 階段含 AI 與深度學習；非 LLM 框架。 | 2026-12-05 |
 | [[TheAlgorithms-Java\|The Algorithms — Java]] | ⭐67,024 | 以 Java 實作演算法的教學資料庫；不是 LLM 框架。 | 2026-11-12 |

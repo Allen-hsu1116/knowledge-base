@@ -74,7 +74,7 @@ git sparse-checkout set --no-cone '/*' '!translations' '!translated_images'
 |------|------|------|--------|---------|------|
 | **AI Agents for Beginners** | 入門課程 | MAF + Azure | 12+ | ✅ Python | MIT |
 | LangChain Academy | 入門課程 | LangChain | 6 modules | ✅ Python | MIT |
-| OpenAI Cookbook | 範例集 | OpenAI API | 無固定結構 | ✅ 多語言 | MIT |
+| [[openai-openai-cookbook\|OpenAI Cookbook]] | 範例集 | OpenAI API | 無固定結構 | ✅ 多語言 | MIT |
 | DeepLearning.AI Agent 課程 | 入門課程 | 多框架 | 5-8 | ✅ Python/Jupyter | 免費認證 |
 
 - 本課程是 [[AI-Agent]] 入門的系統化學習路徑，適合想從零開始理解 Agent 開發的開發者

@@ -2,7 +2,7 @@
 title: Claude Cookbooks
 slug: anthropics-claude-cookbooks
 created: 2023-08-15
-updated: 2026-09-27
+updated: 2026-12-15
 stars: 44023
 language: Jupyter Notebook
 topics: [LLM, Prompt Engineering, RAG, AI Agent]
@@ -61,7 +61,7 @@ jupyter notebook
 |------|-------|------|---------|--------|--------|------|
 | **Claude Cookbooks** | ⭐44k | 實戰範例集 | ✅ | ✅ | ✅ | ✅ Anthropic |
 | [[hardikpandya-stop-slop|Stop Slop]] | ⭐5.7k | Claude Skill | ❌ | ❌ | ❌ | ❌ |
-| OpenAI Cookbooks | ⭐60k+ | 實戰範例集 | ✅ | ✅ | ✅ | ✅ OpenAI |
+| [[openai-openai-cookbook\|OpenAI Cookbook]] | ⭐78k | 實戰範例集 | ✅ | ✅ | ✅ | ✅ OpenAI |
 | LangChain Docs | — | 框架文件 | ✅ | ✅ | ✅ | ❌ |
 
 ## 相關概念

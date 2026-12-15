@@ -2456,3 +2456,8 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[antoniaci-blackbird]]：🎯 多媒體與爬蟲（OSINT，含 AI 側寫）；README＋metadata、專案頁、backlinks（sherlock-project-sherlock、soxoj-maigret、pentesting）、索引與 known-repos 已更新。
 - ingest [[abhinavxd-libredesk]]：📊 應用（自架客服 + AI 助理）；README＋metadata、專案頁、backlinks（ArnasDon-wacrm、self-hosted）、索引與 known-repos 已更新。
 - 略過 twobirdsfly/Hentai-Park（成人內容聚合客戶端）：與 LLM 無關，未收錄。
+
+## 2026-12-15 — 每日 Trending 收錄
+
+- ingest [[openai-openai-cookbook]]：📖 學習資源；README＋registry.yaml／AGENTS.md／repo 結構快照、專案頁、backlinks（Prompt-Engineering、rag、AI-Agent、anthropics-claude-cookbooks、microsoft-ai-agents-for-beginners）、索引與 known-repos 已更新。
+- 略過 Genymobile/scrcpy（Android 投影）、qbittorrent/qBittorrent（BT 客戶端）、twobirdsfly/Hentai-Park（成人內容聚合客戶端）：與 LLM 無關，未收錄。

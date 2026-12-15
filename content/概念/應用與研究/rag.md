@@ -29,6 +29,9 @@ RAG 可緩解 LLM 的三類限制：**知識截止日**、**幻覺問題**與**�
 
 ## 各框架的做法
 
+- **OpenAI Cookbook** → 官方範例涵蓋 Embeddings 語意搜尋、PDF 解析 RAG、Cross-encoder 重排序、Graph DB RAG 與 File Search；以 OpenAI API 為主。
+  👉 詳見 [[openai-openai-cookbook\|OpenAI Cookbook]]
+
 - **Carrel** → 結合文件解析、向量／關鍵字／視覺／圖譜檢索，回傳來源證據讓 Agent 自行回答；不保證消除幻覺。詳見 [[FengZhenfei-carrel]]。
 
 - **紫微斗數資料集（領域語料）** → 提供確定性生成的文化文本，可供自建 RAG 使用但不附檢索管線；須區分資料授權與非商用引文，不能把命理當成科學事實。見 [[Renhuai123-ziwei-doushu]]。
