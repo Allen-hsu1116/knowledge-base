@@ -2,7 +2,7 @@
 title: GPUI
 slug: zed-industries-gpui
 created: 2026-12-11
-updated: 2026-12-13
+updated: 2026-12-16
 stars: 4542
 language: Rust
 topics:
@@ -73,7 +73,7 @@ cargo add gpui
 | egui | Rust | GPU | immediate mode | 工具類、除錯 UI 常用 |
 | iced | Rust | GPU（wgpu） | Elm 架構 | 純 Rust 宣告式 GUI |
 
-此比較為依各框架公開定位整理的編輯分析，非效能實測。GPUI 最主要的使用者是 [[zed-industries-zed\|Zed 編輯器]]（⭐93.6k）。知識庫中的 [[vastsa-PI-Desktop\|PI-Desktop]] 等 Agent 桌面 App 多採 Electron／Tauri 路線，GPUI 則代表「原生 GPU 繪製」的另一條路。
+此比較為依各框架公開定位整理的編輯分析，非效能實測。GPUI 最主要的使用者是 [[zed-industries-zed\|Zed 編輯器]]（⭐93.6k）；第三方應用如 [[danieldaeschle-rusty-teams\|Rusty Teams]] 也用它打造原生 Teams 客戶端。知識庫中的 [[vastsa-PI-Desktop\|PI-Desktop]] 等 Agent 桌面 App 多採 Electron／Tauri 路線，GPUI 則代表「原生 GPU 繪製」的另一條路。
 
 ← [[zed-industries-zed]] · [[rust-lang-rust]] · [[frontend-design]] · [[Coding-Agent-CLI]]
 

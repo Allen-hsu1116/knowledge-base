@@ -86,6 +86,8 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
   👉 詳見 [[zedeus-nitter]]
 - **God's Eye View** → 只融合公開事件與基礎設施訊號，明確拒絕 named-person search、臉部辨識與個人追蹤
   👉 詳見 [[bilawalsidhu-gods-eye-view]]
+- **Rusty Teams** → 不碰使用者密碼，access token 只留記憶體、Google refresh token 放 OS keyring；Agent 透過預設關閉的本地 MCP 只讀授權聊天
+  👉 詳見 [[danieldaeschle-rusty-teams]]
 
 ## 相關概念
 

@@ -133,6 +133,8 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
   👉 詳見 [[ArnasDon-wacrm]]
 - **Figma MCP server** → 官方遠端 Streamable HTTP server，提供設計脈絡、變數、截圖工具，並可寫回 Figma 畫布。
   👉 詳見 [[figma-mcp-server-guide]]
+- **Rusty Teams MCP** → 原生 Teams 客戶端內建的本地 MCP server（預設關閉），Agent 只讀授權聊天、只能提議回覆，送出由人執行。
+  👉 詳見 [[danieldaeschle-rusty-teams]]
 
 ## 相關概念
 

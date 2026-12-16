@@ -456,6 +456,7 @@ updated: 2026-12-14
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[danieldaeschle-rusty-teams\|Rusty Teams]] | ⭐1,876 | Rust＋GPUI 非官方原生 Teams 客戶端：聊天／通話／行事曆，內建預設關閉的本地 MCP，Agent 只能提議回覆、人工送出。 | 2026-12-16 |
 | [[abhinavxd-libredesk\|LibreDesk]] | ⭐4,207 | Go 單一執行檔自架客服台：email／live chat／WhatsApp 共享收件匣、Help Center 知識庫 AI 助理＋客服 Copilot、SLA／CSAT；Intercom／Zendesk 替代。 | 2026-12-14 |
 | [[ethanplusai-sellbird\|Sellbird]] | ⭐9,809 | 跑在 Claude／Codex 訂閱上的開源外展業務 Agent：找客戶、驗證 email、寫信寄信與回覆，預設人工核准。 | 2026-12-10 |
 | [[ArnasDon-wacrm\|wacrm]] | ⭐3,272 | 自架 WhatsApp CRM 模板：共享收件匣、銷售管線、群發、BYOK AI 回覆＋RAG 與唯讀預設 MCP。 | 2026-12-06 |
