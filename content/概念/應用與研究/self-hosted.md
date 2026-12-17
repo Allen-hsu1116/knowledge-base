@@ -155,6 +155,10 @@ language: zh-TW
   👉 詳見 [[Niko1221-Strata]]
 - **wacrm** → fork 後自架的 WhatsApp CRM 模板，資料放自己的 Supabase；WhatsApp 仍走 Meta 官方 Cloud API。
   👉 詳見 [[ArnasDon-wacrm]]
+- **Trivy** → 自架 AI 服務上線前掃描容器映像的 CVE、錯誤設定與外洩 secrets
+  👉 詳見 [[aquasecurity-trivy\|Trivy]]
+- **Fiber** → Express 風格的 Go Web 框架，內建 SSE／WebSocket／限流，適合寫模型服務前的輕量 API 層
+  👉 詳見 [[gofiber-fiber\|Fiber]]
 
 ## 相關概念
 

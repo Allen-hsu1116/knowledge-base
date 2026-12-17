@@ -135,6 +135,8 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
   👉 詳見 [[figma-mcp-server-guide]]
 - **Rusty Teams MCP** → 原生 Teams 客戶端內建的本地 MCP server（預設關閉），Agent 只讀授權聊天、只能提議回覆，送出由人執行。
   👉 詳見 [[danieldaeschle-rusty-teams]]
+- **Passenger MCP** → .NET IDE 把 Roslyn 語意、除錯器、profiler 開放成 MCP 工具；`--mcp-attach` 逐次詢問改動類工具，`--mcp` 給 Agent 無視窗獨立工作。
+  👉 詳見 [[Zaneris-passenger\|Passenger]]
 
 ## 相關概念
 

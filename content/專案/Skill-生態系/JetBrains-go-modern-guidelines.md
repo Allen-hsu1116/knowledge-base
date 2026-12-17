@@ -76,7 +76,7 @@ Marketplace integration 會在首次使用以 `go install` 準備 CLI，因此�
 
 ## 相關概念
 
-← [[AI-Skills]] · [[Coding-Agent-CLI]] · [[harness-engineering]] · [[Prompt-Engineering]]
+← [[AI-Skills]] · [[Coding-Agent-CLI]] · [[harness-engineering]] · [[Prompt-Engineering]] · [[gofiber-fiber]]
 
 ## 來源
 

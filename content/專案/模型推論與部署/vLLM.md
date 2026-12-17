@@ -70,13 +70,14 @@ vllm serve meta-llama/Meta-Llama-3-8B --enable-prefix-caching
 | [[llama-cpp|llama.cpp]] | 推論引擎 | CPU/GPU | llama.cpp 重 CPU 本地推理 |
 | [[sgl-project-sglang|SGLang]] | 服務框架 | 資料中心 | SGLang 有 RadixAttention 前綴快取 |
 | [[NVIDIA-TensorRT-LLM]] | NVIDIA 推論加速 | NVIDIA 資料中心 | TensorRT-LLM 在 NVIDIA 上更快 |
+| [[vllm-project-vllm-ascend\|vLLM Ascend]] | vLLM 硬體插件 | 華為昇騰 NPU | 同一套 vLLM API 跑在昇騰上 |
 | [[huggingface-transformers|Transformers]] | 模型框架 | 通用 | vLLM 使用 Transformers 模型定義 |
 | [[litellm|LiteLLM]] | API Gateway | 通用 | LiteLLM 可作為 vLLM 前面的 Gateway |
 | [[llm-internals]] | 概念頁 | — | PagedAttention 是 KV Cache 管理的突破 |
 
 ## 相關概念
 
-← [[llm-internals]] · [[LLM]] · [[Token-Optimization]] · [[kvcache-ai-ktransformers]]
+← [[llm-internals]] · [[LLM]] · [[Token-Optimization]] · [[kvcache-ai-ktransformers]] · [[vllm-project-vllm-ascend]]
 
 ## 來源
 

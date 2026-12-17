@@ -2466,3 +2466,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 
 - ingest [[danieldaeschle-rusty-teams]]：📊 應用（原生 Teams 客戶端＋本地 MCP）；README＋metadata、專案頁、backlinks（MCP、zed-industries-gpui、privacy）、索引與 known-repos 已更新。
 - 略過 twobirdsfly/Hentai-Park（成人內容聚合客戶端）：與 LLM 無關，未收錄。
+
+## 2026-12-17 — 每日 Trending 收錄
+
+- ingest [[vllm-project-vllm-ascend]]：🧠 模型推論與部署；README＋metadata＋v0.30.0 Quick Start、專案頁、backlinks（vLLM、模型推論與部署）、索引與 known-repos 已更新。
+- ingest [[Zaneris-passenger]]：🤖 Agent 框架與工具（.NET IDE＋MCP）；README＋metadata、專案頁、backlinks（MCP、Coding-Agent-CLI、zed-industries-zed）、索引與 known-repos 已更新。
+- ingest [[aquasecurity-trivy]]：🏗 基礎設施（安全掃描）；README＋metadata、專案頁、backlinks（pentesting、self-hosted、goharbor-harbor）、索引與 known-repos 已更新。
+- ingest [[gofiber-fiber]]：🏗 基礎設施（Go Web 框架）；README＋metadata、專案頁、backlinks（self-hosted、JetBrains-go-modern-guidelines）、索引與 known-repos 已更新。

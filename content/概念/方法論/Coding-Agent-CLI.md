@@ -152,6 +152,8 @@ CLI 模式的核心優勢在於可組合性和自動化。透過 Agent Routing�
 
 - **portless** → 為平行 Agent 與 git worktree 提供不衝突、可預測的本機 HTTPS URL
   👉 詳見 [[vercel-labs-portless\|portless]]
+- **Passenger** → 開源 C#／.NET IDE，讓 Claude Code／Codex 透過 MCP 建置、下中斷點、Hot Reload、profiling 並實際操作建出的 app
+  👉 詳見 [[Zaneris-passenger\|Passenger]]
 
 ## 相關概念
 

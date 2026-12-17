@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-14
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Zaneris-passenger\|Passenger]] | ⭐1,897 | MIT 開源 C#／.NET IDE：Step Back 除錯、Hot Reload、profiler、DB Deck，整個 IDE 以 MCP 開放給 Claude Code／Codex，改動類工具逐次授權。 | 2026-12-17 |
 | [[BaaRai-ARTEX\|ARTEX]] | ⭐39,237 | 自架自主 AI 滲透測試平台：Planner／Worker 閉環、資產圖＋探索圖雙圖譜、MITM 流量證據綁定、攔截閘門與預算、多 LLM 輪替、MCP | 2026-12-13 |
 | [[MervinPraison-PraisonAI\|PraisonAI]] | ⭐10,046 | 可完全離線／自架的 Python 多 Agent 框架：五層 Agent 堆疊、Bot／Code／MCP／Train 套件、遠端沙箱，主打受監管產業 Private AI。 | 2026-12-12 |
 | [[MiniMax-AI-minimax-code\|MiniMax Code]] | ⭐2,992 | MiniMax 開源 Coding Agent harness＋runtime：PTC 批次工具呼叫、快取友善壓縮、TUI／CLI／SDK／ACP，官方稱比 Claude Code 少 57% token。 | 2026-12-11 |
@@ -247,6 +248,7 @@ updated: 2026-12-14
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[vllm-project-vllm-ascend\|vLLM Ascend]] | ⭐3,365 | vLLM 官方 Hardware Pluggable 插件，讓 vLLM 在華為昇騰 NPU 跑 Transformer／MoE／多模態；預建容器含 CANN＋TorchNPU。 | 2026-12-17 |
 | [[PurpleDoubleD-locally-uncensored\|Locally Uncensored]] | ⭐6,339 | 一站式本地 AI 桌面 App：聊天、ComfyUI 生圖影片、Coding Agent、MCP Agent 與語音，免 Docker。 | 2026-12-10 |
 | [[jesdga95-basalt\|Basalt]] | ⭐3,414 | Fork 自 Strata 的 Blackwell 專屬本地推論引擎：experts 放 RAM、多 GPU、推測解碼、OpenAI／Anthropic API。 | 2026-12-07 |
 | [[Niko1221-Strata\|Strata]] | ⭐52,003 | GPU／RAM／SSD 分工與 MTP 推測解碼，讓大型 MoE 在消費級電腦本機執行，附桌面 App 與相容 API。 | 2026-12-06 |
@@ -644,6 +646,8 @@ updated: 2026-12-14
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[aquasecurity-trivy\|Trivy]] | ⭐40,487 | 開源安全掃描器：映像／FS／Git／K8s 的 CVE、IaC 錯誤設定、secrets、授權與 SBOM；非 LLM。 | 2026-12-17 |
+| [[gofiber-fiber\|Fiber]] | ⭐40,688 | Express 風格 Go Web 框架，fasthttp＋Zero Allocation，內建 SSE／WebSocket／限流；非 LLM。 | 2026-12-17 |
 | [[weave-os-router\|Weave Router]] | ⭐6,030 | Go 寫的 Agent 模型路由代理：HMM 分類器 <50ms 逐輪選模型，相容 Anthropic／OpenAI／Gemini API，一鍵接 Claude Code／Codex。 | 2026-12-12 |
 | [[zed-industries-gpui\|GPUI]] | ⭐4,542 | Zed 團隊的 GPU 加速 Rust UI 框架，Metal／DX11／wgpu 直繪、類 Tailwind 樣式；非 LLM。 | 2026-12-11 |
 | [[prettier-prettier\|Prettier]] | ⭐52,673 | 主觀式多語言程式碼格式化器，可作 Agent 編輯後的確定性格式步驟；非 LLM。 | 2026-12-09 |

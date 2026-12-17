@@ -77,6 +77,8 @@ Zed 的 provider key 不保證同時設定外部 Agent；確認其登入、計�
 
 - [[zed-industries-gpui|GPUI]] — Zed 底層的 GPU 加速 Rust UI 框架，已獨立開源
 
+延伸對照：[[Zaneris-passenger|Passenger]] 是專注 .NET、把除錯器與 profiler 也開放給 Agent 的開源 IDE。
+
 ## 來源
 
 - [GitHub](https://github.com/zed-industries/zed)

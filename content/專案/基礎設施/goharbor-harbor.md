@@ -67,6 +67,8 @@ cp harbor.yml.tmpl harbor.yml   # 設定 hostname、憑證、管理員密碼
 sudo ./install.sh --with-trivy  # 啟用 Trivy 掃描器
 ```
 
+內建的弱點掃描器即 [[aquasecurity-trivy|Trivy]]。
+
 ### 驗證 release 簽章
 
 ```bash
@@ -91,7 +93,7 @@ cosign verify-blob --bundle harbor-offline-installer-v2.15.5.tgz.sigstore.json \
 
 ## 相關概念
 
-← [[self-hosted]] · [[helm-helm]] · [[rancher-rancher]]
+← [[self-hosted]] · [[helm-helm]] · [[rancher-rancher]] · [[aquasecurity-trivy]]
 
 ## 來源
 
