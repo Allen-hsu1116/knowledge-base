@@ -458,6 +458,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[commaai-openpilot\|openpilot]] | ⭐65,331 | comma.ai 開源機器人 OS：端到端駕駛模型（880M 參數）升級 325+ 款車 ADAS，v1.0 Autospeed；非 LLM，實體 AI 落地案例。 | 2026-12-18 |
 | [[danieldaeschle-rusty-teams\|Rusty Teams]] | ⭐1,876 | Rust＋GPUI 非官方原生 Teams 客戶端：聊天／通話／行事曆，內建預設關閉的本地 MCP，Agent 只能提議回覆、人工送出。 | 2026-12-16 |
 | [[abhinavxd-libredesk\|LibreDesk]] | ⭐4,207 | Go 單一執行檔自架客服台：email／live chat／WhatsApp 共享收件匣、Help Center 知識庫 AI 助理＋客服 Copilot、SLA／CSAT；Intercom／Zendesk 替代。 | 2026-12-14 |
 | [[ethanplusai-sellbird\|Sellbird]] | ⭐9,809 | 跑在 Claude／Codex 訂閱上的開源外展業務 Agent：找客戶、驗證 email、寫信寄信與回覆，預設人工核准。 | 2026-12-10 |
@@ -559,6 +560,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[google-gemini-gemini-skills\|Gemini Skills]] | ⭐5,957 | Google Gemini 官方 Agent Skills：6 個 skill 覆寫訓練資料中的過期模型與 API 寫法（Interactions API、Live、Embedding RAG、Genie 4），支援 Claude Code／Codex／Cursor／Antigravity。 | 2026-12-18 |
 | [[KKKKhazix-khazix-skills\|Khazix Skills]] | ⭐23,459 | 數字生命卡茲克的 7 個日用 Skills：agent-cast 多模型協作、leader 目標任務書、neat-freak 文件記憶收尾、橫縱分析研究、寫作風格等。 | 2026-12-12 |
 | [[forcedotcom-sf-skills\|Salesforce Skills]] | ⭐1,345 | Salesforce 官方 Agent Skills＋builder plugins：Apex、Flow、LWC、Agentforce 開發與部署，支援 Claude Code／Codex／Cursor。 | 2026-12-11 |
 | [[RinDig-icm-architect\|icm-architect]] | ⭐7,318 | 以 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區，或重構既有 repo／筆記庫。 | 2026-12-07 |

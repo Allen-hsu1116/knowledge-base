@@ -77,7 +77,7 @@ scripts/duck-sim ctl health
 
 ## 相關概念
 
-← [[AI-Agent]] · [[self-education]]
+← [[AI-Agent]] · [[self-education]] · [[commaai-openpilot]]
 
 ## 來源
 

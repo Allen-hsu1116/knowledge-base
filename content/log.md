@@ -2473,3 +2473,8 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[Zaneris-passenger]]：🤖 Agent 框架與工具（.NET IDE＋MCP）；README＋metadata、專案頁、backlinks（MCP、Coding-Agent-CLI、zed-industries-zed）、索引與 known-repos 已更新。
 - ingest [[aquasecurity-trivy]]：🏗 基礎設施（安全掃描）；README＋metadata、專案頁、backlinks（pentesting、self-hosted、goharbor-harbor）、索引與 known-repos 已更新。
 - ingest [[gofiber-fiber]]：🏗 基礎設施（Go Web 框架）；README＋metadata、專案頁、backlinks（self-hosted、JetBrains-go-modern-guidelines）、索引與 known-repos 已更新。
+
+## 2026-12-18 — 每日 Trending 收錄
+
+- ingest [[google-gemini-gemini-skills]]：🛠 Skill 生態系；README＋metadata＋gemini-api-dev SKILL.md、專案頁、backlinks（AI-Skills、rag、google-skills）、索引與 known-repos 已更新。
+- ingest [[commaai-openpilot]]：📊 應用（開源 ADAS／機器人 OS，非 LLM 但屬實體 AI）；README＋metadata＋RELEASES v1.0、專案頁、backlinks（computer-vision、pollen-robotics-microduck）、索引與 known-repos 已更新。

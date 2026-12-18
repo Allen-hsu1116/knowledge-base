@@ -80,7 +80,7 @@ Google Skills 使用與 [[addyosmani-agent-skills|addyosmani/agent-skills]] 相�
 ## 相關概念
 
 
-← [[AI-Skills]] · [[AI-Skills]] · [[MCP]] · [[addyosmani-agent-skills]]
+← [[AI-Skills]] · [[AI-Skills]] · [[MCP]] · [[addyosmani-agent-skills]] · [[google-gemini-gemini-skills]]
 
 ## 來源
 

@@ -144,6 +144,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
   👉 詳見 [[forcedotcom-sf-skills]]
 - **Khazix Skills** → 卡茲克個人日用 Skills 合集：agent-cast 叫本機其他 CLI Agent 交叉審查、leader 寫 `/goal` 目標任務書、neat-freak 收尾對齊文件與記憶
   👉 詳見 [[KKKKhazix-khazix-skills]]
+- **Gemini 官方 gemini-skills** → 模型廠商以 Skill 覆寫訓練資料：列出現行／棄用 Gemini 模型與 Interactions API 正確寫法，官方評估正確率達 87–96%
+  👉 詳見 [[google-gemini-gemini-skills]]
 
 ## 相關概念
 

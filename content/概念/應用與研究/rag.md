@@ -75,6 +75,8 @@ RAG 可緩解 LLM 的三類限制：**知識截止日**、**幻覺問題**與**�
   👉 詳見 [[open-webui-open-webui]]
 - **wacrm** → CRM 內的 AI 回覆以自家 FAQ／政策文件為知識庫，Postgres 全文與 pgvector 語意檢索混合。
   👉 詳見 [[ArnasDon-wacrm]]
+- **Gemini Skills（gemini-embeddings-rag）** → 教 Coding Agent 用 Gemini Embedding 2 與 File Search 建 RAG（metadata filter、citations）
+  👉 詳見 [[google-gemini-gemini-skills]]
 
 ## 相關概念
 

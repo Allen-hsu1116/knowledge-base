@@ -57,6 +57,8 @@ CV 的主要任務涵蓋多個層次：影像分類（識別物體類別，如 R
   👉 詳見 [[blakeblackshear-frigate]]
 - **RuView** → ESP32-S3 上的輕量視覺 AI，嵌入式 CV 部署
   👉 詳見 [[ruvnet-RuView]]
+- **openpilot** → 以車前鏡頭影像端到端輸出駕駛軌跡與車速的 880M 參數模型，部署於 325+ 款車
+  👉 詳見 [[commaai-openpilot]]
 
 ## 相關概念
 
