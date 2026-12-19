@@ -28,6 +28,11 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 
 ## 各框架的做法
 
+
+- **Cinetic** → 動態設計 skill，讓 Agent 從 brief 產出發表影片與可改原始碼
+  👉 詳見 [[Leonxlnx-cinetic]]
+- **PhysicsNeMo** → NVIDIA 為 SciML 框架附上 Discover 與 ShardTensor 兩個官方 skill
+  👉 詳見 [[NVIDIA-physicsnemo]]
 - [[RinDig-icm-architect]] — 依 ICM 方法把流程設計成「資料夾即 Agent 架構」的工作區（sequence／shelf／catalog），以 walk test 驗收，跨 Agent 可攜。
 
 - [[DeanChensj-jiangshan-map]] — 具時間軸、古地名查詢及 MCP／Agent 接口的互動歷史地圖。

@@ -28,6 +28,11 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
 
 ## 各框架的做法
 
+
+- **anarlog** → `anarlog mcp` 以 stdio 提供本地會議資料庫，不開 port
+  👉 詳見 [[fastrepl-anarlog]]
+- **Unity Catalog** → Unity Ontology 內建 Streamable HTTP MCP 端點，依使用者表格權限過濾業務脈絡
+  👉 詳見 [[unitycatalog-unitycatalog]]
 - **Appwrite** → 整合認證、資料庫、儲存與 MCP 的應用後端平台。 詳見 [[appwrite-appwrite]]。
 
 - **uv** → Rust 實作的 Python 套件、環境與專案管理工具。 詳見 [[astral-sh-uv]]。

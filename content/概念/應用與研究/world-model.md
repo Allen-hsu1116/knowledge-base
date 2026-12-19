@@ -28,6 +28,8 @@ language: zh-TW
 
 ## 各框架的做法
 
+
+- [[NVIDIA-physicsnemo]] — NVIDIA 物理 AI 框架，以 FNO／GraphCast 等代理模型模擬流體、氣象與結構；非 LLM。
 - [[google-deepmind-mujoco]] — 用於機器人、控制與機器學習研究的多關節接觸物理引擎；不是 LLM。
 
 - **LingBot-Map（相鄰重建工具）** → README 示範將 LingBot-World 生成的影片重建為三維場景；它本身不預測動作後果，也不是世界生成模型。詳見 [[Robbyant-lingbot-map]]。

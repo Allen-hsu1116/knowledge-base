@@ -29,6 +29,9 @@ AI Agent 正在改變資料分析的工作方式。傳統流程需要分析師�
 
 ## 各框架的做法
 
+
+- **Unity Catalog** → 開源湖倉目錄，Spark／DuckDB 等多引擎共用同一份資料治理
+  👉 詳見 [[unitycatalog-unitycatalog]]
 - **DBX** → 資料庫查詢、AI SQL 與獨立 MCP Server；先以唯讀連線檢查模型產生的 SQL，見 [[t8y2-dbx]]。
 
 - **MathModelAgent** → 串接數學建模、程式計算、繪圖與論文排版；模型假設與數值仍需人工重跑驗證。

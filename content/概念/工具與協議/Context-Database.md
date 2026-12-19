@@ -28,6 +28,9 @@ Context Database 解決了 AI Agent 開發的五大上下文挑戰：碎片化�
 
 ## 各框架的做法
 
+
+- **Unity Catalog** → 資料治理目錄＋Unity Ontology，以 MCP 提供受權限控管的業務脈絡
+  👉 詳見 [[unitycatalog-unitycatalog]]
 - **OpenViking** → 字節跳動開源，檔案系統範式 + L0/L1/L2 分層載入 + 目錄遞迴檢索
   👉 詳見 [[volcengine-OpenViking]]
 - **Mem0** → AI Agent 記憶層，向量搜尋 + RAG，SOTA 記憶管理

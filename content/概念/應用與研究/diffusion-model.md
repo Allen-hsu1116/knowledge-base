@@ -29,6 +29,9 @@ language: zh-TW
 
 ## 各框架的做法
 
+
+- **PhysicsNeMo** → 擴散 U-Net／DiT 用於區域氣象預報、降尺度與全波形反演
+  👉 詳見 [[NVIDIA-physicsnemo]]
 - **stable-diffusion.cpp** → 將 SD、Flux、Qwen Image、Wan 等模型的推論放進 C/C++ 引擎，搭配 LoRA、採樣器及記憶體調整；支援程度依模型與後端而異。詳見 [[leejet-stable-diffusion.cpp]]。
 
 - **Sana** → NVIDIA 高效擴散模型家族，線性注意力 + DC-AE，涵蓋圖片/影片/世界模型

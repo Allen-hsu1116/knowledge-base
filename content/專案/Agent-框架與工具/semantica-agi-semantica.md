@@ -92,7 +92,7 @@ Semantica 補充而非取代現有技術棧。保留你的 LLM、向量庫和 Ag
 ## 相關概念
 
 
-← [[Knowledge-Graph]] · [[context-engineering-basics]] · [[GraphRAG]] · [[rag]] · [[MCP]]
+← [[Knowledge-Graph]] · [[context-engineering-basics]] · [[GraphRAG]] · [[rag]] · [[MCP]] · [[unitycatalog-unitycatalog]]
 
 ## 來源
 

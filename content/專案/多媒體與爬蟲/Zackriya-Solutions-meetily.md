@@ -78,7 +78,7 @@ pnpm install
 | Whisper (OpenAI) | 可本地 | Whisper | — | 多平台 | ✅ |
 | [[microsoft-VibeVoice\|VibeVoice]] | 可本地 | VibeVoice | — | 多平台 | ✅ |
 
-← [[語音辨識|語音辨識]] · [[self-hosted|自架]]
+← [[語音辨識|語音辨識]] · [[self-hosted|自架]] · [[fastrepl-anarlog]]
 
 
 ## 相關概念

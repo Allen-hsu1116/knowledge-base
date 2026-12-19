@@ -31,6 +31,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 
 ## 各框架的做法
 
+
+- **anarlog** → 會議錄音、逐字稿存本機 SQLite，雲端同步與託管 AI 皆可選
+  👉 詳見 [[fastrepl-anarlog]]
 - **Bitcoin Core** → 自架全節點可避免錢包查詢洩漏給第三方服務。
   👉 詳見 [[bitcoin-bitcoin\|Bitcoin Core]]
 

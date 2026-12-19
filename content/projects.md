@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # 專案索引
@@ -248,6 +248,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[NVIDIA-physicsnemo\|PhysicsNeMo]] | ⭐3,824 | NVIDIA PyTorch 物理 AI／SciML 框架：FNO、MeshGraphNet、Transolver、GraphCast 代理模型＋CFD／氣象／結構食譜，ShardTensor 多 GPU；非 LLM | 2026-12-19 |
 | [[vllm-project-vllm-ascend\|vLLM Ascend]] | ⭐3,365 | vLLM 官方 Hardware Pluggable 插件，讓 vLLM 在華為昇騰 NPU 跑 Transformer／MoE／多模態；預建容器含 CANN＋TorchNPU。 | 2026-12-17 |
 | [[PurpleDoubleD-locally-uncensored\|Locally Uncensored]] | ⭐6,339 | 一站式本地 AI 桌面 App：聊天、ComfyUI 生圖影片、Coding Agent、MCP Agent 與語音，免 Docker。 | 2026-12-10 |
 | [[jesdga95-basalt\|Basalt]] | ⭐3,414 | Fork 自 Strata 的 Blackwell 專屬本地推論引擎：experts 放 RAM、多 GPU、推測解碼、OpenAI／Anthropic API。 | 2026-12-07 |
@@ -304,6 +305,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[fastrepl-anarlog\|anarlog]] | ⭐10,571 | 本地優先開源 AI 會議筆記（Granola 替代）：免 Bot 擷取裝置音訊、Whisper 本地轉錄、SQLite、BYOK／Ollama 摘要、CLI＋MCP，2.0 改 GPUI 原生 UI | 2026-12-19 |
 | [[antoniaci-blackbird\|Blackbird]] | ⭐10,868 | username／email 反查 600+ 平台帳號的 OSINT CLI，WhatsMyName 站點庫、PDF／CSV 匯出、免費 AI 側寫；結果需人工核對 | 2026-12-14 |
 | [[XiaoYouChR-Ghost-Downloader-3\|Ghost Downloader 3]] | ⭐12,719 | 多協議、跨平台的下載工具，可支援知識素材蒐集但不是 LLM 框架。 | 2026-11-20 |
 | [[Likely7-Veyra-NRVideo\|Veyra]] | ⭐1,617 | Windows GPU 超解析、降噪、HDR 與補幀；非 LLM 工具。 | 2026-11-14 |
@@ -560,6 +562,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Leonxlnx-cinetic\|Cinetic]] | ⭐4,026 | Coding Agent 動態設計 skill：從 brief 寫腳本、做動畫、配樂剪輯並檢查匯出，交付發表影片＋可改原始碼；Codex／Claude Code plugin | 2026-12-19 |
 | [[google-gemini-gemini-skills\|Gemini Skills]] | ⭐5,957 | Google Gemini 官方 Agent Skills：6 個 skill 覆寫訓練資料中的過期模型與 API 寫法（Interactions API、Live、Embedding RAG、Genie 4），支援 Claude Code／Codex／Cursor／Antigravity。 | 2026-12-18 |
 | [[KKKKhazix-khazix-skills\|Khazix Skills]] | ⭐23,459 | 數字生命卡茲克的 7 個日用 Skills：agent-cast 多模型協作、leader 目標任務書、neat-freak 文件記憶收尾、橫縱分析研究、寫作風格等。 | 2026-12-12 |
 | [[forcedotcom-sf-skills\|Salesforce Skills]] | ⭐1,345 | Salesforce 官方 Agent Skills＋builder plugins：Apex、Flow、LWC、Agentforce 開發與部署，支援 Claude Code／Codex／Cursor。 | 2026-12-11 |
@@ -648,6 +651,7 @@ updated: 2026-12-17
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[unitycatalog-unitycatalog\|Unity Catalog]] | ⭐4,020 | LF AI & Data 開源資料＋AI 治理目錄：Delta／Iceberg／Hudi、多引擎；Unity Ontology 以 MCP 提供受權限過濾的 Agent 業務脈絡 | 2026-12-19 |
 | [[aquasecurity-trivy\|Trivy]] | ⭐40,487 | 開源安全掃描器：映像／FS／Git／K8s 的 CVE、IaC 錯誤設定、secrets、授權與 SBOM；非 LLM。 | 2026-12-17 |
 | [[gofiber-fiber\|Fiber]] | ⭐40,688 | Express 風格 Go Web 框架，fasthttp＋Zero Allocation，內建 SSE／WebSocket／限流；非 LLM。 | 2026-12-17 |
 | [[weave-os-router\|Weave Router]] | ⭐6,030 | Go 寫的 Agent 模型路由代理：HMM 分類器 <50ms 逐輪選模型，相容 Anthropic／OpenAI／Gemini API，一鍵接 Claude Code／Codex。 | 2026-12-12 |

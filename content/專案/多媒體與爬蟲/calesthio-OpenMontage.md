@@ -106,7 +106,7 @@ OpenMontage 的獨特之處在於它是管線驅動的 agent 系統——不是�
 ## 相關概念
 
 
-← [[AI-video-generation]] · [[AI-Agent]] · [[generative-AI]] · [[AI-Skills]] · [[content-automation]] · [[palmier-io-palmier-pro]]
+← [[AI-video-generation]] · [[AI-Agent]] · [[generative-AI]] · [[AI-Skills]] · [[content-automation]] · [[palmier-io-palmier-pro]] · [[Leonxlnx-cinetic]]
 
 ## 來源
 

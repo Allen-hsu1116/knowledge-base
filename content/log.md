@@ -2478,3 +2478,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 
 - ingest [[google-gemini-gemini-skills]]：🛠 Skill 生態系；README＋metadata＋gemini-api-dev SKILL.md、專案頁、backlinks（AI-Skills、rag、google-skills）、索引與 known-repos 已更新。
 - ingest [[commaai-openpilot]]：📊 應用（開源 ADAS／機器人 OS，非 LLM 但屬實體 AI）；README＋metadata＋RELEASES v1.0、專案頁、backlinks（computer-vision、pollen-robotics-microduck）、索引與 known-repos 已更新。
+
+## 2026-12-19 — 每日 Trending 收錄
+
+- ingest [[fastrepl-anarlog]]：🎯 多媒體與爬蟲（本地優先會議筆記）；README＋metadata、專案頁、backlinks（語音辨識、privacy、MCP、Zackriya-Solutions-meetily）、索引與 known-repos 已更新。
+- ingest [[Leonxlnx-cinetic]]：🛠 Skill 生態系（動態設計 skill）；README＋metadata、專案頁、backlinks（AI-Skills、AI-video-generation、heygen-com-hyperframes、calesthio-OpenMontage）、索引與 known-repos 已更新。
+- ingest [[unitycatalog-unitycatalog]]：🏗 基礎設施（資料＋AI 治理目錄）；README＋metadata、專案頁、backlinks（Context-Database、Knowledge-Graph、MCP、data-analysis、semantica-agi-semantica）、索引與 known-repos 已更新。
+- ingest [[NVIDIA-physicsnemo]]：🧠 模型推論與部署（物理 AI 框架，非 LLM）；README＋metadata＋v2.3.0、專案頁、backlinks（world-model、diffusion-model、模型推論與部署、AI-Skills、NVIDIA-cosmos）、索引與 known-repos 已更新。

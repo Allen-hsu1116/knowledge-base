@@ -28,6 +28,9 @@ language: zh-TW
 
 ## 各框架的做法
 
+
+- **Unity Catalog** → Typed Pages 以 Class／Property／Relationship 對應資料表，支援 RDF／OWL
+  👉 詳見 [[unitycatalog-unitycatalog]]
 - **Auto Ontology** → 從企業 metadata 生成術語、SQL attributes 與關係，再經人工認證服務資料查詢；圖結構本身不保證指標正確。詳見 [[NVIDIA-auto-ontology]]。
 
 - **Carrel** → 文件圖譜保留實體、關係、來源、時間與衝突指標；持續學習企業本體的 Agent Loop plugin 尚未實作。詳見 [[FengZhenfei-carrel]]。

@@ -74,7 +74,7 @@ NVIDIA Cosmos 的差異化在於它是唯一把「世界理解（Reasoner）」�
 
 ## 相關概念
 
-← [[computer-vision]] · [[NVlabs-Sana]] · [[world-model]]
+← [[computer-vision]] · [[NVlabs-Sana]] · [[world-model]] · [[NVIDIA-physicsnemo]]
 
 ## 來源
 

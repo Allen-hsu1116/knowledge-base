@@ -102,7 +102,7 @@ Hyperframes 把 [[AI-Agent]] 的 HTML 能力直接轉換成影片生成能力，
 ## 相關概念
 
 
-← [[AI-Agent]] · [[AI-Skills]] · [[MCP]] · [[Prompt-Engineering]]
+← [[AI-Agent]] · [[AI-Skills]] · [[MCP]] · [[Prompt-Engineering]] · [[Leonxlnx-cinetic]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-05-07）；原欄位 2026-03-10、2026-05-07 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
 
