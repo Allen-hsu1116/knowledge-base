@@ -31,6 +31,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 
 ## 各框架的做法
 
+- **OpenHaystack** → Find My 網路位置報告端對端加密，但自製韌體廣播固定公鑰，容易被旁人持續追蹤——隱私與跟蹤風險的案例
+  👉 詳見 [[seemoo-lab-openhaystack\|OpenHaystack]]
+
 
 - **anarlog** → 會議錄音、逐字稿存本機 SQLite，雲端同步與託管 AI 皆可選
   👉 詳見 [[fastrepl-anarlog]]

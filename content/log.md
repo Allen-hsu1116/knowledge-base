@@ -2485,3 +2485,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[Leonxlnx-cinetic]]：🛠 Skill 生態系（動態設計 skill）；README＋metadata、專案頁、backlinks（AI-Skills、AI-video-generation、heygen-com-hyperframes、calesthio-OpenMontage）、索引與 known-repos 已更新。
 - ingest [[unitycatalog-unitycatalog]]：🏗 基礎設施（資料＋AI 治理目錄）；README＋metadata、專案頁、backlinks（Context-Database、Knowledge-Graph、MCP、data-analysis、semantica-agi-semantica）、索引與 known-repos 已更新。
 - ingest [[NVIDIA-physicsnemo]]：🧠 模型推論與部署（物理 AI 框架，非 LLM）；README＋metadata＋v2.3.0、專案頁、backlinks（world-model、diffusion-model、模型推論與部署、AI-Skills、NVIDIA-cosmos）、索引與 known-repos 已更新。
+
+## 2026-12-20 — 每日 Trending 收錄
+
+- ingest [[0x4m4-hexstrike-ai]]：🤖 Agent 框架與工具（MCP 資安自動化伺服器）；README＋metadata、專案頁、backlinks（pentesting、MCP）、索引與 known-repos 已更新。
+- ingest [[HiveForensics-AI-knolo-core]]：🧠 記憶與知識管理（可驗證 Knowledge Image，463 stars 低於門檻但概念具價值）；README＋metadata、專案頁、backlinks（llm-knowledge-base、Context-Database、MCP）、索引與 known-repos 已更新。
+- ingest [[google-GNM]]：🎯 多媒體與爬蟲（3D 參數化人體模型，非 LLM）；README＋metadata、專案頁、backlinks（computer-vision）、索引與 known-repos 已更新。
+- ingest [[seemoo-lab-openhaystack]]：📊 應用（Find My 網路逆向研究，非 LLM）；README＋metadata、專案頁、backlinks（privacy、pentesting）、索引與 known-repos 已更新。

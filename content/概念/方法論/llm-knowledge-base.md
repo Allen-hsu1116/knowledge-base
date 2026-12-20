@@ -31,6 +31,9 @@ LLM 知識庫系統是一種知識管理方法論，核心觀念是讓 LLM 當�
 
 ## 各框架的做法
 
+- **Knolo** → 把知識庫打包成可攜、可驗證的 Knowledge Image，以 digest 釘選並透過 MCP 在 Agent 間交接，KAR 取回最小證據集
+  👉 詳見 [[HiveForensics-AI-knolo-core\|Knolo]]
+
 - **電子書下載寶庫** → 按標籤整理的電子書連結與搜尋目錄，非 LLM 工具；個別書籍授權須另核對。 詳見 [[jbiaojerry-ebook-treasure-chest]]。
 
 - **Hindsight** → 以保留證據的 observations 與背景更新的 mental models 形成 knowledge pages，可投影成 Markdown。詳見 [[vectorize-io-hindsight]]。

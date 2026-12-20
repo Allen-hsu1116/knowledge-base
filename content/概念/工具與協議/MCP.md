@@ -28,6 +28,11 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
 
 ## 各框架的做法
 
+- **HexStrike AI** → 以 FastMCP 暴露 nmap／nuclei／sqlmap／ghidra 等 150+ 資安工具給 Claude、Cursor、Copilot
+  👉 詳見 [[0x4m4-hexstrike-ai\|HexStrike AI]]
+- **Knolo** → `@knolo/mcp` 唯讀 stdio 伺服器，掛載以 digest 釘選的 Knowledge Image，查詢附可驗證收據
+  👉 詳見 [[HiveForensics-AI-knolo-core\|Knolo]]
+
 
 - **anarlog** → `anarlog mcp` 以 stdio 提供本地會議資料庫，不開 port
   👉 詳見 [[fastrepl-anarlog]]

@@ -28,6 +28,9 @@ Context Database 解決了 AI Agent 開發的五大上下文挑戰：碎片化�
 
 ## 各框架的做法
 
+- **Knolo** → 以不可變段、commit 與 state root 管理知識狀態，確定性查詢收據，不需向量資料庫
+  👉 詳見 [[HiveForensics-AI-knolo-core\|Knolo]]
+
 
 - **Unity Catalog** → 資料治理目錄＋Unity Ontology，以 MCP 提供受權限控管的業務脈絡
   👉 詳見 [[unitycatalog-unitycatalog]]

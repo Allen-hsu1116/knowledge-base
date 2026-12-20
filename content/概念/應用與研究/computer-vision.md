@@ -29,6 +29,9 @@ CV 的主要任務涵蓋多個層次：影像分類（識別物體類別，如 R
 
 ## 各框架的做法
 
+- **GNM** → Google 開源 3D 參數化頭部模型（含眼球／牙齒／舌頭）＋GNM Prediction 單眼影像擬合 3D 網格；非 LLM
+  👉 詳見 [[google-GNM\|GNM]]
+
 - [[Likely7-Veyra-NRVideo]] — 以 GPU 對既有影片進行超解析、降噪與補幀，非文字生成影片模型。
 
 - **Disc Image Studio（相鄰影像處理工具）** → 將影像與光碟幾何標定結合，輸出可產生可見盤面圖案的資料；不是辨識模型或 LLM。詳見 [[JiaFeiMiao-K-Cat-DiscImageStudio]]。

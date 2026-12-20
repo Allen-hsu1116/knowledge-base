@@ -17,6 +17,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[0x4m4-hexstrike-ai\|HexStrike AI]] | ⭐15,753 | MCP 資安自動化伺服器：150+ Kali 工具（nmap、nuclei、sqlmap、ghidra、prowler）供任意 MCP Agent 呼叫，決策引擎選工具調參、12+ 工作流 Agent（Bug Bounty／CTF／CVE）；無內建沙箱，僅限授權目標 | 2026-12-20 |
 | [[Zaneris-passenger\|Passenger]] | ⭐1,897 | MIT 開源 C#／.NET IDE：Step Back 除錯、Hot Reload、profiler、DB Deck，整個 IDE 以 MCP 開放給 Claude Code／Codex，改動類工具逐次授權。 | 2026-12-17 |
 | [[BaaRai-ARTEX\|ARTEX]] | ⭐39,237 | 自架自主 AI 滲透測試平台：Planner／Worker 閉環、資產圖＋探索圖雙圖譜、MITM 流量證據綁定、攔截閘門與預算、多 LLM 輪替、MCP | 2026-12-13 |
 | [[MervinPraison-PraisonAI\|PraisonAI]] | ⭐10,046 | 可完全離線／自架的 Python 多 Agent 框架：五層 Agent 堆疊、Bot／Code／MCP／Train 套件、遠端沙箱，主打受監管產業 Private AI。 | 2026-12-12 |
@@ -192,6 +193,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[HiveForensics-AI-knolo-core\|Knolo]] | ⭐463 | Agent 間分享知識的開源框架：可攜可驗證 Knowledge Image、digest 釘選、MCP 掛載、確定性收據、KAR 最小證據檢索；本地優先、免向量 DB | 2026-12-20 |
 | [[hindsightai-hindsight\|Hindsight]] | ⭐68,360 | 會學習的 Agent 記憶：事實／經驗／觀察／心智模型，retain／recall／reflect，LongMemEval SOTA，內建 MCP。 | 2026-12-10 |
 | [[toeverything-AFFiNE\|AFFiNE]] | ⭐75,172 | 整合文件、無邊畫布與 AI 的 local-first 知識工作空間。 | 2026-11-20 |
 | [[garrytan-gbrain\|GBrain]] | ⭐32,152 | 可溯源、可修正的跨 Agent 記憶，keyless 檢索、合成與 MCP。 | 2026-11-10 |
@@ -305,6 +307,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[google-GNM\|GNM]] | ⭐2,960 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
 | [[fastrepl-anarlog\|anarlog]] | ⭐10,571 | 本地優先開源 AI 會議筆記（Granola 替代）：免 Bot 擷取裝置音訊、Whisper 本地轉錄、SQLite、BYOK／Ollama 摘要、CLI＋MCP，2.0 改 GPUI 原生 UI | 2026-12-19 |
 | [[antoniaci-blackbird\|Blackbird]] | ⭐10,868 | username／email 反查 600+ 平台帳號的 OSINT CLI，WhatsMyName 站點庫、PDF／CSV 匯出、免費 AI 側寫；結果需人工核對 | 2026-12-14 |
 | [[XiaoYouChR-Ghost-Downloader-3\|Ghost Downloader 3]] | ⭐12,719 | 多協議、跨平台的下載工具，可支援知識素材蒐集但不是 LLM 框架。 | 2026-11-20 |
@@ -460,6 +463,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[seemoo-lab-openhaystack\|OpenHaystack]] | ⭐14,963 | TU Darmstadt 逆向 Apple Find My 網路：micro:bit／ESP32／Linux 自製 AirTag、端對端加密位置報告；固定公鑰有被跟蹤風險，非 LLM 安全研究案例 | 2026-12-20 |
 | [[commaai-openpilot\|openpilot]] | ⭐65,331 | comma.ai 開源機器人 OS：端到端駕駛模型（880M 參數）升級 325+ 款車 ADAS，v1.0 Autospeed；非 LLM，實體 AI 落地案例。 | 2026-12-18 |
 | [[danieldaeschle-rusty-teams\|Rusty Teams]] | ⭐1,876 | Rust＋GPUI 非官方原生 Teams 客戶端：聊天／通話／行事曆，內建預設關閉的本地 MCP，Agent 只能提議回覆、人工送出。 | 2026-12-16 |
 | [[abhinavxd-libredesk\|LibreDesk]] | ⭐4,207 | Go 單一執行檔自架客服台：email／live chat／WhatsApp 共享收件匣、Help Center 知識庫 AI 助理＋客服 Copilot、SLA／CSAT；Intercom／Zendesk 替代。 | 2026-12-14 |
