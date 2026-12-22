@@ -2,7 +2,7 @@
 title: KV Cache — 加快語言模型生成速度 (2/2)
 slug: kv-cache
 created: 2026-05-10
-updated: 2026-05-10
+updated: '2026-12-22'
 stars: —
 language: zh-TW
 topics: [llm, kv-cache, gqa, mla, sliding-window, teaching]
@@ -135,7 +135,7 @@ system_prompt = """
 ## 相關概念
 
 
-← [[flash-attention]] · [[LLM]] · [[Token-Optimization]] · [[llm-internals]] · [[positional-embedding-evolution]] · [[gemma4-mtp-drafters]]
+← [[flash-attention]] · [[LLM]] · [[Token-Optimization]] · [[llm-internals]] · [[positional-embedding-evolution]] · [[gemma4-mtp-drafters]] · [[deepseek-ai-3FS]]
 
 ## 參考資料
 

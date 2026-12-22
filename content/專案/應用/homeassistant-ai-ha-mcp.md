@@ -2,7 +2,7 @@
 title: HA-MCP
 slug: homeassistant-ai-ha-mcp
 created: 2026-11-10
-updated: 2026-11-10
+updated: '2026-12-22'
 stars: 5975
 language: zh-TW
 topics: [MCP, AI-Agent, Home-Automation]
@@ -84,7 +84,7 @@ sh /tmp/ha-mcp-install-macos.sh
 
 ## 相關概念
 
-← [[MCP]] · [[AI-Agent]]
+← [[MCP]] · [[AI-Agent]] · [[HuskerMinion-techo5]]
 
 ## 來源
 

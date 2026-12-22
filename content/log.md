@@ -2492,3 +2492,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[HiveForensics-AI-knolo-core]]：🧠 記憶與知識管理（可驗證 Knowledge Image，463 stars 低於門檻但概念具價值）；README＋metadata、專案頁、backlinks（llm-knowledge-base、Context-Database、MCP）、索引與 known-repos 已更新。
 - ingest [[google-GNM]]：🎯 多媒體與爬蟲（3D 參數化人體模型，非 LLM）；README＋metadata、專案頁、backlinks（computer-vision）、索引與 known-repos 已更新。
 - ingest [[seemoo-lab-openhaystack]]：📊 應用（Find My 網路逆向研究，非 LLM）；README＋metadata、專案頁、backlinks（privacy、pentesting）、索引與 known-repos 已更新。
+
+## 2026-12-22 — 每日 Trending 收錄
+
+- ingest [[NVIDIA-garak]]：🤖 Agent 框架與工具（LLM 弱點掃描器）；README＋metadata＋v0.18.0、專案頁、backlinks（prompt-security、pentesting、promptfoo-promptfoo）、索引與 known-repos 已更新。
+- ingest [[openhackai-OpenHack]]：🤖 Agent 框架與工具（AI 源碼審查＋Pentest Harness）；README＋metadata＋v2.1.1、專案頁、backlinks（pentesting、sandbox）、索引與 known-repos 已更新。
+- ingest [[deepseek-ai-3FS]]：🏗 基礎設施（AI 分散式檔案系統／KVCache 儲存）；README（vnext）＋metadata、專案頁、backlinks（kv-cache、模型推論與部署、LMCache-LMCache）、索引與 known-repos 已更新。
+- ingest [[HuskerMinion-techo5]]：📊 應用（Echo 替代韌體、本地 HA 語音衛星，非 LLM）；README＋metadata＋v1.6.85、專案頁、backlinks（privacy、embedded-AI、語音辨識、homeassistant-ai-ha-mcp）、索引與 known-repos 已更新。

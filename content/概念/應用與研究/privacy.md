@@ -2,7 +2,7 @@
 title: 隱私
 slug: privacy
 created: 2026-06-05
-updated: 2026-10-06
+updated: '2026-12-22'
 language: zh-TW
 ---
 
@@ -30,6 +30,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 - **去識別化** — 移除或模糊化資料中的個人識別資訊（PII）
 
 ## 各框架的做法
+
+- **TECHO5** → 把 Amazon Echo 刷成 Alpine Linux＋Home Assistant 語音衛星，無 Alexa、無 Amazon 雲端，喚醒詞在裝置端
+  👉 詳見 [[HuskerMinion-techo5\|TECHO5]]
 
 - **OpenHaystack** → Find My 網路位置報告端對端加密，但自製韌體廣播固定公鑰，容易被旁人持續追蹤——隱私與跟蹤風險的案例
   👉 詳見 [[seemoo-lab-openhaystack\|OpenHaystack]]

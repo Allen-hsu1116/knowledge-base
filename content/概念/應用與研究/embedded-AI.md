@@ -2,7 +2,7 @@
 title: 邊緣裝置 AI
 slug: embedded-AI
 created: 2025-06-07
-updated: 2026-10-13
+updated: '2026-12-22'
 language: zh-TW
 ---
 
@@ -28,6 +28,9 @@ language: zh-TW
 - **聯邦學習整合**：在保護隱私的前提下，讓多個邊緣裝置協作訓練模型
 
 ## 各框架的做法
+
+- **TECHO5** → 在舊 Echo（MT8163 等 SoC）上以 Go 常駐程式跑 microWakeWord 裝置端喚醒詞、回音消除與 A/B 更新
+  👉 詳見 [[HuskerMinion-techo5\|TECHO5]]
 
 - **OpenVINO** → 用於模型最佳化與跨 CPU、Intel GPU／NPU 推論部署的工具套件。 詳見 [[openvinotoolkit-openvino]]。
 

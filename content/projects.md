@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 
 # 專案索引
@@ -17,6 +17,8 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[openhackai-OpenHack\|OpenHack]] | ⭐4,093 | 本地 AI 資安掃描器／Pentest Harness：多 Agent 源碼審查＋對抗式驗證、Docker 沙箱外部滲透＋獨立重現 PoC、scope egress proxy、花費上限；可沿用 Codex／Claude Code 訂閱，AGPL-3.0 | 2026-12-22 |
+| [[NVIDIA-garak\|garak]] | ⭐11,894 | NVIDIA LLM 弱點掃描器：190+ probe（越獄、Prompt Injection、資料外洩、幻覺、毒性、Agent）＋detector，OWASP LLM Top 10／AVID 標籤，支援本地與各家 API／REST 端點 | 2026-12-22 |
 | [[0x4m4-hexstrike-ai\|HexStrike AI]] | ⭐15,753 | MCP 資安自動化伺服器：150+ Kali 工具（nmap、nuclei、sqlmap、ghidra、prowler）供任意 MCP Agent 呼叫，決策引擎選工具調參、12+ 工作流 Agent（Bug Bounty／CTF／CVE）；無內建沙箱，僅限授權目標 | 2026-12-20 |
 | [[Zaneris-passenger\|Passenger]] | ⭐1,897 | MIT 開源 C#／.NET IDE：Step Back 除錯、Hot Reload、profiler、DB Deck，整個 IDE 以 MCP 開放給 Claude Code／Codex，改動類工具逐次授權。 | 2026-12-17 |
 | [[BaaRai-ARTEX\|ARTEX]] | ⭐39,237 | 自架自主 AI 滲透測試平台：Planner／Worker 閉環、資產圖＋探索圖雙圖譜、MITM 流量證據綁定、攔截閘門與預算、多 LLM 輪替、MCP | 2026-12-13 |
@@ -463,6 +465,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[HuskerMinion-techo5\|TECHO5]] | ⭐1,723 | Amazon Echo 開源替代韌體：Alpine Linux＋Go 常駐程式，本地 Home Assistant 語音衛星、裝置端雙喚醒詞、A/B 安全更新，無 Alexa／Amazon 雲；非 LLM | 2026-12-22 |
 | [[seemoo-lab-openhaystack\|OpenHaystack]] | ⭐14,963 | TU Darmstadt 逆向 Apple Find My 網路：micro:bit／ESP32／Linux 自製 AirTag、端對端加密位置報告；固定公鑰有被跟蹤風險，非 LLM 安全研究案例 | 2026-12-20 |
 | [[commaai-openpilot\|openpilot]] | ⭐65,331 | comma.ai 開源機器人 OS：端到端駕駛模型（880M 參數）升級 325+ 款車 ADAS，v1.0 Autospeed；非 LLM，實體 AI 落地案例。 | 2026-12-18 |
 | [[danieldaeschle-rusty-teams\|Rusty Teams]] | ⭐1,876 | Rust＋GPUI 非官方原生 Teams 客戶端：聊天／通話／行事曆，內建預設關閉的本地 MCP，Agent 只能提議回覆、人工送出。 | 2026-12-16 |
@@ -655,6 +658,7 @@ updated: 2026-12-19
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[deepseek-ai-3FS\|3FS]] | ⭐11,604 | DeepSeek AI 分散式檔案系統：SSD＋RDMA 解耦架構、CRAQ 強一致、FUSE／USRBIO；訓練 checkpoint＋推論 KVCache（300 節點 ~100 PiB），vnext 加 EC | 2026-12-22 |
 | [[unitycatalog-unitycatalog\|Unity Catalog]] | ⭐4,020 | LF AI & Data 開源資料＋AI 治理目錄：Delta／Iceberg／Hudi、多引擎；Unity Ontology 以 MCP 提供受權限過濾的 Agent 業務脈絡 | 2026-12-19 |
 | [[aquasecurity-trivy\|Trivy]] | ⭐40,487 | 開源安全掃描器：映像／FS／Git／K8s 的 CVE、IaC 錯誤設定、secrets、授權與 SBOM；非 LLM。 | 2026-12-17 |
 | [[gofiber-fiber\|Fiber]] | ⭐40,688 | Express 風格 Go Web 框架，fasthttp＋Zero Allocation，內建 SSE／WebSocket／限流；非 LLM。 | 2026-12-17 |

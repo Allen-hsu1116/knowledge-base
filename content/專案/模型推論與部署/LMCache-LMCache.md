@@ -2,7 +2,7 @@
 title: LMCache
 slug: LMCache-LMCache
 created: 2026-06-13
-updated: 2026-06-13
+updated: '2026-12-22'
 stars: 8600
 language: Python
 topics: [KV Cache 加速, 跨實例共享, TTFT 降低, vLLM]
@@ -79,7 +79,7 @@ docker run --name lmcache-server --network host -d \
 
 ## 相關概念
 
-← [[模型推論與部署]] · [[kv-cache]] · [[llm-internals]]
+← [[模型推論與部署]] · [[kv-cache]] · [[llm-internals]] · [[deepseek-ai-3FS]]
 
 ## 來源
 

@@ -2,7 +2,7 @@
 title: Prompt 安全與越獄
 slug: prompt-security
 created: 2026-06-22
-updated: 2026-11-16
+updated: '2026-12-22'
 language: zh-TW
 ---
 
@@ -28,6 +28,9 @@ Prompt Security（Prompt 安全）是研究如何保護 LLM 和 AI Agent 免受�
 - **持續更新** — 攻擊手法不斷進化，防禦必須持續跟進
 
 ## 各框架的做法
+
+- **garak** → NVIDIA 的 LLM 弱點掃描器，190+ probe 自動測越獄、Prompt Injection、資料外洩與幻覺，依 OWASP LLM Top 10／AVID 標籤彙整
+  👉 詳見 [[NVIDIA-garak\|garak]]
 
 - **Infisical Agent Vault** → 代理在網路邊界注入真實憑證，被 prompt injection 的 Agent 無秘密可洩漏。
   👉 詳見 [[Infisical-infisical\|Infisical]]

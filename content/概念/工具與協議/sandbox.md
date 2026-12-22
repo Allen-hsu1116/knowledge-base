@@ -2,7 +2,7 @@
 title: 沙箱
 slug: sandbox
 created: 2026-05-18
-updated: 2026-10-30
+updated: '2026-12-22'
 language: zh-TW
 ---
 
@@ -28,6 +28,9 @@ AI Agent 需要沙箱的原因包括：程式碼生成不可控（AI 產生的�
 - **MCP 整合**：沙箱透過 MCP 協議暴露給 Claude Code、Cursor 等 AI 工具使用
 
 ## 各框架的做法
+
+- **OpenHack** → Pentest 在 Docker 沙箱執行，唯一出口是只放行 scope 內主機的 egress proxy，每個請求帶 engagement 標頭
+  👉 詳見 [[openhackai-OpenHack\|OpenHack]]
 
 - **OpenWorker** → 每個 Agent 一個 OpenShell 容器，金鑰與 connectors 留在牆外；macOS／Windows 另有平台沙箱。
   👉 詳見 [[andrewyng-openworker\|OpenWorker]]
