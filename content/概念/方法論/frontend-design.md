@@ -29,6 +29,10 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **Bootstrap** → 元件式 CSS 框架，現成 grid 與元件讓 AI 生成後台／原型最省事。詳見 [[twbs-bootstrap]]。
+
+- **Vite** → 原生 ESM dev server＋HMR 的建置工具，AI 生成前端專案的常見底座。詳見 [[vitejs-vite]]。
+
 - **OpenUI** → 以元件庫產生 prompt、串流 OpenUI Lang 漸進渲染的 Generative UI 框架。
   👉 詳見 [[thesysdev-openui\|OpenUI]]
 

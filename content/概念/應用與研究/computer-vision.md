@@ -29,6 +29,9 @@ CV 的主要任務涵蓋多個層次：影像分類（識別物體類別，如 R
 
 ## 各框架的做法
 
+- **Deep-Live-Cam** → 人臉偵測／對齊＋身分替換＋臉部修復，ONNX Runtime 支援 CUDA／CoreML／DirectML 即時推論。
+  👉 詳見 [[hacksider-Deep-Live-Cam]]
+
 - **GNM** → Google 開源 3D 參數化頭部模型（含眼球／牙齒／舌頭）＋GNM Prediction 單眼影像擬合 3D 網格；非 LLM
   👉 詳見 [[google-GNM\|GNM]]
 

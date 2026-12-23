@@ -31,6 +31,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 
 ## 各框架的做法
 
+- **Deep-Live-Cam** → 單張照片即可即時換臉，肖像權與視訊身分驗證首當其衝；官方僅以軟體端內容過濾與同意聲明約束。
+  👉 詳見 [[hacksider-Deep-Live-Cam]]
+
 - **TECHO5** → 把 Amazon Echo 刷成 Alpine Linux＋Home Assistant 語音衛星，無 Alexa、無 Amazon 雲端，喚醒詞在裝置端
   👉 詳見 [[HuskerMinion-techo5\|TECHO5]]
 

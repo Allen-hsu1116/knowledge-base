@@ -70,6 +70,7 @@ Overall            +14.5%          +44.0%
 | 方案 | 類型 | 核心差異 |
 |------|------|----------|
 | **HarnessX** | 論文/框架 | 自動演化 harness，閉合 harness-model 迴圈 |
+| [[google-research-harness2\|Harness²]] | 論文/框架 | 權重不動，Propose–Probe–Compose 任務層＋跨任務兩層遞迴 |
 | [[affaan-m-ECC|ECC]] | 開源工具 | Token 優化、harness 工程，但無自動演化 |
 | [[revfactory-harness|Harness 團隊架構工廠]] | 開源工具 | 團隊級 harness 配置，靜態組合 |
 | [[earendil-works-pi|Pi Agent Harness]] | 開源工具 | Agent runtime，聚焦 Skill 載入 |
@@ -82,6 +83,7 @@ Overall            +14.5%          +44.0%
 
 
 ← [[AI-Agent]] · [[harness-engineering]] · [[AI-Skills]] · [[AI-Skills]]
+- [[google-research-harness2|Harness²]] — Google Research 的遞迴式 harnessing，權重不動、以行為對比自動精煉 harness
 
 ## 來源
 

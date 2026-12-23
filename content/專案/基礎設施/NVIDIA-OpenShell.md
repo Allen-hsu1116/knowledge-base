@@ -86,6 +86,7 @@ openshell sandbox create --name demo
 ## 相關概念
 
 ← [[sandbox]] · [[AI-Agent]]
+- [[NVIDIA-NOCA|NOCA]] — 以 OpenShell 作為 Agent 沙箱的 Computer-Use 研究平台
 
 ## 來源
 

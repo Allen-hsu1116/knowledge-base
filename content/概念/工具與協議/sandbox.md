@@ -29,6 +29,9 @@ AI Agent 需要沙箱的原因包括：程式碼生成不可控（AI 產生的�
 
 ## 各框架的做法
 
+- **NOCA** → 「Agent 沙箱」與「被操作的目標 VM」分離，加上模型金鑰不進沙箱與工具核准，作為 Computer-Use Agent 的安全實驗平台。
+  👉 詳見 [[NVIDIA-NOCA]]
+
 - **OpenHack** → Pentest 在 Docker 沙箱執行，唯一出口是只放行 scope 內主機的 egress proxy，每個請求帶 engagement 標頭
   👉 詳見 [[openhackai-OpenHack\|OpenHack]]
 

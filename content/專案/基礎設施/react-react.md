@@ -73,6 +73,7 @@ npm install react react-dom
 ## 相關概念
 
 ← [[frontend-design]] · [[Coding-Agent-CLI]]
+- [[vitejs-vite|Vite]] — `create-vite` 的 React 範本是常見起手式；[[twbs-bootstrap|Bootstrap]] 可搭配使用
 
 ## 來源
 

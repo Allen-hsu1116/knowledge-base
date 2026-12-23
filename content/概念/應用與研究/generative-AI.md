@@ -28,6 +28,9 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **Deep-Live-Cam** → insightface＋inswapper＋GFPGAN 的即時換臉管線，展示生成式影像技術的普及與濫用風險（身分詐騙、eKYC 繞過）。
+  👉 詳見 [[hacksider-Deep-Live-Cam]]
+
 - **OpenUI** → 讓模型輸出結構化、可互動 UI 而非純文字的 Generative UI 標準。
   👉 詳見 [[thesysdev-openui\|OpenUI]]
 

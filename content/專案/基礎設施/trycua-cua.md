@@ -79,6 +79,7 @@ async with Sandbox.ephemeral(Image.linux()) as sb:
 
 
 ← [[sandbox]] · [[AI-Agent]] · [[MCP]] · [[AI-Skills]]
+- [[NVIDIA-NOCA|NOCA]] — NVIDIA 研究用 Computer-Use 工具包，沙箱與目標 VM 分離
 
 ## 來源
 

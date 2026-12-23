@@ -2499,3 +2499,11 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[openhackai-OpenHack]]：🤖 Agent 框架與工具（AI 源碼審查＋Pentest Harness）；README＋metadata＋v2.1.1、專案頁、backlinks（pentesting、sandbox）、索引與 known-repos 已更新。
 - ingest [[deepseek-ai-3FS]]：🏗 基礎設施（AI 分散式檔案系統／KVCache 儲存）；README（vnext）＋metadata、專案頁、backlinks（kv-cache、模型推論與部署、LMCache-LMCache）、索引與 known-repos 已更新。
 - ingest [[HuskerMinion-techo5]]：📊 應用（Echo 替代韌體、本地 HA 語音衛星，非 LLM）；README＋metadata＋v1.6.85、專案頁、backlinks（privacy、embedded-AI、語音辨識、homeassistant-ai-ha-mcp）、索引與 known-repos 已更新。
+
+## 2026-12-23 — 每日 Trending 收錄
+
+- ingest [[google-research-harness2]]：🔄 Agent 自演化（遞迴式 Agent Harnessing，權重不動自動改 harness）；README＋metadata、專案頁、backlinks（harness-engineering、HarnessX、hexo-ai-sia）、索引與 known-repos 已更新。
+- ingest [[NVIDIA-NOCA]]：🤖 Agent 框架與工具（研究用 Computer-Use Agent 工具包）；README＋quickstart＋v0.0.1、專案頁、backlinks（computer-use-agent、sandbox、NVIDIA-OpenShell、trycua-cua）、索引與 known-repos 已更新。
+- ingest [[hacksider-Deep-Live-Cam]]：🎯 多媒體與爬蟲（單圖即時換臉，非 LLM）；README＋metadata＋2.9、專案頁、backlinks（AI-video-generation、generative-AI、computer-vision、privacy）、索引與 known-repos 已更新。
+- ingest [[twbs-bootstrap]]：🏗 基礎設施（前端 CSS 框架，非 LLM）；README＋metadata、專案頁、backlinks（frontend-design、tailwindlabs-tailwindcss）、索引與 known-repos 已更新。
+- ingest [[vitejs-vite]]：🏗 基礎設施（前端建置工具，非 LLM）；README＋metadata＋v8.4.5、專案頁、backlinks（frontend-design、react-react）、索引與 known-repos 已更新。

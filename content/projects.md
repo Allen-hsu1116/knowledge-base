@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-22
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[NVIDIA-NOCA\|NOCA]] | ⭐8,782 | NVIDIA Labs 研究用 Computer-Use Agent 工具包：Go CLI 平行開多台隔離 VM＋OpenShell 沙箱，Planner／Executor／Assessor 操作桌面、瀏覽器、終端機，金鑰不進沙箱、工具核准與完整軌跡；OSWorld 1.0 88.1% | 2026-12-23 |
 | [[openhackai-OpenHack\|OpenHack]] | ⭐4,093 | 本地 AI 資安掃描器／Pentest Harness：多 Agent 源碼審查＋對抗式驗證、Docker 沙箱外部滲透＋獨立重現 PoC、scope egress proxy、花費上限；可沿用 Codex／Claude Code 訂閱，AGPL-3.0 | 2026-12-22 |
 | [[NVIDIA-garak\|garak]] | ⭐11,894 | NVIDIA LLM 弱點掃描器：190+ probe（越獄、Prompt Injection、資料外洩、幻覺、毒性、Agent）＋detector，OWASP LLM Top 10／AVID 標籤，支援本地與各家 API／REST 端點 | 2026-12-22 |
 | [[0x4m4-hexstrike-ai\|HexStrike AI]] | ⭐15,753 | MCP 資安自動化伺服器：150+ Kali 工具（nmap、nuclei、sqlmap、ghidra、prowler）供任意 MCP Agent 呼叫，決策引擎選工具調參、12+ 工作流 Agent（Bug Bounty／CTF／CVE）；無內建沙箱，僅限授權目標 | 2026-12-20 |
@@ -309,6 +310,7 @@ updated: 2026-12-22
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[hacksider-Deep-Live-Cam\|Deep-Live-Cam]] | ⭐100,663 | 單張照片即時換臉／一鍵影片 deepfake：insightface＋inswapper＋GFPGAN，Mouth Mask、多臉映射、CUDA／CoreML／DirectML；deepfake 詐騙與 eKYC 風險案例，非 LLM | 2026-12-23 |
 | [[google-GNM\|GNM]] | ⭐2,960 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
 | [[fastrepl-anarlog\|anarlog]] | ⭐10,571 | 本地優先開源 AI 會議筆記（Granola 替代）：免 Bot 擷取裝置音訊、Whisper 本地轉錄、SQLite、BYOK／Ollama 摘要、CLI＋MCP，2.0 改 GPUI 原生 UI | 2026-12-19 |
 | [[antoniaci-blackbird\|Blackbird]] | ⭐10,868 | username／email 反查 600+ 平台帳號的 OSINT CLI，WhatsMyName 站點庫、PDF／CSV 匯出、免費 AI 側寫；結果需人工核對 | 2026-12-14 |
@@ -562,6 +564,7 @@ updated: 2026-12-22
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[google-research-harness2\|Harness²]] | ⭐32,446 | Google Research 遞迴式 Agent Harnessing：權重不動，Propose–Probe–Compose 自動改寫 8 個 harness 元件（prompt／記憶／skills／subagent…），跨任務累積 improvement harness；OpenCode／Codex 執行器 | 2026-12-23 |
 | [[hexo-ai-sia\|SIA]] | ⭐1655 | Self-Improving AI, Harness + 權重更新, 基準測試驅動 | 2026-06-14 |
 | [[EvoMap-evolver]] | ⭐'7241' | AI Agent, GEP 協議, 自演化引擎 | 2026-05-06 |
 
@@ -658,6 +661,8 @@ updated: 2026-12-22
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[twbs-bootstrap\|Bootstrap]] | ⭐175,397 | 最普及的 HTML／CSS／JS 前端框架：12 欄響應式 grid、現成元件、Sass 客製、RTL；v6 alpha 開發中；非 LLM | 2026-12-23 |
+| [[vitejs-vite\|Vite]] | ⭐84,785 | 新世代前端建置工具：原生 ESM dev server＋極速 HMR、Rolldown 正式打包、通用 Plugin API；AI 生成前端專案常用底座，非 LLM | 2026-12-23 |
 | [[deepseek-ai-3FS\|3FS]] | ⭐11,604 | DeepSeek AI 分散式檔案系統：SSD＋RDMA 解耦架構、CRAQ 強一致、FUSE／USRBIO；訓練 checkpoint＋推論 KVCache（300 節點 ~100 PiB），vnext 加 EC | 2026-12-22 |
 | [[unitycatalog-unitycatalog\|Unity Catalog]] | ⭐4,020 | LF AI & Data 開源資料＋AI 治理目錄：Delta／Iceberg／Hudi、多引擎；Unity Ontology 以 MCP 提供受權限過濾的 Agent 業務脈絡 | 2026-12-19 |
 | [[aquasecurity-trivy\|Trivy]] | ⭐40,487 | 開源安全掃描器：映像／FS／Git／K8s 的 CVE、IaC 錯誤設定、secrets、授權與 SBOM；非 LLM。 | 2026-12-17 |

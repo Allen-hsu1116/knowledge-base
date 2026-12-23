@@ -31,6 +31,9 @@ AI Agent = LLM + Harness。Harness 是 LLM 以外的所有程式和框架——�
 
 ## 各框架的做法
 
+- **Harness²（Google Research）** → 把「調 harness」本身自動化：權重不動，以 Propose–Probe–Compose 在任務當下改寫 system prompt、記憶、skills、subagent 等 8 個元件，並把有證據支持的 lessons 累積成跨任務的 improvement harness。
+  👉 詳見 [[google-research-harness2\|Harness²]]
+
 - **OpenWorker Harness SDK** → 把 agent loop、工具呼叫、核准、串流與持久 session 封裝成可嵌入的 SDK。
   👉 詳見 [[andrewyng-openworker\|OpenWorker]]
 

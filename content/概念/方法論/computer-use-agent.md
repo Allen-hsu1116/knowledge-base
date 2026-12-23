@@ -29,6 +29,9 @@ Computer Use Agent（CUA）是 AI Agent 的進階形態，能直接操控圖形�
 
 ## 各框架的做法
 
+- **NOCA（NVIDIA）** → 研究用 Computer-Use 工具包：Agent 跑在 OpenShell 沙箱、操作另一台隔離 VM，金鑰由 CLI router 代管不進沙箱，可平行跑多台並保存完整軌跡；OSWorld 1.0 88.1%。
+  👉 詳見 [[NVIDIA-NOCA]]
+
 - **DSH Go** → DeepSeek Harness 的 Android 客戶端，開啟無障礙權限後讓本機引擎讀螢幕、點按與輸入，三檔確認並保留敏感操作保護。詳見 [[ccch1mneyyy-dsh-Go]]。
 
 - [[anthropics-claude-quickstarts]] — Anthropic 官方 Claude 應用起始專案，涵蓋桌面／瀏覽器操作、長任務與 Managed Agents。

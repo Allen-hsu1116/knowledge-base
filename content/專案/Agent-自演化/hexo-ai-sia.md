@@ -73,6 +73,7 @@ sia web
 ← [[harness-engineering]] · [[self-correction]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-06-14）；原欄位 2026-03-25 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
+- [[google-research-harness2|Harness²]] — 只改 harness 不動權重的對照路線
 
 ## 來源
 
