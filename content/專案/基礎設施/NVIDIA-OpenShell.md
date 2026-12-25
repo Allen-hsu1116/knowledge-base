@@ -81,6 +81,8 @@ openshell sandbox create --name demo
 |---|---|---|
 | OpenShell | 政策治理、憑證代理與執行隔離 | 限制 Agent 行為的基礎設施 |
 | [[volcengine-OpenSandbox\|OpenSandbox]] | 另一個 Agent 沙箱方案 | 選型時比較隔離、生命週期與治理要求 |
+| [[anthropics-sandbox-runtime\|Sandbox Runtime]] | 免容器 OS 層沙箱（Seatbelt／bubblewrap） | 本機單條指令、MCP Server，最輕量 |
+| [[pydantic-monty\|Monty]] | 語言層 Python 沙箱 | 只跑 AI 生成的 Python 片段，<1 ms |
 | [[AI-Agent\|Agent 框架]] | 規劃、模型與工具調用 | 應與安全 runtime 配合，不可混為一談 |
 
 ## 相關概念

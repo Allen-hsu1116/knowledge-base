@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-23
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[walidboulanouar-freefall\|Freefall]] | ⭐42,726 | 開源版 OpenAI Skydive：按住 ⌃Space 說話就幫你點，連續螢幕串流＋Planner 逐行指令＋Decision 小模型判斷，Dry-run／Background／Drive／Guide 四模式、送出付款前必問、Esc×2 全停；任意模型、可當 MCP Server，MIT | 2026-12-25 |
 | [[NVIDIA-NOCA\|NOCA]] | ⭐8,782 | NVIDIA Labs 研究用 Computer-Use Agent 工具包：Go CLI 平行開多台隔離 VM＋OpenShell 沙箱，Planner／Executor／Assessor 操作桌面、瀏覽器、終端機，金鑰不進沙箱、工具核准與完整軌跡；OSWorld 1.0 88.1% | 2026-12-23 |
 | [[openhackai-OpenHack\|OpenHack]] | ⭐4,093 | 本地 AI 資安掃描器／Pentest Harness：多 Agent 源碼審查＋對抗式驗證、Docker 沙箱外部滲透＋獨立重現 PoC、scope egress proxy、花費上限；可沿用 Codex／Claude Code 訂閱，AGPL-3.0 | 2026-12-22 |
 | [[NVIDIA-garak\|garak]] | ⭐11,894 | NVIDIA LLM 弱點掃描器：190+ probe（越獄、Prompt Injection、資料外洩、幻覺、毒性、Agent）＋detector，OWASP LLM Top 10／AVID 標籤，支援本地與各家 API／REST 端點 | 2026-12-22 |
@@ -310,6 +311,7 @@ updated: 2026-12-23
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[kalil0321-reverse-api-engineer\|Reverse API Engineer]] | ⭐10,007 | 把網站變 API：人或 Agent 操作瀏覽器錄 HAR，Claude Code／Codex／OpenCode 等讀流量寫出型別化 client（10 種語言）＋CLI＋MCP，批次、成本上限、srt 沙箱、本機 isolated 模式 | 2026-12-25 |
 | [[hacksider-Deep-Live-Cam\|Deep-Live-Cam]] | ⭐100,663 | 單張照片即時換臉／一鍵影片 deepfake：insightface＋inswapper＋GFPGAN，Mouth Mask、多臉映射、CUDA／CoreML／DirectML；deepfake 詐騙與 eKYC 風險案例，非 LLM | 2026-12-23 |
 | [[google-GNM\|GNM]] | ⭐2,960 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
 | [[fastrepl-anarlog\|anarlog]] | ⭐10,571 | 本地優先開源 AI 會議筆記（Granola 替代）：免 Bot 擷取裝置音訊、Whisper 本地轉錄、SQLite、BYOK／Ollama 摘要、CLI＋MCP，2.0 改 GPUI 原生 UI | 2026-12-19 |
@@ -572,6 +574,7 @@ updated: 2026-12-23
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[google-gemini-demolab\|Gemini DemoLab]] | ⭐9,396 | Google Gemini 團隊做 demo 用的 skills：deep-research 平行子 Agent 研究、gemini-frontend-design、nano-banana-parallax 4K 視差網站、research-visuals 研究圖表，附盲測勝率；Claude Code／Codex／Cursor／Antigravity | 2026-12-25 |
 | [[Leonxlnx-cinetic\|Cinetic]] | ⭐4,026 | Coding Agent 動態設計 skill：從 brief 寫腳本、做動畫、配樂剪輯並檢查匯出，交付發表影片＋可改原始碼；Codex／Claude Code plugin | 2026-12-19 |
 | [[google-gemini-gemini-skills\|Gemini Skills]] | ⭐5,957 | Google Gemini 官方 Agent Skills：6 個 skill 覆寫訓練資料中的過期模型與 API 寫法（Interactions API、Live、Embedding RAG、Genie 4），支援 Claude Code／Codex／Cursor／Antigravity。 | 2026-12-18 |
 | [[KKKKhazix-khazix-skills\|Khazix Skills]] | ⭐23,459 | 數字生命卡茲克的 7 個日用 Skills：agent-cast 多模型協作、leader 目標任務書、neat-freak 文件記憶收尾、橫縱分析研究、寫作風格等。 | 2026-12-12 |
@@ -661,6 +664,8 @@ updated: 2026-12-23
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[pydantic-monty\|Monty]] | ⭐9,860 | Pydantic 用 Rust 寫的 AI 程式碼專用 Python 沙箱：無 FS／env／網路、只能呼叫宿主傳入函式，pool 取用 <1 ms（容器約 1500 ms），Pydantic AI Code Mode 底座，Python／JS／Rust 套件 | 2026-12-25 |
+| [[anthropics-sandbox-runtime\|Sandbox Runtime（srt）]] | ⭐8,365 | Claude Code 背後的免容器 OS 沙箱：macOS Seatbelt／Linux bubblewrap＋seccomp／Windows WFP，檔案＋網路雙重隔離、proxy 網域白名單、強制保護 .bashrc／.git/hooks，可包 MCP Server | 2026-12-25 |
 | [[twbs-bootstrap\|Bootstrap]] | ⭐175,397 | 最普及的 HTML／CSS／JS 前端框架：12 欄響應式 grid、現成元件、Sass 客製、RTL；v6 alpha 開發中；非 LLM | 2026-12-23 |
 | [[vitejs-vite\|Vite]] | ⭐84,785 | 新世代前端建置工具：原生 ESM dev server＋極速 HMR、Rolldown 正式打包、通用 Plugin API；AI 生成前端專案常用底座，非 LLM | 2026-12-23 |
 | [[deepseek-ai-3FS\|3FS]] | ⭐11,604 | DeepSeek AI 分散式檔案系統：SSD＋RDMA 解耦架構、CRAQ 強一致、FUSE／USRBIO；訓練 checkpoint＋推論 KVCache（300 節點 ~100 PiB），vnext 加 EC | 2026-12-22 |

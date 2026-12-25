@@ -74,6 +74,7 @@ async with Sandbox.ephemeral(Image.linux()) as sb:
 | [[volcengine-OpenSandbox|OpenSandbox]] | 字節跳動沙箱 | CUA 提供桌面操控能力，OpenSandbox 專注程式碼執行 |
 | [[sandbox|沙箱概念]] | 概念層 | CUA 是沙箱概念的完整實作 |
 | [[openclaw|OpenClaw]] | AI Agent 框架 | CUA 原生支援 OpenClaw，cuabot openclaw 可一鍵啟動 |
+| [[walidboulanouar-freefall\|Freefall]] | 語音桌面 Agent（本機） | Freefall 直接操作你的 Mac、靠確認閘門控風險；CUA 把 Agent 放進隔離 VM |
 
 ## 相關概念
 

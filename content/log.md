@@ -2507,3 +2507,11 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[hacksider-Deep-Live-Cam]]：🎯 多媒體與爬蟲（單圖即時換臉，非 LLM）；README＋metadata＋2.9、專案頁、backlinks（AI-video-generation、generative-AI、computer-vision、privacy）、索引與 known-repos 已更新。
 - ingest [[twbs-bootstrap]]：🏗 基礎設施（前端 CSS 框架，非 LLM）；README＋metadata、專案頁、backlinks（frontend-design、tailwindlabs-tailwindcss）、索引與 known-repos 已更新。
 - ingest [[vitejs-vite]]：🏗 基礎設施（前端建置工具，非 LLM）；README＋metadata＋v8.4.5、專案頁、backlinks（frontend-design、react-react）、索引與 known-repos 已更新。
+
+## 2026-12-25 — 每日 Trending 收錄
+
+- ingest [[walidboulanouar-freefall]]：🤖 Agent 框架與工具（開源語音＋螢幕桌面 Agent，OpenAI Skydive 替代）；README＋metadata＋v0.3.1、專案頁、backlinks（computer-use-agent、語音辨識、trycua-cua）、索引與 known-repos 已更新。
+- ingest [[kalil0321-reverse-api-engineer]]：🎯 多媒體與爬蟲（錄 HAR → Coding Agent 寫 API client）；README＋metadata＋v0.19.0、專案頁、backlinks（網頁爬蟲）、索引與 known-repos 已更新。
+- ingest [[pydantic-monty]]：🏗 基礎設施（Rust 寫的 AI 程式碼 Python 沙箱）；README＋metadata＋v1.7.0、專案頁、backlinks（sandbox、NVIDIA-OpenShell）、索引與 known-repos 已更新。
+- ingest [[google-gemini-demolab]]：🛠 Skill 生態系（Gemini 團隊創意／前端／研究 skills）；README＋metadata、專案頁、backlinks（AI-Skills、google-gemini-gemini-skills）、索引與 known-repos 已更新。
+- ingest [[anthropics-sandbox-runtime]]：🏗 基礎設施（Claude Code 背後的免容器 OS 沙箱 srt）；README＋metadata＋v0.0.84、專案頁、backlinks（sandbox、NVIDIA-OpenShell）、索引與 known-repos 已更新。

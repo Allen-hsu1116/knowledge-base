@@ -29,6 +29,9 @@ Computer Use Agent（CUA）是 AI Agent 的進階形態，能直接操控圖形�
 
 ## 各框架的做法
 
+- **Freefall** → 開源版 OpenAI Skydive：語音＋連續螢幕串流，Planner 逐行寫指令、Decision 小模型做判斷，Background 模式以 Accessibility 操作、敏感動作必問、Esc×2 全停，也能當 MCP Server。
+  👉 詳見 [[walidboulanouar-freefall]]
+
 - **NOCA（NVIDIA）** → 研究用 Computer-Use 工具包：Agent 跑在 OpenShell 沙箱、操作另一台隔離 VM，金鑰由 CLI router 代管不進沙箱，可平行跑多台並保存完整軌跡；OSWorld 1.0 88.1%。
   👉 詳見 [[NVIDIA-NOCA]]
 

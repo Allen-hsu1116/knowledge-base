@@ -71,6 +71,7 @@ codex plugin add gemini-skills@gemini-skills
 | 方案 | 維護者 | 範圍 | 特點 |
 |------|--------|------|------|
 | **Gemini Skills** | Google Gemini 團隊 | Gemini API／SDK／多模態模型 | 明確覆寫訓練資料、公布正確率數據 |
+| [[google-gemini-demolab\|Gemini DemoLab]] | Google Gemini 團隊 | 創意／前端／深度研究 skills | 姊妹庫，附盲測勝率 |
 | [[google-skills]] | Google | Google Cloud 產品（BigQuery、Cloud Run、Vertex AI 等） | 雲端服務＋Well-Architected recipe |
 | [[anthropics-skills]] | Anthropic | 通用文件／創作／開發 Skills | Agent Skills 格式的發源範例 |
 | [[openai-skills]] | OpenAI | Codex 使用的 Skills 目錄 | 以 Codex 生態為主 |
@@ -80,7 +81,7 @@ codex plugin add gemini-skills@gemini-skills
 
 ## 相關概念
 
-← [[AI-Skills]] · [[Coding-Agent-CLI]] · [[rag]] · [[MCP]] · [[google-skills]] · [[google-gemini-gemini-cli]]
+← [[AI-Skills]] · [[Coding-Agent-CLI]] · [[rag]] · [[MCP]] · [[google-skills]] · [[google-gemini-gemini-cli]] · [[google-gemini-demolab]]
 
 ## 來源
 

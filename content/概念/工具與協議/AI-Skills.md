@@ -29,6 +29,9 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 ## 各框架的做法
 
 
+- **Gemini DemoLab** → Google Gemini 團隊的創意／前端 skills（deep-research、gemini-frontend-design、nano-banana-parallax、research-visuals），每個附盲測勝率
+  👉 詳見 [[google-gemini-demolab]]
+
 - **Cinetic** → 動態設計 skill，讓 Agent 從 brief 產出發表影片與可改原始碼
   👉 詳見 [[Leonxlnx-cinetic]]
 - **PhysicsNeMo** → NVIDIA 為 SciML 框架附上 Discover 與 ShardTensor 兩個官方 skill

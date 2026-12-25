@@ -29,6 +29,12 @@ AI Agent 需要沙箱的原因包括：程式碼生成不可控（AI 產生的�
 
 ## 各框架的做法
 
+- **Anthropic Sandbox Runtime（srt）** → 免容器 OS 層沙箱：macOS Seatbelt／Linux bubblewrap＋seccomp／Windows WFP，檔案＋網路雙重隔離、proxy 網域白名單，Claude Code 與 MCP Server 都可包進去。
+  👉 詳見 [[anthropics-sandbox-runtime]]
+
+- **Monty（Pydantic）** → 語言層沙箱：Rust 寫的 Python 子集直譯器，沒有 FS／env／網路、只能呼叫宿主函式，<1 ms 取用，Code Mode 底座。
+  👉 詳見 [[pydantic-monty]]
+
 - **NOCA** → 「Agent 沙箱」與「被操作的目標 VM」分離，加上模型金鑰不進沙箱與工具核准，作為 Computer-Use Agent 的安全實驗平台。
   👉 詳見 [[NVIDIA-NOCA]]
 
