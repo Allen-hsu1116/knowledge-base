@@ -52,6 +52,8 @@ language: zh-TW
   👉 詳見 [[altic-dev-FluidVoice|FluidVoice]]
 - **ONNX Runtime** → 用 Execution Provider 把 ONNX 模型映射到 CPU、GPU、NPU、CoreML、QNN 等裝置後端
   👉 詳見 [[microsoft-onnxruntime|ONNX Runtime]]
+- **echo-dot-assist** → 在 MediaTek 晶片的舊 Echo 上跑小 C daemon，裝置端喚醒詞、聲音偵測與耳語偵測
+  👉 詳見 [[Gamer92000-echo-dot-assist\|echo-dot-assist]]
 
 ## 相關概念
 

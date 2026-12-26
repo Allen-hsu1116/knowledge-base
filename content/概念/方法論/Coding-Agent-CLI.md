@@ -154,6 +154,10 @@ CLI 模式的核心優勢在於可組合性和自動化。透過 Agent Routing�
   👉 詳見 [[vercel-labs-portless\|portless]]
 - **Passenger** → 開源 C#／.NET IDE，讓 Claude Code／Codex 透過 MCP 建置、下中斷點、Hot Reload、profiling 並實際操作建出的 app
   👉 詳見 [[Zaneris-passenger\|Passenger]]
+- **dsh-TUI** → DeepSeek Harness 社群終端 UI：一個 Ink TUI 以 `/kernel` 切換 DSH／Claude／Codex 與 ACP Agent（OpenCode、Gemini、Qwen），唯讀匯入各家歷史
+  👉 詳見 [[ccch1mneyyy-dsh-TUI\|dsh-TUI]]
+- **Agent Sprite Forge** → 沒 API key 時改走已登入的 Codex／Antigravity／Grok CLI 訂閱額度生成遊戲美術
+  👉 詳見 [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]]
 
 ## 相關概念
 

@@ -52,6 +52,8 @@ AI 影片生成面臨的關鍵挑戰包括時序一致性（保持物體和場�
   👉 詳見 [[calesthio-OpenMontage|OpenMontage]]
 - **Palmier Pro** → macOS AI 影片編輯器，時間軸內生成式 AI，MCP 整合
   👉 詳見 [[palmier-io-palmier-pro|Palmier Pro]]
+- **Agent Sprite Forge** → 把 Grok／Seedance／Kling／Veo 的圖生影片切成遊戲精靈圖，量測選循環、重定時並只重畫壞幀
+  👉 詳見 [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]]
 
 ## 相關概念
 

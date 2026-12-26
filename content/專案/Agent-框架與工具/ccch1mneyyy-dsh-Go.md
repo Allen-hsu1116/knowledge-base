@@ -70,10 +70,10 @@ DSH_BETA_TOKEN_FILE= bash tooling/build-apk.sh -f arm64 --keep-daemon
 | [[deepseek-ai-deepseek-harness\|DeepSeek Harness]] | 官方開源 Agent Harness | DSH Go 的底層引擎；官方提供 Web + Headless，DSH Go 補上手機原生體驗 |
 | [[esengine-DeepSeek-Reasonix\|DeepSeek Reasonix]] | DeepSeek 生態的 Agent 工具 | 同屬 DeepSeek 周邊；DSH Go 專注行動端客戶端 |
 | [[anthropics-claude-code\|Claude Code]]／[[openai-codex\|Codex CLI]] | 桌面終端 Coding Agent | 官方有遠端／雲端用法；DSH Go 直接把引擎裝進 Android |
-| DSH-TUI | 同作者的 DSH 終端介面 | 電腦用 TUI、手機用 DSH Go，吉祥物共用 |
+| [[ccch1mneyyy-dsh-TUI\|dsh-TUI]] | 同作者的 DSH 終端介面 | 電腦用 TUI、手機用 DSH Go，吉祥物共用 |
 | [[Lakr233-vphone-cli\|vphone-cli]] | 手機虛擬化／操控工具 | 偏 iOS 裝置操控；DSH Go 的手機操控是 Agent 功能的一部分 |
 
-← [[deepseek-ai-deepseek-harness]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[computer-use-agent]] · [[harness-engineering]]
+← [[deepseek-ai-deepseek-harness]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[computer-use-agent]] · [[harness-engineering]] · [[ccch1mneyyy-dsh-TUI]]
 
 ## 來源
 

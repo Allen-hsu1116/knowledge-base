@@ -84,7 +84,7 @@ sh /tmp/ha-mcp-install-macos.sh
 
 ## 相關概念
 
-← [[MCP]] · [[AI-Agent]] · [[HuskerMinion-techo5]]
+← [[MCP]] · [[AI-Agent]] · [[HuskerMinion-techo5]] · [[Gamer92000-echo-dot-assist]]
 
 ## 來源
 

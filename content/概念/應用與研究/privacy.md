@@ -100,6 +100,10 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
   👉 詳見 [[bilawalsidhu-gods-eye-view]]
 - **Rusty Teams** → 不碰使用者密碼，access token 只留記憶體、Google refresh token 放 OS keyring；Agent 透過預設關閉的本地 MCP 只讀授權聊天
   👉 詳見 [[danieldaeschle-rusty-teams]]
+- **echo-dot-assist** → 舊 Echo 保留 Amazon 麥克風前端但換掉 Alexa，防火牆讓裝置永不連 Amazon 雲
+  👉 詳見 [[Gamer92000-echo-dot-assist\|echo-dot-assist]]
+- **Arman VPN** → 非官方 Firefox VPN 客戶端，HTTP/3 通道＋uTLS 指紋偽裝＋DoH，帳號 token 只留裝置
+  👉 詳見 [[armanlife-arman-vpn-client\|Arman VPN]]
 
 ## 相關概念
 

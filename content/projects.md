@@ -17,6 +17,7 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[ccch1mneyyy-dsh-TUI\|dsh-TUI]] | ⭐9,667 | DeepSeek Harness 官方首推社群終端 UI：Ink＋React 分割工作區、串流思考、並排 diff、Agent Teams 側欄；`/kernel` 切換 DSH／Claude／Codex 與 ACP Agent，唯讀匯入各家歷史，MIT | 2026-12-26 |
 | [[walidboulanouar-freefall\|Freefall]] | ⭐42,726 | 開源版 OpenAI Skydive：按住 ⌃Space 說話就幫你點，連續螢幕串流＋Planner 逐行指令＋Decision 小模型判斷，Dry-run／Background／Drive／Guide 四模式、送出付款前必問、Esc×2 全停；任意模型、可當 MCP Server，MIT | 2026-12-25 |
 | [[NVIDIA-NOCA\|NOCA]] | ⭐8,782 | NVIDIA Labs 研究用 Computer-Use Agent 工具包：Go CLI 平行開多台隔離 VM＋OpenShell 沙箱，Planner／Executor／Assessor 操作桌面、瀏覽器、終端機，金鑰不進沙箱、工具核准與完整軌跡；OSWorld 1.0 88.1% | 2026-12-23 |
 | [[openhackai-OpenHack\|OpenHack]] | ⭐4,093 | 本地 AI 資安掃描器／Pentest Harness：多 Agent 源碼審查＋對抗式驗證、Docker 沙箱外部滲透＋獨立重現 PoC、scope egress proxy、花費上限；可沿用 Codex／Claude Code 訂閱，AGPL-3.0 | 2026-12-22 |
@@ -469,6 +470,8 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[Gamer92000-echo-dot-assist\|echo-dot-assist]] | ⭐3,766 | 舊 Amazon Echo 變本地 Home Assistant 語音衛星：保留 Amazon 麥克風前端與喚醒詞，C daemon 取代 Alexa（ESPHome／Wyoming），多機仲裁、簽章 OTA、防火牆斷雲；AI 寫成未稽核，非 LLM | 2026-12-26 |
+| [[armanlife-arman-vpn-client\|Arman VPN]] | ⭐2,489 | 非官方 Firefox VPN 客戶端：Mozilla／Fastly 伺服器、HTTP/1.1／2／3 通道、uTLS 偽裝與 TLS 分段抗封鎖、分流、Docker／OpenWrt 伺服器版，每帳號月 50 GB；非 LLM | 2026-12-26 |
 | [[HuskerMinion-techo5\|TECHO5]] | ⭐1,723 | Amazon Echo 開源替代韌體：Alpine Linux＋Go 常駐程式，本地 Home Assistant 語音衛星、裝置端雙喚醒詞、A/B 安全更新，無 Alexa／Amazon 雲；非 LLM | 2026-12-22 |
 | [[seemoo-lab-openhaystack\|OpenHaystack]] | ⭐14,963 | TU Darmstadt 逆向 Apple Find My 網路：micro:bit／ESP32／Linux 自製 AirTag、端對端加密位置報告；固定公鑰有被跟蹤風險，非 LLM 安全研究案例 | 2026-12-20 |
 | [[commaai-openpilot\|openpilot]] | ⭐65,331 | comma.ai 開源機器人 OS：端到端駕駛模型（880M 參數）升級 325+ 款車 ADAS，v1.0 Autospeed；非 LLM，實體 AI 落地案例。 | 2026-12-18 |
@@ -574,6 +577,7 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]] | ⭐7,415 | 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環／色鎖→Godot／Aseprite／網頁匯出；v1.0 產出瀏覽器可玩 HD-2D Boss 戰、橫捲與活地圖；Claude Code／Codex／Grok／Antigravity | 2026-12-26 |
 | [[google-gemini-demolab\|Gemini DemoLab]] | ⭐9,396 | Google Gemini 團隊做 demo 用的 skills：deep-research 平行子 Agent 研究、gemini-frontend-design、nano-banana-parallax 4K 視差網站、research-visuals 研究圖表，附盲測勝率；Claude Code／Codex／Cursor／Antigravity | 2026-12-25 |
 | [[Leonxlnx-cinetic\|Cinetic]] | ⭐4,026 | Coding Agent 動態設計 skill：從 brief 寫腳本、做動畫、配樂剪輯並檢查匯出，交付發表影片＋可改原始碼；Codex／Claude Code plugin | 2026-12-19 |
 | [[google-gemini-gemini-skills\|Gemini Skills]] | ⭐5,957 | Google Gemini 官方 Agent Skills：6 個 skill 覆寫訓練資料中的過期模型與 API 寫法（Interactions API、Live、Embedding RAG、Genie 4），支援 Claude Code／Codex／Cursor／Antigravity。 | 2026-12-18 |

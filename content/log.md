@@ -2515,3 +2515,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[pydantic-monty]]：🏗 基礎設施（Rust 寫的 AI 程式碼 Python 沙箱）；README＋metadata＋v1.7.0、專案頁、backlinks（sandbox、NVIDIA-OpenShell）、索引與 known-repos 已更新。
 - ingest [[google-gemini-demolab]]：🛠 Skill 生態系（Gemini 團隊創意／前端／研究 skills）；README＋metadata、專案頁、backlinks（AI-Skills、google-gemini-gemini-skills）、索引與 known-repos 已更新。
 - ingest [[anthropics-sandbox-runtime]]：🏗 基礎設施（Claude Code 背後的免容器 OS 沙箱 srt）；README＋metadata＋v0.0.84、專案頁、backlinks（sandbox、NVIDIA-OpenShell）、索引與 known-repos 已更新。
+
+## 2026-12-26 — 每日 Trending 收錄
+
+- ingest [[ccch1mneyyy-dsh-TUI]]：🤖 Agent 框架與工具（DeepSeek Harness 社群終端 UI，多核心切換）；README＋architecture 文件＋metadata＋v0.21.4、專案頁、backlinks（Coding-Agent-CLI、deepseek-ai-deepseek-harness、ccch1mneyyy-dsh-Go）、索引與 known-repos 已更新。
+- ingest [[0x0funky-agent-sprite-forge]]：🛠 Skill 生態系（2D 遊戲美術＋可玩遊戲 skills）；README＋metadata＋v1.0.1、專案頁、backlinks（AI-Skills、AI-video-generation、Coding-Agent-CLI、Donchitos-Claude-Code-Game-Studios、Leonxlnx-cinetic）、索引與 known-repos 已更新。
+- ingest [[Gamer92000-echo-dot-assist]]：📊 應用（舊 Echo 變本地 HA 語音衛星，非 LLM）；README＋metadata、專案頁、backlinks（privacy、embedded-AI、語音辨識、self-hosted、HuskerMinion-techo5、homeassistant-ai-ha-mcp）、索引與 known-repos 已更新。
+- ingest [[armanlife-arman-vpn-client]]：📊 應用（非官方 Firefox VPN 客戶端，非 LLM）；README＋metadata＋v1.0.24、專案頁、backlinks（privacy、self-hosted、tailscale-tailcat）、索引與 known-repos 已更新。

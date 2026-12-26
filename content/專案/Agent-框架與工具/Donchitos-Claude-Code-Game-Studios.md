@@ -74,7 +74,7 @@ claude
 ## 相關概念
 
 
-← [[AI-Agent]] · [[AI-Skills]] · [[Coding-Agent-CLI]]
+← [[AI-Agent]] · [[AI-Skills]] · [[Coding-Agent-CLI]] · [[0x0funky-agent-sprite-forge]]
 - ← [[AI-Skills]] — AI Agent 技能系統與 Slash Commands
 - ← [[Coding-Agent-CLI]] — 命令列 AI 編程代理
 

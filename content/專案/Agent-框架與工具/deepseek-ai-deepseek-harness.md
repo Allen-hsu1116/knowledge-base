@@ -88,7 +88,7 @@ DeepSeek Harness 的差異不只在於提供另一個 Agent UI，而是把產品
 
 ## 相關概念
 
-← [[harness-engineering]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[MCP]] · [[prompt-security]] · [[ccch1mneyyy-dsh-Go]]
+← [[harness-engineering]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[MCP]] · [[prompt-security]] · [[ccch1mneyyy-dsh-Go]] · [[ccch1mneyyy-dsh-TUI]]
 
 ## 來源
 

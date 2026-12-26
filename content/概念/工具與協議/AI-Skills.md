@@ -154,6 +154,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
   👉 詳見 [[KKKKhazix-khazix-skills]]
 - **Gemini 官方 gemini-skills** → 模型廠商以 Skill 覆寫訓練資料：列出現行／棄用 Gemini 模型與 Interactions API 正確寫法，官方評估正確率達 87–96%
   👉 詳見 [[google-gemini-gemini-skills]]
+- **Agent Sprite Forge** → 五個互相呼叫的 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環→Godot／Aseprite／網頁匯出，v1.0 可產出瀏覽器可玩遊戲
+  👉 詳見 [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]]
 
 ## 相關概念
 

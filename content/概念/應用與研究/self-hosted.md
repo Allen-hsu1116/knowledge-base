@@ -159,6 +159,10 @@ language: zh-TW
   👉 詳見 [[aquasecurity-trivy\|Trivy]]
 - **Fiber** → Express 風格的 Go Web 框架，內建 SSE／WebSocket／限流，適合寫模型服務前的輕量 API 層
   👉 詳見 [[gofiber-fiber\|Fiber]]
+- **echo-dot-assist** → 本地 Home Assistant 語音衛星，簽章 OTA 更新＋自測失敗自動回滾
+  👉 詳見 [[Gamer92000-echo-dot-assist\|echo-dot-assist]]
+- **Arman VPN** → Linux Core 版提供 SOCKS5／HTTP proxy、Web 面板與 Docker 映像
+  👉 詳見 [[armanlife-arman-vpn-client\|Arman VPN]]
 
 ## 相關概念
 

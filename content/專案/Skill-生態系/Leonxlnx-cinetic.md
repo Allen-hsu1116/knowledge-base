@@ -89,7 +89,7 @@ Cinetic 屬於「程式化影片」陣營：比擴散模型可控、可重現，
 
 ## 相關概念
 
-← [[AI-Skills]] · [[AI-video-generation]] · [[Coding-Agent-CLI]] · [[heygen-com-hyperframes]] · [[calesthio-OpenMontage]]
+← [[AI-Skills]] · [[AI-video-generation]] · [[Coding-Agent-CLI]] · [[heygen-com-hyperframes]] · [[calesthio-OpenMontage]] · [[0x0funky-agent-sprite-forge]]
 
 ## 來源
 

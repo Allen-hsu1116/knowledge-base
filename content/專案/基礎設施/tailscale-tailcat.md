@@ -74,7 +74,7 @@ tailcat forward <tailcat-address> 18080:8080
 
 ## 相關概念
 
-← [[self-hosted]] · [[privacy]]
+← [[self-hosted]] · [[privacy]] · [[armanlife-arman-vpn-client]]
 
 ## 來源
 

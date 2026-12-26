@@ -78,7 +78,7 @@ ssh root@<echo-ip>
 
 簡單說：TECHO5 是「語音入口」的硬體層，HA-MCP 是「讓 LLM 操作家庭」的控制層，兩者都透過 Home Assistant 串起來；想要不依賴 Alexa 的本地語音助理，又剛好有閒置 Echo，TECHO5 是目前覆蓋機型最廣的選擇。
 
-← [[privacy]] · [[embedded-AI]] · [[語音辨識]] · [[self-hosted]] · [[homeassistant-ai-ha-mcp]] · [[seemoo-lab-openhaystack]]
+← [[privacy]] · [[embedded-AI]] · [[語音辨識]] · [[self-hosted]] · [[homeassistant-ai-ha-mcp]] · [[seemoo-lab-openhaystack]] · [[Gamer92000-echo-dot-assist]]
 
 ## 來源
 
