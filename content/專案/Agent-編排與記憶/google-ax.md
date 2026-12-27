@@ -2,10 +2,13 @@
 title: "AX（Google）"
 slug: "google-ax"
 created: "2026-09-23"
-updated: "2026-09-23"
+updated: '2026-12-27'
 stars: 7605
 language: "Go"
-topics: []
+topics:
+  - AI-Agent
+  - harness-engineering
+  - MCP
 ---
 
 # AX（Google）

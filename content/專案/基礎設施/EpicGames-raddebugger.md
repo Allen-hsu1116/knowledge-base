@@ -2,10 +2,12 @@
 title: RAD Debugger
 slug: EpicGames-raddebugger
 created: 2026-10-08
-updated: 2026-10-08
+updated: '2026-12-27'
 stars: 7861
 language: C
-topics: []
+topics:
+  - code-intelligence
+  - Coding-Agent-CLI
 ---
 
 # RAD Debugger

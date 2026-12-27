@@ -2,7 +2,7 @@
 title: OpenHack
 slug: openhackai-OpenHack
 created: '2026-12-22'
-updated: '2026-12-22'
+updated: '2026-12-27'
 stars: 4093
 language: zh-TW
 topics:
@@ -31,7 +31,7 @@ OpenHack 是 2026 年 5 月建立的開源專案（v2.1.1，TypeScript／Bun，�
 
 它的設計重點在「Harness」而不是模型：OpenHack 自己掌控掃描流程與來源工具，模型只是可替換的大腦。支援 OpenAI、Anthropic、Morph、OpenRouter／Together／Groq／DeepSeek 等 OpenAI 相容服務、本地 vLLM／Ollama／LM Studio，也能直接沿用 Codex 或 Claude Code 的訂閱登入——此時它在隔離暫存目錄呼叫官方 CLI 並停用其原生執行工具，不複製登入 token。所有掃描紀錄、發現、筆記與設定都存在本機 `~/.openhack`，不需帳號。
 
-資安治理方面做得相當細：每個 pentest 請求都帶 `X-OpenHack-Engagement` 標頭讓目標擁有者能辨識與封鎖、每個 engagement 記錄授權人且變更範圍時再確認、egress proxy 只放行 scope 內主機、每次掃描有花費上限（預設 $50）與時間上限。要注意的是：Source scan 的結果是 AI 源碼審查，不等於已被證實可利用；源碼片段會送到你選的遠端模型供應商；授權已從 MIT 改為 AGPL-3.0-only（v2.0.0 以前仍為 MIT）。
+資安治理方面做得相當細：每個 pentest 請求都帶 `X-OpenHack-Engagement` 標頭讓目標擁有者能辨識與封鎖、每個 engagement 記錄授權人且變更範圍時再確認、egress proxy 只放行 scope 內主機、每次掃描有花費上限（預設 \$50）與時間上限。要注意的是：Source scan 的結果是 AI 源碼審查，不等於已被證實可利用；源碼片段會送到你選的遠端模型供應商；授權已從 MIT 改為 AGPL-3.0-only（v2.0.0 以前仍為 MIT）。
 
 ## 核心特色
 

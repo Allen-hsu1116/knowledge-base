@@ -2,10 +2,12 @@
 title: "DwarfStar（antirez/ds4）"
 slug: "ds4"
 created: "2026-05-13"
-updated: "2026-10-11"
+updated: '2026-12-27'
 stars: 23447
 language: "C"
-topics: []
+topics:
+  - 模型推論與部署
+  - self-hosted
 ---
 
 # DwarfStar（antirez/ds4）

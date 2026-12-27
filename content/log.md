@@ -2529,3 +2529,10 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - ingest [[0x0funky-agent-sprite-forge]]：🛠 Skill 生態系（2D 遊戲美術＋可玩遊戲 skills）；README＋metadata＋v1.0.1、專案頁、backlinks（AI-Skills、AI-video-generation、Coding-Agent-CLI、Donchitos-Claude-Code-Game-Studios、Leonxlnx-cinetic）、索引與 known-repos 已更新。
 - ingest [[Gamer92000-echo-dot-assist]]：📊 應用（舊 Echo 變本地 HA 語音衛星，非 LLM）；README＋metadata、專案頁、backlinks（privacy、embedded-AI、語音辨識、self-hosted、HuskerMinion-techo5、homeassistant-ai-ha-mcp）、索引與 known-repos 已更新。
 - ingest [[armanlife-arman-vpn-client]]：📊 應用（非官方 Firefox VPN 客戶端，非 LLM）；README＋metadata＋v1.0.24、專案頁、backlinks（privacy、self-hosted、tailscale-tailcat）、索引與 known-repos 已更新。
+
+## [2026-12-27] lint | 全庫檢查
+
+- 跳脫 KaTeX 未配對 `$`：[[openhackai-OpenHack]]（`\$50`）、[[sergebulaev-linkedin-skills]]（`\$1–5`）。
+- 補齊空白 frontmatter `topics: []`：[[EpicGames-raddebugger]]、[[ds4]]、[[google-ax]] 依快速導航概念填入。
+- 其餘檢查（斷連結、孤兒頁、tags、frontmatter YAML、merge map、日期排序、Stars、未整理 raw、日期堆積、專案／概念模板）皆通過；待分類區為空。
+- 修改前備份：outputs/pre-lint-2026-12-27.tar.gz。

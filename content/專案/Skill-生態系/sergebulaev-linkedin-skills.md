@@ -2,7 +2,7 @@
 title: "LinkedIn Skills"
 slug: sergebulaev-linkedin-skills
 created: 2026-12-27
-updated: 2026-12-27
+updated: '2026-12-27'
 stars: 7284
 language: Python
 topics: ["AI-Skills", "content-automation", "marketing", "linkedin", "humanizer"]
@@ -26,7 +26,7 @@ LinkedIn Skills 是 Serge Bulaev 團隊做的一組 **12 個 LinkedIn 行銷 Ski
 
 它的核心是一套「語氣引擎」：Interviewer 會訪談你並建立 **Story Bank**（角色、真實數字、轉折點、你願意辯護的立場），其他 skill 都讀這份資料，所以寫稿時不會一直停下來問你要數字；Post Writer 遇到需要你個人觀點的地方會標 `[MY TAKE]`，而不是幫你捏造意見。Humanizer 負責拿掉 2026 年常見的 AI 用詞、排比三連、刻意真誠等痕跡，並坦白說明「沒有任何改寫能可靠騙過偵測器」。
 
-讀取 LinkedIn 資料是選配：設好 `APIFY_TOKEN` 後，Comment Drafter、Reply Handler、Hook Extractor、Engagement Monitor 會透過 Apify 無 cookie actors 抓貼文、留言串、互動者（每千筆約 $1–5）；在 claude.ai 上則改用 Apify MCP connector。發布動作走 Publora client。同團隊也出了 X、Instagram、YouTube、TikTok、Threads、Facebook 版本。
+讀取 LinkedIn 資料是選配：設好 `APIFY_TOKEN` 後，Comment Drafter、Reply Handler、Hook Extractor、Engagement Monitor 會透過 Apify 無 cookie actors 抓貼文、留言串、互動者（每千筆約 \$1–5）；在 claude.ai 上則改用 Apify MCP connector。發布動作走 Publora client。同團隊也出了 X、Instagram、YouTube、TikTok、Threads、Facebook 版本。
 
 ## 核心特色
 
