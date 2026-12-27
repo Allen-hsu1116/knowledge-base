@@ -2,7 +2,7 @@
 title: 資料分析
 slug: data-analysis
 created: 2026-06-15
-updated: 2026-09-30
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -54,6 +54,8 @@ AI Agent 正在改變資料分析的工作方式。傳統流程需要分析師�
   👉 詳見 [[sansan0-TrendRadar]]
 - **Protocol Buffers** → 以明確 schema、緊湊二進位格式與跨語言 codegen 傳輸結構化資料
   👉 詳見 [[protocolbuffers-protobuf|Protocol Buffers]]
+- **OR-Tools** → Google 組合最佳化套件（CP-SAT、LP、VRP），把排程、配置、路徑等決策問題交給確定性求解器
+  👉 詳見 [[google-or-tools\|OR-Tools]]
 
 ## 相關概念
 

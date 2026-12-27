@@ -2,7 +2,7 @@
 title: AI Gateway
 slug: AI-Gateway
 created: 2026-06-04
-updated: 2026-11-20
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -48,6 +48,8 @@ AI Gateway 解決的核心問題是多模型管理的複雜度。當團隊同時
   👉 詳見 [[Wei-Shaw-sub2api|Sub2API]]
 - **Weave Router** → 以 HMM 分類器逐輪自動選模型（<50ms），相容 Anthropic／OpenAI／Gemini API，一鍵接 Claude Code／Codex，主打 Coding Agent 省成本
   👉 詳見 [[weave-os-router]]
+- **Future AGI Agent Command Center** → Go 寫的 OpenAI 相容 Gateway：多策略路由、熔斷、語意快取、預算限流、Shadow 實驗與 Guardrails，流量直接進 trace／eval
+  👉 詳見 [[future-agi-future-agi\|Future AGI]]
 
 ## 相關概念
 

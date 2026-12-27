@@ -2,7 +2,7 @@
 title: AI Skills
 slug: AI-Skills
 created: 2026-06-07
-updated: 2026-12-07
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -156,6 +156,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
   👉 詳見 [[google-gemini-gemini-skills]]
 - **Agent Sprite Forge** → 五個互相呼叫的 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環→Godot／Aseprite／網頁匯出，v1.0 可產出瀏覽器可玩遊戲
   👉 詳見 [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]]
+- **LinkedIn Skills** → 12 個 LinkedIn 行銷 skills，Story Bank 共用語氣資料、先草稿後核准，跨 Claude Code／Codex／OpenClaw／Hermes
+  👉 詳見 [[sergebulaev-linkedin-skills\|LinkedIn Skills]]
 
 ## 相關概念
 

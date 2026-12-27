@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 
 # 專案索引
@@ -17,6 +17,8 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[anthropics-claude-code-action\|Claude Code Action]] | ⭐11,021 | Anthropic 官方 GitHub Action：PR／Issue 留言 @claude、指派或貼標籤即在自家 runner 跑 Claude Code，回答問題、Code Review、實作並開分支；`prompt` 跑排程自動化、結構化 JSON 輸出、plugins／MCP，支援 API／OAuth／OIDC、Bedrock、Vertex、Foundry，MIT | 2026-12-27 |
+| [[agegr-pi-web\|Pi Web]] | ⭐9,304 | pi coding agent 的本地瀏覽器 UI：共用 `~/.pi/agent` session 與設定，專案分組續聊、兩種分支、`#` 跨對話引用、Git diff／worktree／多格式預覽、網頁管理模型與 skills；npm／Mac／Windows／Docker，繁中介面，MIT | 2026-12-27 |
 | [[ccch1mneyyy-dsh-TUI\|dsh-TUI]] | ⭐9,667 | DeepSeek Harness 官方首推社群終端 UI：Ink＋React 分割工作區、串流思考、並排 diff、Agent Teams 側欄；`/kernel` 切換 DSH／Claude／Codex 與 ACP Agent，唯讀匯入各家歷史，MIT | 2026-12-26 |
 | [[walidboulanouar-freefall\|Freefall]] | ⭐42,726 | 開源版 OpenAI Skydive：按住 ⌃Space 說話就幫你點，連續螢幕串流＋Planner 逐行指令＋Decision 小模型判斷，Dry-run／Background／Drive／Guide 四模式、送出付款前必問、Esc×2 全停；任意模型、可當 MCP Server，MIT | 2026-12-25 |
 | [[NVIDIA-NOCA\|NOCA]] | ⭐8,782 | NVIDIA Labs 研究用 Computer-Use Agent 工具包：Go CLI 平行開多台隔離 VM＋OpenShell 沙箱，Planner／Executor／Assessor 操作桌面、瀏覽器、終端機，金鑰不進沙箱、工具核准與完整軌跡；OSWorld 1.0 88.1% | 2026-12-23 |
@@ -577,6 +579,7 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[sergebulaev-linkedin-skills\|LinkedIn Skills]] | ⭐7,284 | 12 個 LinkedIn 行銷 skills：Story Bank 語氣、20 種 hook 寫貼文、留言／回覆串、Humanizer 去 AI 味＋rubric 學習、7 天內容計畫、檔案優化；先草稿後核准，Apify 選配讀資料；Claude Code／Codex／claude.ai／OpenClaw／Hermes，MIT | 2026-12-27 |
 | [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]] | ⭐7,415 | 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環／色鎖→Godot／Aseprite／網頁匯出；v1.0 產出瀏覽器可玩 HD-2D Boss 戰、橫捲與活地圖；Claude Code／Codex／Grok／Antigravity | 2026-12-26 |
 | [[google-gemini-demolab\|Gemini DemoLab]] | ⭐9,396 | Google Gemini 團隊做 demo 用的 skills：deep-research 平行子 Agent 研究、gemini-frontend-design、nano-banana-parallax 4K 視差網站、research-visuals 研究圖表，附盲測勝率；Claude Code／Codex／Cursor／Antigravity | 2026-12-25 |
 | [[Leonxlnx-cinetic\|Cinetic]] | ⭐4,026 | Coding Agent 動態設計 skill：從 brief 寫腳本、做動畫、配樂剪輯並檢查匯出，交付發表影片＋可改原始碼；Codex／Claude Code plugin | 2026-12-19 |
@@ -668,6 +671,8 @@ updated: 2026-12-25
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[future-agi-future-agi\|Future AGI]] | ⭐6,484 | 開源自架「自我改進 Agent」平台：OTel Tracing 50+ 框架 → 130+ eval／Agent-as-a-judge → 擬真使用者測試世界 → Epoch 自動修正 → Go 寫 OpenAI 相容 Gateway＋Guardrails；核心 Apache-2.0、`ee/` 企業授權，自架預設遙測 | 2026-12-27 |
+| [[google-or-tools\|OR-Tools]] | ⭐15,320 | Google 組合最佳化套件：CP-SAT 約束求解、Glop／PDLP 線性規劃、MathOpt 包裝 MIP 求解器、TSP／VRP 路由、背包／裝箱、圖論流演算法；C++＋Python／Java／C#，Apache-2.0；非 LLM，可當 Agent 建模後的確定性求解器 | 2026-12-27 |
 | [[pydantic-monty\|Monty]] | ⭐9,860 | Pydantic 用 Rust 寫的 AI 程式碼專用 Python 沙箱：無 FS／env／網路、只能呼叫宿主傳入函式，pool 取用 <1 ms（容器約 1500 ms），Pydantic AI Code Mode 底座，Python／JS／Rust 套件 | 2026-12-25 |
 | [[anthropics-sandbox-runtime\|Sandbox Runtime（srt）]] | ⭐8,365 | Claude Code 背後的免容器 OS 沙箱：macOS Seatbelt／Linux bubblewrap＋seccomp／Windows WFP，檔案＋網路雙重隔離、proxy 網域白名單、強制保護 .bashrc／.git/hooks，可包 MCP Server | 2026-12-25 |
 | [[twbs-bootstrap\|Bootstrap]] | ⭐175,397 | 最普及的 HTML／CSS／JS 前端框架：12 欄響應式 grid、現成元件、Sass 客製、RTL；v6 alpha 開發中；非 LLM | 2026-12-23 |

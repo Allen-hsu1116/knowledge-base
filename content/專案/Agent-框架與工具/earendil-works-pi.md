@@ -8,7 +8,7 @@ repo: earendil-works/pi
 url: https://github.com/earendil-works/pi
 language: TypeScript
 topics: [Coding Agent CLI, Agent Skills, Agent Runtime]
-updated: 2026-06-14
+updated: 2026-12-27
 ---
 
 # Pi Agent Harness
@@ -97,6 +97,8 @@ Pi 支援將開源工作階段發布到 Hugging Face，幫助改善 coding agent
 | 供應鏈安全 | ✅ 極致 | 一般 | 一般 | 一般 |
 | 開源 | ✅ MIT | ❌ | ❌ | ✅ Apache |
 | Slack bot | ✅ pi-chat | ❌ | ❌ | ❌ |
+
+**周邊前端**：[[agegr-pi-web\|Pi Web]]（共用 `~/.pi/agent` 的瀏覽器 UI）、[[vastsa-PI-Desktop\|PI-Desktop]]（桌面版）、[[can1357-oh-my-pi\|oh-my-pi]]（強化 fork）。
 
 ## 相關概念
 

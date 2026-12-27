@@ -2,7 +2,7 @@
 title: Langfuse
 slug: langfuse-langfuse
 created: 2023-05-18
-updated: 2026-09-27
+updated: 2026-12-27
 stars: 29216
 language: TypeScript
 topics: [evaluation, langchain, llm, llm-evaluation, llm-observability, llmops, monitoring, observability, prompt-engineering, prompt-management, self-hosted]
@@ -73,6 +73,7 @@ result = story()
 | Helicone | LLM 觀測 | ⚠️ 雲端為主 | ⚠️ 基本 | ❌ | ✅ | API 監控 |
 | Arize Phoenix | ML 觀測 | ✅ 開源 | ✅ | ⚠️ | ✅ | ML+LLM 觀測 |
 | Weight & Biases | ML 實驗追蹤 | ❌ 僅雲端 | ✅ | ⚠️ | ✅ | 企業 ML 平台 |
+| [[future-agi-future-agi\|Future AGI]] | Agent 觀測＋評測＋模擬平台 | ✅ Apache-2.0（ee/ 企業授權） | ✅ 130+ eval／Agent-as-a-judge | ✅ 版本控管 | ✅ OTel | Agent 閉環改進、Gateway＋Guardrails |
 
 ## 相關概念
 

@@ -2,7 +2,7 @@
 title: 工作流自動化
 slug: workflow-automation
 created: 2026-06-15
-updated: 2026-11-05
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -71,6 +71,10 @@ language: zh-TW
 
 - **Sequoia-X** → 透過交易日收盤後排程完成行情更新、策略掃描與飛書通知
   👉 詳見 [[sngyai-Sequoia-X\|Sequoia-X]]
+- **Claude Code Action** → 以 GitHub Actions 排程或事件觸發 Claude Code 做 PR Review、Issue 分類、文件同步
+  👉 詳見 [[anthropics-claude-code-action\|Claude Code Action]]
+- **OR-Tools** → 排班、job-shop 排程與車輛路徑的最佳化求解器，可放在自動化流程中產生計畫
+  👉 詳見 [[google-or-tools\|OR-Tools]]
 
 ## 相關概念
 

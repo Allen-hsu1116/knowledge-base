@@ -2,10 +2,17 @@
 title: 整理記錄
 slug: log
 created: 2026-06-13
-updated: 2026-11-15
+updated: 2026-12-27
 stars: —
 language: zh-TW
 ---
+
+## 2026-12-27（每日 LLM 熱門專案搜尋）
+
+- 新增 [[anthropics-claude-code-action]]、[[agegr-pi-web]]：Agent 框架與工具。
+- 新增 [[sergebulaev-linkedin-skills]]：Skill 生態系。
+- 新增 [[future-agi-future-agi]]、[[google-or-tools]]：基礎設施（OR-Tools 非 LLM）。
+- 保存五份 README 與 metadata；建立十段專案頁，回頭更新 7 個概念頁＋[[earendil-works-pi]]、[[langfuse-langfuse]] 比較區；未新建概念，未安裝任何候選軟體。
 
 ## 2026-11-15（既有專案最新資料核對）
 

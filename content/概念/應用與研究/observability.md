@@ -2,7 +2,7 @@
 title: 可觀測性
 slug: observability
 created: 2026-06-12
-updated: 2026-11-07
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -52,6 +52,8 @@ language: zh-TW
   👉 詳見 [[sansan0-TrendRadar|TrendRadar]]
 - **Promptfoo** → LLM 評測和紅隊工具，CI/CD 整合的品質保證
   👉 詳見 [[promptfoo-promptfoo|Promptfoo]]
+- **Future AGI** → OTel 追蹤 50+ 框架，串起 130+ eval、Agent-as-a-judge、模擬測試與自動修正的閉環平台
+  👉 詳見 [[future-agi-future-agi\|Future AGI]]
 
 ## 相關概念
 

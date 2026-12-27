@@ -2,7 +2,7 @@
 title: 內容自動化
 slug: content-automation
 created: 2025-06-07
-updated: 2026-09-22
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -51,6 +51,8 @@ language: zh-TW
   👉 詳見 [[Comfy-Org-ComfyUI|ComfyUI]]
 - **Awesome GPT-Image-2** → 將圖片提示詞、風格與模板結構化，供 Agent 和 scripts 批次重用
   👉 詳見 [[freestylefly-awesome-gpt-image-2|Awesome GPT-Image-2]]
+- **LinkedIn Skills** → 從訪談建 Story Bank、hook 公式寫貼文、留言串批次回覆、Humanizer 去 AI 味到 7 天內容計畫，發布前一律人工核准
+  👉 詳見 [[sergebulaev-linkedin-skills\|LinkedIn Skills]]
 
 ## 相關概念
 

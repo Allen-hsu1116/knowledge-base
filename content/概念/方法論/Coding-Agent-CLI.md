@@ -2,7 +2,7 @@
 title: Coding Agent CLI
 slug: Coding-Agent-CLI
 created: 2025-06-07
-updated: 2026-11-20
+updated: 2026-12-27
 language: zh-TW
 ---
 
@@ -158,6 +158,10 @@ CLI 模式的核心優勢在於可組合性和自動化。透過 Agent Routing�
   👉 詳見 [[ccch1mneyyy-dsh-TUI\|dsh-TUI]]
 - **Agent Sprite Forge** → 沒 API key 時改走已登入的 Codex／Antigravity／Grok CLI 訂閱額度生成遊戲美術
   👉 詳見 [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]]
+- **Claude Code Action** → Anthropic 官方 GitHub Action，在 PR／Issue 以 @claude、指派、標籤或排程 prompt 觸發 Claude Code，跑在自家 runner
+  👉 詳見 [[anthropics-claude-code-action\|Claude Code Action]]
+- **Pi Web** → pi coding agent 的本地瀏覽器前端，共用 CLI 的 session 與設定，支援分支、跨對話引用與 Git diff
+  👉 詳見 [[agegr-pi-web\|Pi Web]]
 
 ## 相關概念
 
