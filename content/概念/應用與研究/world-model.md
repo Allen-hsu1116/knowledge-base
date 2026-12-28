@@ -2,7 +2,7 @@
 title: 世界模型
 slug: world-model
 created: 2026-06-20
-updated: 2026-11-09
+updated: '2026-12-28'
 language: zh-TW
 ---
 
@@ -29,6 +29,7 @@ language: zh-TW
 ## 各框架的做法
 
 
+- [[NVIDIA-warp]] — NVIDIA Python GPU 運算框架，可微分物理模擬原語（粒子、流體、FEM、Mesh），機器人與物理 AI 的模擬底層；非 LLM。
 - [[NVIDIA-physicsnemo]] — NVIDIA 物理 AI 框架，以 FNO／GraphCast 等代理模型模擬流體、氣象與結構；非 LLM。
 - [[google-deepmind-mujoco]] — 用於機器人、控制與機器學習研究的多關節接觸物理引擎；不是 LLM。
 

@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-27
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[lusor-ai-lusor\|Lusor]] | ⭐1,752 | 把 AI Agent 帶到真實 iPhone／Android：確定性 `phone.*` 腳本＋世代式 `{ ref, seq }` 快照（StaleRefError），畫面變了交給 Pi Agent 接手；`scrape`／`crawl` App 畫面成 Markdown、Kits＋App Skills、遠端 MCP；本地 CLI 免帳號，雲端手機／Vault／SIM 簡訊另付費，MIT 為主 | 2026-12-28 |
 | [[anthropics-claude-code-action\|Claude Code Action]] | ⭐11,021 | Anthropic 官方 GitHub Action：PR／Issue 留言 @claude、指派或貼標籤即在自家 runner 跑 Claude Code，回答問題、Code Review、實作並開分支；`prompt` 跑排程自動化、結構化 JSON 輸出、plugins／MCP，支援 API／OAuth／OIDC、Bedrock、Vertex、Foundry，MIT | 2026-12-27 |
 | [[agegr-pi-web\|Pi Web]] | ⭐9,304 | pi coding agent 的本地瀏覽器 UI：共用 `~/.pi/agent` session 與設定，專案分組續聊、兩種分支、`#` 跨對話引用、Git diff／worktree／多格式預覽、網頁管理模型與 skills；npm／Mac／Windows／Docker，繁中介面，MIT | 2026-12-27 |
 | [[ccch1mneyyy-dsh-TUI\|dsh-TUI]] | ⭐9,667 | DeepSeek Harness 官方首推社群終端 UI：Ink＋React 分割工作區、串流思考、並排 diff、Agent Teams 側欄；`/kernel` 切換 DSH／Claude／Codex 與 ACP Agent，唯讀匯入各家歷史，MIT | 2026-12-26 |
@@ -257,6 +258,7 @@ updated: 2026-12-27
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[NVIDIA-warp\|NVIDIA Warp]] | ⭐8,081 | NVIDIA Python GPU 運算框架：`@wp.kernel` JIT 編譯成 CPU／CUDA kernel，可微分模擬、Mesh／BVH、FEM、tile 程式設計，與 PyTorch／JAX／Paddle 互通；機器人與物理 AI 的模擬底層，Apache-2.0，非 LLM | 2026-12-28 |
 | [[NVIDIA-physicsnemo\|PhysicsNeMo]] | ⭐3,824 | NVIDIA PyTorch 物理 AI／SciML 框架：FNO、MeshGraphNet、Transolver、GraphCast 代理模型＋CFD／氣象／結構食譜，ShardTensor 多 GPU；非 LLM | 2026-12-19 |
 | [[vllm-project-vllm-ascend\|vLLM Ascend]] | ⭐3,365 | vLLM 官方 Hardware Pluggable 插件，讓 vLLM 在華為昇騰 NPU 跑 Transformer／MoE／多模態；預建容器含 CANN＋TorchNPU。 | 2026-12-17 |
 | [[PurpleDoubleD-locally-uncensored\|Locally Uncensored]] | ⭐6,339 | 一站式本地 AI 桌面 App：聊天、ComfyUI 生圖影片、Coding Agent、MCP Agent 與語音，免 Docker。 | 2026-12-10 |
@@ -472,6 +474,7 @@ updated: 2026-12-27
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[HeyPuter-everything\|Everything（Puter）]] | ⭐14,515 | Puter 團隊「從零重寫全世界軟體並開源」monorepo：50+ 款瀏覽器即用 App（Office、Slack、Photoshop、AutoCAD、CRM、會計、POS 等替代品），每款可線上試用或 `npm run dev` 自架，MIT；非 LLM | 2026-12-28 |
 | [[Gamer92000-echo-dot-assist\|echo-dot-assist]] | ⭐3,766 | 舊 Amazon Echo 變本地 Home Assistant 語音衛星：保留 Amazon 麥克風前端與喚醒詞，C daemon 取代 Alexa（ESPHome／Wyoming），多機仲裁、簽章 OTA、防火牆斷雲；AI 寫成未稽核，非 LLM | 2026-12-26 |
 | [[armanlife-arman-vpn-client\|Arman VPN]] | ⭐2,489 | 非官方 Firefox VPN 客戶端：Mozilla／Fastly 伺服器、HTTP/1.1／2／3 通道、uTLS 偽裝與 TLS 分段抗封鎖、分流、Docker／OpenWrt 伺服器版，每帳號月 50 GB；非 LLM | 2026-12-26 |
 | [[HuskerMinion-techo5\|TECHO5]] | ⭐1,723 | Amazon Echo 開源替代韌體：Alpine Linux＋Go 常駐程式，本地 Home Assistant 語音衛星、裝置端雙喚醒詞、A/B 安全更新，無 Alexa／Amazon 雲；非 LLM | 2026-12-22 |
@@ -671,6 +674,7 @@ updated: 2026-12-27
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[yushui2022-Moltskin-Browser\|Moltskin Browser]] | ⭐1,162 | 開源反偵測指紋瀏覽器：Chromium 159＋10 個 C++ patch，每視窗獨立指紋／Cookie／代理、代理池與時區語系對齊、AdsPower／BitBrowser 相容；71 工具 MCP＋CLI＋Skill 給 Claude Code／Codex／Playwright 用，本地優先、MIT | 2026-12-28 |
 | [[future-agi-future-agi\|Future AGI]] | ⭐6,484 | 開源自架「自我改進 Agent」平台：OTel Tracing 50+ 框架 → 130+ eval／Agent-as-a-judge → 擬真使用者測試世界 → Epoch 自動修正 → Go 寫 OpenAI 相容 Gateway＋Guardrails；核心 Apache-2.0、`ee/` 企業授權，自架預設遙測 | 2026-12-27 |
 | [[google-or-tools\|OR-Tools]] | ⭐15,320 | Google 組合最佳化套件：CP-SAT 約束求解、Glop／PDLP 線性規劃、MathOpt 包裝 MIP 求解器、TSP／VRP 路由、背包／裝箱、圖論流演算法；C++＋Python／Java／C#，Apache-2.0；非 LLM，可當 Agent 建模後的確定性求解器 | 2026-12-27 |
 | [[pydantic-monty\|Monty]] | ⭐9,860 | Pydantic 用 Rust 寫的 AI 程式碼專用 Python 沙箱：無 FS／env／網路、只能呼叫宿主傳入函式，pool 取用 <1 ms（容器約 1500 ms），Pydantic AI Code Mode 底座，Python／JS／Rust 套件 | 2026-12-25 |

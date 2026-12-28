@@ -2,7 +2,7 @@
 title: NVIDIA PhysicsNeMo
 slug: NVIDIA-physicsnemo
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: '2026-12-28'
 stars: 3824
 language: zh-TW
 topics:
@@ -80,6 +80,7 @@ cd physicsnemo && uv sync --extra cu13
 | PhysicsNeMo | 通用物理 AI 訓練框架＋食譜 | 涵蓋 CFD、氣象、結構等多領域 |
 | [[NVIDIA-cosmos\|NVIDIA Cosmos]] | 機器人／自駕的影片式世界模型平台 | 學「看起來」的物理；PhysicsNeMo 學數值物理場 |
 | Earth2Studio | NVIDIA 氣象氣候推論與部署 | 應用層，建在類似模型之上 |
+| [[NVIDIA-warp\|NVIDIA Warp]] | Python JIT GPU kernel＋可微分模擬原語 | 數值模擬積木，可產生訓練資料或嵌入可微分管線 |
 | [[google-deepmind-mujoco\|MuJoCo]] | 剛體接觸物理引擎 | 傳統數值模擬，不是學習式代理模型 |
 | DeepXDE 等 PINN 函式庫 | 物理資訊神經網路 | 偏學術 PINN；PhysicsNeMo 偏工業級多 GPU 訓練 |
 
@@ -87,7 +88,7 @@ cd physicsnemo && uv sync --extra cu13
 
 ## 相關概念
 
-← [[模型推論與部署]] · [[world-model]] · [[diffusion-model]] · [[AI-Skills]] · [[NVIDIA-cosmos]] · [[google-deepmind-mujoco]]
+← [[NVIDIA-warp]] · [[模型推論與部署]] · [[world-model]] · [[diffusion-model]] · [[AI-Skills]] · [[NVIDIA-cosmos]] · [[google-deepmind-mujoco]]
 
 ## 來源
 

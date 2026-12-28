@@ -2,10 +2,18 @@
 title: 整理記錄
 slug: log
 created: 2026-06-13
-updated: 2026-12-27
+updated: 2026-12-28
 stars: —
 language: zh-TW
 ---
+
+## 2026-12-28（每日 LLM 熱門專案搜尋）
+
+- 新增 [[lusor-ai-lusor]]：Agent 框架與工具（手機 Agent）。
+- 新增 [[NVIDIA-warp]]：模型推論與部署（GPU 可微分模擬，非 LLM）。
+- 新增 [[HeyPuter-everything]]：應用（開源替代品 monorepo，非 LLM）。
+- 新增 [[yushui2022-Moltskin-Browser]]：基礎設施（反偵測指紋瀏覽器）。
+- 保存四份 README 與 metadata；建立十段專案頁，回頭更新 7 個概念頁（computer-use-agent、free-software、privacy、網頁爬蟲、world-model、模型推論與部署、self-hosted）＋AI-Agent 與 7 個專案頁比較區／相關連結；未新建概念，未安裝任何候選軟體。
 
 ## 2026-12-27（每日 LLM 熱門專案搜尋）
 

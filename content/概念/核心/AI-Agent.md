@@ -57,6 +57,8 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
 - **HA-MCP** → 將 Home Assistant 查詢與控制提供給 Agent；先驗證連線實例，再授權會影響實體設備的操作。詳見 [[homeassistant-ai-ha-mcp]]。
 
 - [[google-deepmind-mujoco]] — 用於機器人、控制與機器學習研究的多關節接觸物理引擎；不是 LLM。
+- [[NVIDIA-warp]] — NVIDIA Python GPU 可微分模擬框架，機器人／物理 AI 的模擬底層；不是 LLM。
+- [[lusor-ai-lusor]] — 讓 Agent 操作真實 iPhone／Android App 的手機 Agent 平台，建在 Pi runtime 上。
 
 - [[anthropics-claude-quickstarts]] — Anthropic 官方 Claude 應用起始專案，涵蓋桌面／瀏覽器操作、長任務與 Managed Agents。
 

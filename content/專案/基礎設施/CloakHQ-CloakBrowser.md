@@ -2,7 +2,7 @@
 title: CloakBrowser
 slug: CloakHQ-CloakBrowser
 created: 2026-02-22
-updated: 2026-09-27
+updated: '2026-12-28'
 stars: 28078
 language: zh-TW
 topics: [隱私, 瀏覽器, 反偵測]
@@ -99,6 +99,7 @@ await browser.close();
 | **CloakBrowser** | **C++ source** | **0.9** | **PASS** | **存活** | **原生** | MIT |
 | playwright-stealth | JS injection | 0.3-0.5 | Fail | 常壞 | 原生 | Apache |
 | undetected-chromedriver | Config patches | 0.3-0.7 | 有時 | 常壞 | 否（Selenium） | GPL |
+| [[yushui2022-Moltskin-Browser\|Moltskin]] | C++ source（Chromium 159） | — | — | — | CDP／MCP | MIT |
 | Camoufox | C++ (Firefox) | 0.7-0.9 | PASS | 是 | 否 | MPL |
 
 - CloakBrowser 是 [[網頁爬蟲]] 的基礎設施——當網站有嚴格反偵測時，它是進階爬蟲的必備工具
@@ -119,7 +120,7 @@ await browser.close();
 - [[網頁爬蟲]] — 搭配 Crawl4AI 等 framework 使用
 - [[KeygraphHQ-shannon]] — 繞過 bot detection 是滲透測試的前置需求
 
-← [[網頁爬蟲]] · [[網頁爬蟲]] · [[KeygraphHQ-shannon]]
+← [[網頁爬蟲]] · [[網頁爬蟲]] · [[KeygraphHQ-shannon]] · [[yushui2022-Moltskin-Browser]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-05-18）；原欄位 2026-02-22 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
 

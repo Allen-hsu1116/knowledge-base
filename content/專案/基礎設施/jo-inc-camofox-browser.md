@@ -2,7 +2,7 @@
 title: Camofox Browser
 slug: jo-inc-camofox-browser
 created: 2026-05-08
-updated: 2026-09-27
+updated: '2026-12-28'
 stars: 5829
 language: JavaScript
 topics: [AI Agent, 瀏覽器自動化, 反偵測]
@@ -99,7 +99,7 @@ curl http://localhost:9377/openapi.json
 ## 相關概念
 
 
-← [[AI-Agent]] · [[MCP]]
+← [[AI-Agent]] · [[MCP]] · [[yushui2022-Moltskin-Browser]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-05-26）；原欄位 2026-05-08 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
 

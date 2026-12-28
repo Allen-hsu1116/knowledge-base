@@ -8,7 +8,7 @@ repo: earendil-works/pi
 url: https://github.com/earendil-works/pi
 language: TypeScript
 topics: [Coding Agent CLI, Agent Skills, Agent Runtime]
-updated: 2026-12-27
+updated: '2026-12-28'
 ---
 
 # Pi Agent Harness
@@ -103,7 +103,7 @@ Pi 支援將開源工作階段發布到 Hugging Face，幫助改善 coding agent
 ## 相關概念
 
 
-← [[Coding-Agent-CLI]] · [[AI-Skills]] · [[AI-Agent]]
+← [[Coding-Agent-CLI]] · [[AI-Skills]] · [[AI-Agent]] · [[lusor-ai-lusor]]
 
 ## 為什麼重要
 

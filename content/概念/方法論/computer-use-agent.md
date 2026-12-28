@@ -2,7 +2,7 @@
 title: Computer Use Agent
 slug: computer-use-agent
 created: 2026-05-18
-updated: 2026-12-07
+updated: '2026-12-28'
 language: zh-TW
 ---
 
@@ -28,6 +28,12 @@ Computer Use Agent（CUA）是 AI Agent 的進階形態，能直接操控圖形�
 - **錯誤恢復** — 偵測操作失敗（彈窗、載入錯誤）並自動調整策略
 
 ## 各框架的做法
+
+- **Lusor** → 把 Agent 帶到真實 iPhone／Android：確定性 `phone.*` 腳本＋世代式 `{ ref, seq }` 快照擋下過期點擊，畫面變了再交給 Pi Agent；本地 CLI 免帳號，雲端提供託管手機、Vault 與 SIM 簡訊。
+  👉 詳見 [[lusor-ai-lusor]]
+
+- **Moltskin Browser** → 反偵測指紋瀏覽器，每個 profile 獨立指紋／Cookie／代理，以 71 工具 MCP 與 CDP 提供給 Claude Code、Codex、Playwright 操作的隔離瀏覽器環境。
+  👉 詳見 [[yushui2022-Moltskin-Browser]]
 
 - **Freefall** → 開源版 OpenAI Skydive：語音＋連續螢幕串流，Planner 逐行寫指令、Decision 小模型做判斷，Background 模式以 Accessibility 操作、敏感動作必問、Esc×2 全停，也能當 MCP Server。
   👉 詳見 [[walidboulanouar-freefall]]

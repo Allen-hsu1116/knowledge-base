@@ -2,7 +2,7 @@
 title: 隱私
 slug: privacy
 created: 2026-06-05
-updated: '2026-12-22'
+updated: '2026-12-28'
 language: zh-TW
 ---
 
@@ -30,6 +30,9 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
 - **去識別化** — 移除或模糊化資料中的個人識別資訊（PII）
 
 ## 各框架的做法
+
+- **Moltskin Browser** → Chromium C++ 核心層指紋隔離、WebRTC 防洩漏，密鑰存 OS Keychain／DPAPI，本地優先無遙測；多帳號用途需留意平台條款。
+  👉 詳見 [[yushui2022-Moltskin-Browser]]
 
 - **Deep-Live-Cam** → 單張照片即可即時換臉，肖像權與視訊身分驗證首當其衝；官方僅以軟體端內容過濾與同意聲明約束。
   👉 詳見 [[hacksider-Deep-Live-Cam]]

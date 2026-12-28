@@ -2,7 +2,7 @@
 title: 免費軟體
 slug: free-software
 created: 2026-05-27
-updated: 2026-11-08
+updated: '2026-12-28'
 language: zh-TW
 ---
 
@@ -30,6 +30,9 @@ AI 時代進一步推動了免費軟體的普及。Ollama 讓任何人都能在�
 - **AI 工具普及** — Ollama、Open WebUI 等讓 AI 工具也能免費使用
 
 ## 各框架的做法
+
+- **Everything（Puter）** → 一個 MIT monorepo 重寫 50+ 款商業軟體（Office、Slack、Photoshop、AutoCAD、CRM、會計），每款可線上試用或自架。
+  👉 詳見 [[HeyPuter-everything]]
 
 - **開發基礎設施** → [[tailwindlabs-tailwindcss]]（CSS 框架）、[[astral-sh-ruff]]（Python lint／formatter）與 [[meta-astryx]]（React 設計系統）在收錄快照均採 MIT；開源授權不保證生成程式碼的品質或相容性。
 

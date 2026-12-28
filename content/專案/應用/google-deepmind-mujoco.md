@@ -2,7 +2,7 @@
 title: MuJoCo
 slug: google-deepmind-mujoco
 created: 2026-11-09
-updated: 2026-11-09
+updated: '2026-12-28'
 stars: 16420
 language: zh-TW
 topics: ["world-model", "AI-Agent"]
@@ -78,7 +78,7 @@ python -c "import mujoco; print(mujoco.__version__)"
 
 ## 相關概念
 
-← [[world-model]] · [[AI-Agent]]
+← [[world-model]] · [[AI-Agent]] · [[NVIDIA-warp]]
 
 ## 來源
 

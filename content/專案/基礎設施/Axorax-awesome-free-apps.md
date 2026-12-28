@@ -2,7 +2,7 @@
 title: Awesome Free Apps
 slug: Axorax-awesome-free-apps
 created: 2026-05-27
-updated: 2026-05-27
+updated: '2026-12-28'
 stars: 5268
 language: JavaScript
 topics: [免費軟體, 工具策展, 開源]
@@ -59,7 +59,7 @@ cd awesome-free-apps
 
 ## 相關概念
 
-← [[open-source-business]] · [[free-software]] · [[self-hosted]] · [[productivity]]
+← [[open-source-business]] · [[free-software]] · [[self-hosted]] · [[productivity]] · [[HeyPuter-everything]]
 
 ## 來源
 

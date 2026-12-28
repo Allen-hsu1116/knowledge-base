@@ -2,7 +2,7 @@
 title: "vphone-cli"
 slug: "Lakr233-vphone-cli"
 created: "2026-09-17"
-updated: "2026-09-17"
+updated: '2026-12-28'
 stars: 13343
 language: "Swift"
 topics: ["computer-use-agent", "sandbox"]
@@ -65,13 +65,14 @@ vphone-cli vm list --json
 |---|---|---|
 | vphone-cli | 基於研究 guest 的虛擬 iPhone | 適合專門研究與可程式化裝置測試 |
 | 一般 App 開發模擬器 | 常規開發與 UI 測試工具 | 應依測試目標評估是否已足夠 |
+| [[lusor-ai-lusor\|Lusor]] | 真實 iPhone／Android＋Pi Agent＋雲端手機 | 跑真實 App 與登入狀態；雲端功能需付費帳號 |
 | 實體測試手機 | 真實硬體、系統與感測器 | 硬體相關行為仍需實機驗證 |
 
 三者的差異是測試覆蓋與信任邊界，不是誰全面取代誰。與 Computer Use Agent 的關係是提供可操控環境，而非提供推理模型。
 
 ## 相關概念
 
-← [[computer-use-agent]] · [[sandbox]]
+← [[computer-use-agent]] · [[sandbox]] · [[lusor-ai-lusor]]
 
 ## 來源
 

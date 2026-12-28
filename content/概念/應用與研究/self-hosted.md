@@ -2,7 +2,7 @@
 title: 自架（Self-Hosted）
 slug: self-hosted
 created: 2026-06-05
-updated: 2026-11-20
+updated: '2026-12-28'
 language: zh-TW
 ---
 
@@ -30,6 +30,9 @@ language: zh-TW
 - **開源生態** — 大量開源專案提供自架方案，從 AI 到媒體到生產力工具
 
 ## 各框架的做法
+
+- **Everything（Puter）** → 50+ 款 SaaS 替代 App（CRM、Help Desk、POS、會計、Wiki…）各自是獨立 Node 專案，可挑需要的自架。
+  👉 詳見 [[HeyPuter-everything]]
 
 - **Infisical** → 可 Docker 自架的 secrets／PKI／PAM／Agent 存取平台。
   👉 詳見 [[Infisical-infisical\|Infisical]]
