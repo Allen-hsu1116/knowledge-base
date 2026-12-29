@@ -78,7 +78,7 @@ Gateway 只是控制面板，產品是助手本身。
 
 ## 相關概念
 
-← [[agent-persona]] · [[AI-Skills]] · [[AI-Agent]] · [[llm-knowledge-base]]
+← [[agent-persona]] · [[AI-Skills]] · [[AI-Agent]] · [[llm-knowledge-base]] · [[thisnick-agent-wechat]]
 
 > [⚠️ 日期校正] 本頁「收錄日期」統一採 projects.md 的索引收錄批次（2026-05-02）；原欄位 2026-05-10 與索引不一致，舊值保留於 lint 稽核與備份。這不是上游專案建立日期。
 

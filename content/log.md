@@ -2544,3 +2544,8 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 - 補齊空白 frontmatter `topics: []`：[[EpicGames-raddebugger]]、[[ds4]]、[[google-ax]] 依快速導航概念填入。
 - 其餘檢查（斷連結、孤兒頁、tags、frontmatter YAML、merge map、日期排序、Stars、未整理 raw、日期堆積、專案／概念模板）皆通過；待分類區為空。
 - 修改前備份：outputs/pre-lint-2026-12-27.tar.gz。
+
+
+## 2026-12-29 — 每日 Trending 收錄
+
+- ingest [[thisnick-agent-wechat]]：📊 應用（開源非官方微信客戶端，桌面／CLI／API／OpenClaw 外掛共用 Rust daemon）；README＋metadata＋v4.18.0、專案頁、backlinks（openclaw、AI-Agent、privacy、danieldaeschle-rusty-teams、langbot-app-LangBot、zhayujie-CowAgent）、索引與 known-repos 已更新。

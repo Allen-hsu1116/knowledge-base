@@ -474,6 +474,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[thisnick-agent-wechat\|Agent WeChat]] | ⭐3,549 | 開源非官方微信客戶端：Rust 直接實作協定（免官方 App／RPA），桌面、`wx` CLI、HTTP／WS API 與 OpenClaw 外掛共用一個 daemon；21 個 `wechat_*` Agent 工具、DM／群組白名單預設關閉；`wechat-protocol` 可編譯 wasm32，MIT，帳號有被限制風險 | 2026-12-29 |
 | [[HeyPuter-everything\|Everything（Puter）]] | ⭐14,515 | Puter 團隊「從零重寫全世界軟體並開源」monorepo：50+ 款瀏覽器即用 App（Office、Slack、Photoshop、AutoCAD、CRM、會計、POS 等替代品），每款可線上試用或 `npm run dev` 自架，MIT；非 LLM | 2026-12-28 |
 | [[Gamer92000-echo-dot-assist\|echo-dot-assist]] | ⭐3,766 | 舊 Amazon Echo 變本地 Home Assistant 語音衛星：保留 Amazon 麥克風前端與喚醒詞，C daemon 取代 Alexa（ESPHome／Wyoming），多機仲裁、簽章 OTA、防火牆斷雲；AI 寫成未稽核，非 LLM | 2026-12-26 |
 | [[armanlife-arman-vpn-client\|Arman VPN]] | ⭐2,489 | 非官方 Firefox VPN 客戶端：Mozilla／Fastly 伺服器、HTTP/1.1／2／3 通道、uTLS 偽裝與 TLS 分段抗封鎖、分流、Docker／OpenWrt 伺服器版，每帳號月 50 GB；非 LLM | 2026-12-26 |

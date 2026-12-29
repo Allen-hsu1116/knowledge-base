@@ -107,6 +107,8 @@ AI 時代帶來了新的隱私挑戰。LLM 的訓練資料可能包含敏感資�
   👉 詳見 [[Gamer92000-echo-dot-assist\|echo-dot-assist]]
 - **Arman VPN** → 非官方 Firefox VPN 客戶端，HTTP/3 通道＋uTLS 指紋偽裝＋DoH，帳號 token 只留裝置
   👉 詳見 [[armanlife-arman-vpn-client\|Arman VPN]]
+- **Agent WeChat** → 非官方微信客戶端，憑證與 profile 留在自有裝置、聲明無遙測，Agent 白名單預設關閉；但使用非官方客戶端可能遭平台限制帳號
+  👉 詳見 [[thisnick-agent-wechat\|Agent WeChat]]
 
 ## 相關概念
 

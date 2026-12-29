@@ -82,7 +82,7 @@ docker compose --profile all up -d
 
 此比較為依各專案 README 定位整理的編輯分析，非功能完整度實測。
 
-← [[AI-Agent]] · [[MCP]] · [[rag]] · [[workflow-automation]] · [[self-hosted]]
+← [[AI-Agent]] · [[MCP]] · [[rag]] · [[workflow-automation]] · [[self-hosted]] · [[thisnick-agent-wechat]]
 
 ## 來源
 

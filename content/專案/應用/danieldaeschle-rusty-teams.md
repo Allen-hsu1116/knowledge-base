@@ -81,10 +81,11 @@ cargo run -p app -- --endpoint http://127.0.0.1:9222
 | Teams 網頁版 | 瀏覽器 | 無本地 Agent 接入 | 免安裝 |
 | [[ArnasDon-wacrm\|wacrm]] | Next.js＋Supabase | 唯讀預設 MCP，寫入需 opt-in | 自架 WhatsApp CRM |
 | [[langbot-app-LangBot\|LangBot]] | Python | Bot 直接以 LLM 自動回覆 | IM 機器人平台 |
+| [[thisnick-agent-wechat\|Agent WeChat]] | Rust daemon＋桌面／CLI／API | OpenClaw 外掛 21 個工具，白名單預設關閉 | 非官方微信客戶端 |
 
 此比較為依各專案公開說明整理的編輯分析，非實測。Rusty Teams 和 [[ArnasDon-wacrm\|wacrm]] 都採「MCP 預設唯讀／人工確認寫入」的保守設計，與 [[langbot-app-LangBot\|LangBot]] 這類讓 Bot 自動回話的路線相反；UI 底層則與 [[zed-industries-zed\|Zed]] 共用 [[zed-industries-gpui\|GPUI]]。
 
-← [[MCP]] · [[zed-industries-gpui]] · [[Coding-Agent-CLI]] · [[privacy]] · [[rust-lang-rust]]
+← [[MCP]] · [[zed-industries-gpui]] · [[Coding-Agent-CLI]] · [[privacy]] · [[rust-lang-rust]] · [[thisnick-agent-wechat]]
 
 ## 來源
 

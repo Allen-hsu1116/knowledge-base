@@ -73,7 +73,7 @@ docker compose up -d
 | [[CherryHQ-cherry-studio\|Cherry Studio]] | ⭐47.3k | AI 客戶端 | 多模型 | 300+ 助手 |
 | [[Mintplex-Labs-anything-llm\|AnythingLLM]] | ⭐62k | 本地 AI 應用 | RAG + Agent | 多用戶 |
 
-← [[harness-engineering|Harness Engineering]] · [[AI-Agent]] · [[MCP]] · [[AI-Skills]]
+← [[harness-engineering|Harness Engineering]] · [[AI-Agent]] · [[MCP]] · [[AI-Skills]] · [[thisnick-agent-wechat]]
 
 
 ## 相關概念

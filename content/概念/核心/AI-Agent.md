@@ -217,6 +217,8 @@ AI 正在從「被問才回答」進化成「有身分、有流程、有記憶�
   👉 詳見 [[henryqin1997-statem|StateM]]
 - **PraisonAI** → 可完全離線的 Python 多 Agent 框架，以 Prompt／Context／Harness／Loop／Graph 五層堆疊組織 API，附 Bot、Coding Agent、MCP 與微調套件
   👉 詳見 [[MervinPraison-PraisonAI]]
+- **Agent WeChat** → 把個人微信做成 Agent 通道：Rust daemon＋CLI／API＋OpenClaw 外掛 21 個 `wechat_*` 工具
+  👉 詳見 [[thisnick-agent-wechat|Agent WeChat]]
 
 ## 相關概念
 
