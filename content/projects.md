@@ -316,6 +316,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[shinyobjectz-raea\|raea]] | ⭐7,802 | Agent-first 渲染引擎：Agent 寫 React／TypeScript，Rust＋Bevy 在本機 GPU 渲出影片、動態圖像、3D 與遊戲；`raea check` 自檢、Claude Code skill／plugin；FSL 授權 | 2026-12-30 |
 | [[kalil0321-reverse-api-engineer\|Reverse API Engineer]] | ⭐10,007 | 把網站變 API：人或 Agent 操作瀏覽器錄 HAR，Claude Code／Codex／OpenCode 等讀流量寫出型別化 client（10 種語言）＋CLI＋MCP，批次、成本上限、srt 沙箱、本機 isolated 模式 | 2026-12-25 |
 | [[hacksider-Deep-Live-Cam\|Deep-Live-Cam]] | ⭐100,663 | 單張照片即時換臉／一鍵影片 deepfake：insightface＋inswapper＋GFPGAN，Mouth Mask、多臉映射、CUDA／CoreML／DirectML；deepfake 詐騙與 eKYC 風險案例，非 LLM | 2026-12-23 |
 | [[google-GNM\|GNM]] | ⭐2,960 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
