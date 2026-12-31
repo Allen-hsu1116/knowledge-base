@@ -75,7 +75,7 @@ Windows 用 PowerShell：`irm -TimeoutSec 120 https://github.com/Niko1221/Strata
 
 ## 相關概念
 
-← [[模型推論與部署]] · [[llama-cpp]] · [[self-hosted]] · [[Token-Optimization]] · [[Coding-Agent-CLI]] · [[jesdga95-basalt]]
+← [[模型推論與部署]] · [[llama-cpp]] · [[self-hosted]] · [[Token-Optimization]] · [[Coding-Agent-CLI]] · [[jesdga95-basalt]] · [[physicsdolphin-nv-uefi-unlocker]]
 
 ## 來源
 

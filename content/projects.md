@@ -258,6 +258,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[physicsdolphin-nv-uefi-unlocker\|nv-uefi-unlocker]] | ⭐5,890 | Rust UEFI 預驅動工具：開機前解除 GeForce RTX 20／30／40 FP32 累加張量半速限制（FP16／BF16／TF32／FP8 約 1.5–2×），另可開核、ReBAR；免刷 VBIOS、斷電還原，利於本地生圖與 LLM prefill | 2026-12-31 |
 | [[NVIDIA-warp\|NVIDIA Warp]] | ⭐8,081 | NVIDIA Python GPU 運算框架：`@wp.kernel` JIT 編譯成 CPU／CUDA kernel，可微分模擬、Mesh／BVH、FEM、tile 程式設計，與 PyTorch／JAX／Paddle 互通；機器人與物理 AI 的模擬底層，Apache-2.0，非 LLM | 2026-12-28 |
 | [[NVIDIA-physicsnemo\|PhysicsNeMo]] | ⭐3,824 | NVIDIA PyTorch 物理 AI／SciML 框架：FNO、MeshGraphNet、Transolver、GraphCast 代理模型＋CFD／氣象／結構食譜，ShardTensor 多 GPU；非 LLM | 2026-12-19 |
 | [[vllm-project-vllm-ascend\|vLLM Ascend]] | ⭐3,365 | vLLM 官方 Hardware Pluggable 插件，讓 vLLM 在華為昇騰 NPU 跑 Transformer／MoE／多模態；預建容器含 CANN＋TorchNPU。 | 2026-12-17 |

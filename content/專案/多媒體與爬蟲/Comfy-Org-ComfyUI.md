@@ -77,7 +77,7 @@ ComfyUI 偏向「可組裝的生成執行圖」，而不是只提供單一模型
 
 ## 相關概念
 
-← [[generative-AI]] · [[diffusion-model]] · [[AI-video-generation]] · [[content-automation]]
+← [[generative-AI]] · [[diffusion-model]] · [[AI-video-generation]] · [[content-automation]] · [[physicsdolphin-nv-uefi-unlocker]]
 
 ## 來源
 

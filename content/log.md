@@ -2549,3 +2549,7 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 ## 2026-12-29 — 每日 Trending 收錄
 
 - ingest [[thisnick-agent-wechat]]：📊 應用（開源非官方微信客戶端，桌面／CLI／API／OpenClaw 外掛共用 Rust daemon）；README＋metadata＋v4.18.0、專案頁、backlinks（openclaw、AI-Agent、privacy、danieldaeschle-rusty-teams、langbot-app-LangBot、zhayujie-CowAgent）、索引與 known-repos 已更新。
+
+## 2026-12-31 — 每日 Trending 收錄
+
+- ingest [[physicsdolphin-nv-uefi-unlocker]]：🧠 模型推論與部署（UEFI 預驅動解除 GeForce 張量半速限制，利於本地生圖／LLM prefill）；README＋metadata＋v2.2.1、專案頁、backlinks（模型推論與部署、Comfy-Org-ComfyUI、Niko1221-Strata）、索引與 known-repos 已更新。
