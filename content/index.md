@@ -4,7 +4,7 @@ slug: index
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-08-19
+updated: 2026-12-31
 ---
 
 # 知識庫總覽
@@ -81,17 +81,18 @@ updated: 2026-08-19
 | 46 | [[backtesting\|回測]] | 用歷史數據驗證交易策略 |
 | 47 | [[stock-tracking\|股市追蹤]] | 即時監控和分析股市 |
 | 48 | [[網頁爬蟲\|網頁爬蟲]] | 含 Crawling/Scraping/社群媒體爬蟲 |
+| 49 | [[ai-game-development\|AI 遊戲開發]] | 用 Agent Skills、引擎與實戰說明書提升遊戲精細度 |
 
 ### 第四層：工具與協議
 
 | # | 概念 | 說明 |
 |---|------|------|
-| 49 | [[AI-Skills\|AI Skills]] | 結構化操作手冊，含 CLAUDE.md 與 Skills 生態系 |
-| 50 | [[MCP]] | Agent 連接外部工具的標準協議 |
-| 51 | [[AI-Gateway\|AI Gateway]] | 聚合多個 LLM 提供者的統一閘道 |
-| 52 | [[Context-Database\|Context Database]] | 以檔案系統範式管理 Agent 上下文 |
-| 53 | [[Knowledge-Graph\|知識圖譜]] | 圖結構組織資訊 |
-| 54 | [[sandbox\|沙箱]] | 程式碼執行的隔離環境 |
+| 50 | [[AI-Skills\|AI Skills]] | 結構化操作手冊，含 CLAUDE.md 與 Skills 生態系 |
+| 51 | [[MCP]] | Agent 連接外部工具的標準協議 |
+| 52 | [[AI-Gateway\|AI Gateway]] | 聚合多個 LLM 提供者的統一閘道 |
+| 53 | [[Context-Database\|Context Database]] | 以檔案系統範式管理 Agent 上下文 |
+| 54 | [[Knowledge-Graph\|知識圖譜]] | 圖結構組織資訊 |
+| 55 | [[sandbox\|沙箱]] | 程式碼執行的隔離環境 |
 
 ---
 

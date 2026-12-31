@@ -68,6 +68,7 @@ MCP for Unity 是一個橋接 AI 助手和 Unity Editor 的 MCP Server。透過 
 | **MCP for Unity** | MCP | Unity | 47 | ✅ MIT |
 | Aura for Unity | 專有 | Unity/Unreal | — | 商業 |
 | Godot AI | MCP | Godot | — | ✅ |
+| [[arjun988-blender-skills\|Blender Skills]] | MCP＋Skills | Blender（建模→引擎匯出） | 94 skills | ✅ MIT |
 | [[ChromeDevTools-chrome-devtools-mcp\|Chrome DevTools MCP]] | MCP | Chrome DevTools | — | ✅ |
 
 MCP for Unity 是 [[MCP]] 生態系中遊戲開發領域的代表性項目，與 [[ChromeDevTools-chrome-devtools-mcp|Chrome DevTools MCP]] 類似，都把特定 IDE/Editor 透過 MCP 暴露給 AI Agent。
@@ -78,7 +79,7 @@ MCP for Unity 是 [[MCP]] 生態系中遊戲開發領域的代表性項目，與
 ## 相關概念
 
 
-← [[MCP]] · [[AI-Agent]] · [[Coding-Agent-CLI]]
+← [[ai-game-development|AI 遊戲開發]] · [[MCP]] · [[AI-Agent]] · [[Coding-Agent-CLI]] · [[arjun988-blender-skills]]
 
 ## 來源
 

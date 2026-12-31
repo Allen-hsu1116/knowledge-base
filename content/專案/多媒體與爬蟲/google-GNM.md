@@ -2,8 +2,8 @@
 title: GNM（Generative aNthropometric Model）
 slug: google-GNM
 created: '2026-12-20'
-updated: '2026-12-20'
-stars: 2960
+updated: '2026-12-31'
+stars: 11742
 language: zh-TW
 topics:
 - computer-vision
@@ -76,15 +76,18 @@ pip install kagglehub
 
 | 方案 | Stars | 類型 | 範圍 | 授權 |
 |------|-------|------|------|------|
-| **GNM** | ⭐3.0k | 參數化人體模型＋感知堆疊 | 頭部（含眼／牙／舌），roadmap 擴充 | Apache-2.0 |
+| **GNM** | ⭐11.7k | 參數化人體模型＋感知堆疊 | 頭部（含眼／牙／舌），roadmap 擴充 | Apache-2.0 |
 | FLAME | — | 學術頭部 3DMM | 頭部與表情 | 研究授權為主 |
 | SMPL／SMPL-X | — | 學術全身參數模型 | 身體、手、臉 | 研究授權，商用需另談 |
-| [[roboflow-supervision\\|supervision]] | ⭐38.9k | CV 工具箱 | 偵測／追蹤後處理 | MIT |
-| [[NVIDIA-cosmos\\|NVIDIA Cosmos]] | ⭐9.4k | 世界模型平台 | 影片式物理世界模擬 | NVIDIA Open Model |
+| [[toyxyz-Anime-Character-AI-Guide\|Anime Character AI Guide]] | — | Agent 角色建模指南＋Face Lab | 動漫風 3D 角色臉部／身體擬合 | MIT／CC BY 4.0 |
+| [[roboflow-supervision\|supervision]] | ⭐38.9k | CV 工具箱 | 偵測／追蹤後處理 | MIT |
+| [[NVIDIA-cosmos\|NVIDIA Cosmos]] | ⭐9.4k | 世界模型平台 | 影片式物理世界模擬 | NVIDIA Open Model |
 
 GNM 和 LLM 沒有直接關係，但它是生成式 AI 中「可控數位人」的幾何底層：LLM／TTS 負責說什麼、怎麼說，3DMM 負責臉怎麼動。
 
-← [[computer-vision]] · [[generative-AI]] · [[world-model]] · [[roboflow-supervision]] · [[NVIDIA-cosmos]]
+## 相關概念
+
+← [[ai-game-development|AI 遊戲開發]] · [[computer-vision]] · [[generative-AI]] · [[world-model]] · [[roboflow-supervision]] · [[NVIDIA-cosmos]]
 
 ## 來源
 
@@ -98,7 +101,7 @@ GNM 和 LLM 沒有直接關係，但它是生成式 AI 中「可控數位人」�
 | 項目 | 值 |
 |------|-----|
 | GitHub | [google/GNM](https://github.com/google/GNM) |
-| Stars | ⭐2,960（2026-12-20 快照） |
+| Stars | ⭐11,742（2026-12-31 快照） |
 | License | Apache-2.0 |
 | Language | Python |
 | 最新動態 | GNM Prediction 釋出（2026-12-17） |

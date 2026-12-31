@@ -22,6 +22,7 @@ topics:
 
 ## 快速導航
 
+- 🎮 [[ai-game-development|AI 遊戲開發]] — 遊戲開發資源總覽
 - 🎬 [[AI-video-generation]] — 影片生成的整體地圖
 - 🛠 [[AI-Skills]] — raea 以 skill 教 Agent 寫 composition
 - 🤖 [[Coding-Agent-CLI]] — Claude Code／Codex 等 Agent 是主要使用者
@@ -92,7 +93,9 @@ raea init                                   # 開新專案
 
 此比較為依各專案公開說明整理的編輯分析，非實測。raea 和擴散模型路線（見 [[AI-video-generation]]）不同：它不「生成像素」，而是讓 Agent 寫可重跑、可修改的程式碼，輸出可控且可檢查；跟 [[heygen-com-hyperframes\|Hyperframes]]、Remotion 同屬「影片即程式碼」，差別在原生 GPU 引擎與延伸到 3D／遊戲。
 
-← [[AI-video-generation]] · [[AI-Skills]] · [[Coding-Agent-CLI]] · [[heygen-com-hyperframes]] · [[calesthio-OpenMontage]] · [[Leonxlnx-cinetic]]
+## 相關概念
+
+← [[ai-game-development|AI 遊戲開發]] · [[AI-video-generation]] · [[AI-Skills]] · [[Coding-Agent-CLI]] · [[heygen-com-hyperframes]] · [[calesthio-OpenMontage]] · [[Leonxlnx-cinetic]]
 
 ## 來源
 

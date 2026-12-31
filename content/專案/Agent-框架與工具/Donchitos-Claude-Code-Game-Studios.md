@@ -2,14 +2,14 @@
 title: Donchitos/Claude-Code-Game-Studios
 slug: Donchitos-Claude-Code-Game-Studios
 url: https://github.com/Donchitos/Claude-Code-Game-Studios
-stars: 20021
+stars: 45283
 created: 2026-05-26
 language: Shell
 topics: [Coding Agent, AI Skills, Game Dev, Multi-Agent]
-updated: 2026-05-26
+updated: 2026-12-31
 ---
 
-# Claude Code Game Studios ⭐20k
+# Claude Code Game Studios ⭐45k
 
 > ⭐20021 · 把一個 Claude Code 對話變成完整遊戲開發工作室 — 49 個 AI Agent、73 個工作流 Skill、一個協調團隊
 
@@ -69,12 +69,14 @@ claude
 |------|------|
 | **單一 Claude Code session** | 沒有結構、沒有品質門檻、沒有角色分工；Game Studios 加上三層 agent 階層 + 自動 hook + path-scoped rules |
 | **Claude-Code-UX** | Claude-Code-UX 聚焦 UI/UX 工作流；Game Studios 是完整的遊戲開發全流程（設計→程式→美術→音效→QA→上架） |
+| [[gamedev-skills-awesome-gamedev-agent-skills\|Awesome Gamedev Agent Skills]] | 82 個跨引擎（Godot／Unity／Unreal／Bevy／three.js…）技術 skills；Game Studios 偏流程與角色分工，兩者可疊用 |
+| [[WhiteTowerAI-ohmygame-skills\|OhMyGame Skills]] | 做遊戲的單點 skills＋簽章 marketplace；Game Studios 是整套工作室流程 |
 | **multica-ai/multica** | Multica 是多 agent 協作框架；Game Studios 是專為遊戲開發設計的垂直方案，agent 角色直接對應真實工作室職位 |
 
 ## 相關概念
 
 
-← [[AI-Agent]] · [[AI-Skills]] · [[Coding-Agent-CLI]] · [[0x0funky-agent-sprite-forge]]
+← [[ai-game-development|AI 遊戲開發]] · [[AI-Agent]] · [[AI-Skills]] · [[Coding-Agent-CLI]] · [[0x0funky-agent-sprite-forge]] · [[gamedev-skills-awesome-gamedev-agent-skills]]
 - ← [[AI-Skills]] — AI Agent 技能系統與 Slash Commands
 - ← [[Coding-Agent-CLI]] — 命令列 AI 編程代理
 
@@ -88,6 +90,6 @@ claude
 | 欄位 | 資訊 |
 |------|------|
 | GitHub | https://github.com/Donchitos/Claude-Code-Game-Studios |
-| Stars | ⭐20021|
+| Stars | ⭐45,283（2026-12-31 快照） |
 | License | MIT |
 | 收錄日期 | 2026-05-26 |

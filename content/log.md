@@ -2553,3 +2553,11 @@ MVT 為通用 Trending 的非 LLM 候選，明確標記行動鑑識定位與知�
 ## 2026-12-31 — 每日 Trending 收錄
 
 - ingest [[physicsdolphin-nv-uefi-unlocker]]：🧠 模型推論與部署（UEFI 預驅動解除 GeForce 張量半速限制，利於本地生圖／LLM prefill）；README＋metadata＋v2.2.1、專案頁、backlinks（模型推論與部署、Comfy-Org-ComfyUI、Niko1221-Strata）、索引與 known-repos 已更新。
+
+## [2026-12-31] ingest | 遊戲開發 skills 與實戰說明書（15 個新專案頁＋1 個概念頁）
+
+- 新概念頁：[[ai-game-development|AI 遊戲開發]]（index.md 第三層 #49，第四層順延為 50–55）
+- 新專案頁（Skill 生態系）：awesome-gamedev-agent-skills、blender-skills、nb3-pixel-craft、spritecast、hd2d-world-builder、tare.tools.pxl、vfxsmith-skill、ohmygame-skills（pixel-liquid-gif）
+- 新專案頁（基礎設施）：three.js、react-three-fiber；（多媒體與爬蟲）00GameDevs-VFX-Library
+- 新專案頁（學習資源）：Anime-Character-AI-Guide、pixel-summer-harbor、AURETH DUSK 3D 視覺懶人包；（應用）shadeland
+- 回頭更新：Claude-Code-Game-Studios（⭐45,283）、agent-sprite-forge（⭐15,576、v1.2.1、補相關概念區塊）、google-GNM（⭐11,742）、unity-mcp、raea、AI-Skills 的比較表與相關概念

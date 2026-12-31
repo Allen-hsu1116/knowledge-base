@@ -2,8 +2,8 @@
 title: "Agent Sprite Forge"
 slug: 0x0funky-agent-sprite-forge
 created: 2026-12-26
-updated: 2026-12-26
-stars: 7415
+updated: 2026-12-31
+stars: 15576
 language: Python
 topics: ["AI-Skills", "generative-AI", "AI-video-generation", "Coding-Agent-CLI", "game-dev"]
 ---
@@ -72,11 +72,16 @@ Use $video2dsprite to animate the approved Aria master: idle, walk, run, attack,
 |---|---|---|
 | Agent Sprite Forge | 2D 遊戲美術＋可玩遊戲 skills | 定稿→圖生影片→確定性後處理→引擎匯出，人核准定稿 |
 | [[Donchitos-Claude-Code-Game-Studios\|Claude Code Game Studios]] | 用 Claude Code 模擬遊戲工作室 | 偏多 Agent 開發流程；ASF 專注美術資產與可玩成品 |
+| [[Sunghwan0112-spritecast\|SpriteCast]] | 依遊戲相機角度與畫風產生道具／8 方向角色 | 更聚焦「視角一致」；ASF 涵蓋動作、地圖到可玩成品 |
+| [[cayden970207-nb3-pixel-craft\|NB3 Pixel Craft]] | 真像素角色、寵物、場景、服裝 skill | 偏像素格正確性與換裝；ASF 偏動畫管線 |
+| [[augusto-scarvalho-tare.tools.pxl\|tare.tools.pxl]] | 像素圖即程式碼 DSL | 確定性、不靠生成模型；ASF 走生成＋後處理 |
 | [[Leonxlnx-cinetic\|Cinetic]] | Coding Agent 動態設計 skill | 產出發表影片；ASF 產出遊戲精靈圖與地圖 |
 | [[google-gemini-demolab\|Gemini DemoLab]] | Gemini 團隊創意／前端 skills | 偏網站與研究視覺；ASF 偏遊戲資產管線 |
 | [[AI-video-generation]] 各家模型 | Kling、Veo、Seedance 等 | ASF 不自己訓練模型，而是把它們當路線並加上 QA 與打包 |
 
-← [[AI-Skills]] · [[generative-AI]] · [[AI-video-generation]] · [[Coding-Agent-CLI]] · [[Donchitos-Claude-Code-Game-Studios]]
+## 相關概念
+
+← [[ai-game-development|AI 遊戲開發]] · [[AI-Skills]] · [[generative-AI]] · [[AI-video-generation]] · [[Coding-Agent-CLI]] · [[Donchitos-Claude-Code-Game-Studios]]
 
 ## 來源
 
@@ -91,8 +96,8 @@ Use $video2dsprite to animate the approved Aria master: idle, walk, run, attack,
 | 項目 | 值 |
 |---|---|
 | **GitHub** | https://github.com/0x0funky/agent-sprite-forge |
-| **Stars** | ⭐7,415 |
+| **Stars** | ⭐15,576（2026-12-31 快照） |
 | **License** | MIT（僅涵蓋程式碼與文件，不含生成資產） |
 | **Language** | Python |
-| **最新版本** | v1.0.1（2026-12-25） |
+| **最新版本** | v1.2.1（2026-12-31 查詢） |
 | **收錄日期** | 2026-12-26 |

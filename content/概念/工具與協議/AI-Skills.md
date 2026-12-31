@@ -161,6 +161,8 @@ Skills 的跨平台支援是關鍵優勢。同一個 SKILL.md 可以在 Claude C
 
 ## 相關概念
 
+
+- [[ai-game-development|AI 遊戲開發]] — 遊戲開發領域的 skills（流程、2D／3D 美術、VFX、場景）總覽
 - [[mjmirza-app-store-compliance]] — 將行動應用上架規範整理為 playbook、掃描 guard 與 Coding Agent hooks。
 
 - [[AI-Skills]] — 用自然語言定義 AI 編碼助理的行為規範，Agent Skill 的核心載體

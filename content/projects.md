@@ -145,7 +145,7 @@ updated: 2026-12-28
 | [[microsoft-SkillOpt\|SkillOpt]] | ⭐1415 | AI Skills, Prompt Engineering, Agent Optimization | 2026-05-28 |
 | [[earendil-works-pi\|Pi Agent Harness]] | ⭐53931 | Coding Agent CLI, Agent Skills, Agent Runtime | 2026-05-26 |
 | [[manaflow-ai-cmux\|cmux]] | ⭐19020 | Coding Agent CLI, 終端機, AI Agent 通知 | 2026-05-26 |
-| [[Donchitos-Claude-Code-Game-Studios\|Claude Code Game Studios]] | ⭐20021 | Coding Agent, AI Skills, Game Dev, Multi-Agent | 2026-05-26 |
+| [[Donchitos-Claude-Code-Game-Studios\|Claude Code Game Studios]] | ⭐45,283 | Coding Agent, AI Skills, Game Dev, Multi-Agent | 2026-05-26 |
 | [[moeru-ai-airi\|AIRI]] | ⭐39726 | AI Agent, 自架平台, Computer-Use | 2026-05-26 |
 | [[multica-ai-multica\|Multica]] | ⭐31926 | AI Agent, Managed Agents, 多Agent協作 | 2026-05-24 |
 | [[mukul975-Anthropic-Cybersecurity-Skills\|Anthropic Cybersecurity Skills]] | ⭐7418 | AI Skills, 網安, Cybersecurity | 2026-05-24 |
@@ -317,10 +317,11 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[00vchannel-00GameDevs-VFX-Library\|00GameDevs VFX Library]] | ⭐315 | 109 個 three.js 程序化 3D 特效，零貼圖零 GLB，標示 GPU 負載等級，一行 CLI 安裝，讓 Web 遊戲招式與打擊特效更精緻；MIT | 2026-12-31 |
 | [[shinyobjectz-raea\|raea]] | ⭐7,802 | Agent-first 渲染引擎：Agent 寫 React／TypeScript，Rust＋Bevy 在本機 GPU 渲出影片、動態圖像、3D 與遊戲；`raea check` 自檢、Claude Code skill／plugin；FSL 授權 | 2026-12-30 |
 | [[kalil0321-reverse-api-engineer\|Reverse API Engineer]] | ⭐10,007 | 把網站變 API：人或 Agent 操作瀏覽器錄 HAR，Claude Code／Codex／OpenCode 等讀流量寫出型別化 client（10 種語言）＋CLI＋MCP，批次、成本上限、srt 沙箱、本機 isolated 模式 | 2026-12-25 |
 | [[hacksider-Deep-Live-Cam\|Deep-Live-Cam]] | ⭐100,663 | 單張照片即時換臉／一鍵影片 deepfake：insightface＋inswapper＋GFPGAN，Mouth Mask、多臉映射、CUDA／CoreML／DirectML；deepfake 詐騙與 eKYC 風險案例，非 LLM | 2026-12-23 |
-| [[google-GNM\|GNM]] | ⭐2,960 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
+| [[google-GNM\|GNM]] | ⭐11,742 | Google 開源 3D 參數化人體模型生態系：GNM Head（含眼球／牙齒／舌頭，NumPy／JAX／PyTorch／TF）＋GNM Prediction 單眼影像擬合 3D 網格；Apache-2.0、非 LLM | 2026-12-20 |
 | [[fastrepl-anarlog\|anarlog]] | ⭐10,571 | 本地優先開源 AI 會議筆記（Granola 替代）：免 Bot 擷取裝置音訊、Whisper 本地轉錄、SQLite、BYOK／Ollama 摘要、CLI＋MCP，2.0 改 GPUI 原生 UI | 2026-12-19 |
 | [[antoniaci-blackbird\|Blackbird]] | ⭐10,868 | username／email 反查 600+ 平台帳號的 OSINT CLI，WhatsMyName 站點庫、PDF／CSV 匯出、免費 AI 側寫；結果需人工核對 | 2026-12-14 |
 | [[XiaoYouChR-Ghost-Downloader-3\|Ghost Downloader 3]] | ⭐12,719 | 多協議、跨平台的下載工具，可支援知識素材蒐集但不是 LLM 框架。 | 2026-11-20 |
@@ -415,6 +416,9 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[toyxyz-Anime-Character-AI-Guide\|Anime Character AI Guide]] | ⭐476 | 寫給 Agent 的動漫角色 3D 建模規範＋Face Lab 離線擬合工具：擬合臉身→修拓撲→衣服頭髮，含面數預算與多角度驗收；MIT＋CC BY 4.0 | 2026-12-31 |
+| [[dominonotesexpert-pixel-summer-harbor\|Summer Harbor 像素水面實驗]] | ⭐56 | 6 層像素鎖定水面 shader 逐層拆解：焦散、量化小波、倒影、泡沫、四點浮力、航跡尾浪；WebGL2 互動實驗室＋C++ 參考渲染器；MIT | 2026-12-31 |
+| [[samioo-aureth-dusk-guide\|AURETH DUSK 3D 視覺懶人包]] | —（網頁指南） | Three.js 沙漠遊戲 v129 反推的繁中實戰說明書：17 種視覺效果 A/B 範例＋可複製 Prompt，含破壞、粒子、跟拍、物件池、固定步進做法；無公開 repo | 2026-12-31 |
 | [[openai-openai-cookbook\|OpenAI Cookbook]] | ⭐78,127 | OpenAI 官方 API 實戰食譜：Embeddings/RAG, Function Calling, Agents SDK, Evals, Realtime 語音, 微調 | 2026-12-15 |
 | [[XiaomingX-ai-money-maker-handbook\|AI 副業賺錢手冊]] | ⭐9,710 | 簡中 AI 副業點子與新創基本功文章合集；非 LLM 工具。 | 2026-12-10 |
 | [[Universidade-Livre-ciencia-da-computacao\|Universidade Livre CC]] | ⭐21,312 | 巴西葡語免費自學資工課綱，7 階段含 AI 與深度學習；非 LLM 框架。 | 2026-12-05 |
@@ -476,6 +480,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[xikhar-shadeland\|Shadeland]] | ⭐242 | 純 WebGL 2、零依賴零素材的手繪風熱帶島嶼地形編輯器：即時雕塑、植被擺放、復原存檔，筆觸紋理與海浪 shader 可當 Agent 參考實作；MIT | 2026-12-31 |
 | [[thisnick-agent-wechat\|Agent WeChat]] | ⭐3,549 | 開源非官方微信客戶端：Rust 直接實作協定（免官方 App／RPA），桌面、`wx` CLI、HTTP／WS API 與 OpenClaw 外掛共用一個 daemon；21 個 `wechat_*` Agent 工具、DM／群組白名單預設關閉；`wechat-protocol` 可編譯 wasm32，MIT，帳號有被限制風險 | 2026-12-29 |
 | [[HeyPuter-everything\|Everything（Puter）]] | ⭐14,515 | Puter 團隊「從零重寫全世界軟體並開源」monorepo：50+ 款瀏覽器即用 App（Office、Slack、Photoshop、AutoCAD、CRM、會計、POS 等替代品），每款可線上試用或 `npm run dev` 自架，MIT；非 LLM | 2026-12-28 |
 | [[Gamer92000-echo-dot-assist\|echo-dot-assist]] | ⭐3,766 | 舊 Amazon Echo 變本地 Home Assistant 語音衛星：保留 Amazon 麥克風前端與喚醒詞，C daemon 取代 Alexa（ESPHome／Wyoming），多機仲裁、簽章 OTA、防火牆斷雲；AI 寫成未稽核，非 LLM | 2026-12-26 |
@@ -585,8 +590,16 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[gamedev-skills-awesome-gamedev-agent-skills\|Awesome GameDev Agent Skills]] | ⭐19,714 | 82 個遊戲開發 skills 分 9 類、支援 12 個引擎（Godot／Unity／Unreal／Bevy／Phaser／three.js…），router 自動挑 skill；Game Loop 把一句點子做成可玩遊戲再試玩調手感；Apache-2.0 | 2026-12-31 |
+| [[arjun988-blender-skills\|Blender Skills]] | ⭐10,488 | 95 個 Blender 技術美術 skills，透過 Blender MCP 讓 Agent 完成建模、retopo、UV、LOD、碰撞體，匯出 Unity／Unreal／Godot game-ready 資產；MIT | 2026-12-31 |
+| [[cayden970207-nb3-pixel-craft\|NB3 Pixel Craft]] | ⭐2,293 | CC0 2-Bone IK 假人引導 Nano Banana 3，產出同比例同網格的真像素角色、寵物、道具與換裝紙娃娃，搭配程式蓋出晨昏夜三光可走場景；圖 CC0／程式 MIT | 2026-12-31 |
+| [[Sunghwan0112-spritecast\|SpriteCast]] | ⭐711 | Claude Code 外掛：3D 假人／Tripo 模型決定動作、相機角度與影子，圖片模型只照畫風重繪，產出 8 方向角色、道具、坐姿精靈圖並匯出 Godot／Unity／Phaser；MIT | 2026-12-31 |
+| [[Return7-T-hd2d-world-builder\|HD-2D 地圖工坊]] | ⭐583 | HD-2D 地圖 Skill：比較三種路線→米制規劃圖→可試走白模→GLB／Godot 工程，腳本檢查通行、視線與淨空後才做精模與燈光；MIT | 2026-12-31 |
+| [[augusto-scarvalho-tare.tools.pxl\|pxl（tare.tools.pxl）]] | ⭐278 | 像素藝術即程式碼：JS DSL 確定性畫 2D 與 3D→像素圖，文字讀回畫面、自動檢查與局部修改，匯出精靈表／Aseprite／Tiled／Godot SpriteFrames；MIT | 2026-12-31 |
+| [[seraseraqqq-vfxsmith-skill\|VfxSmith Skill]] | ⭐39 | 零 dither 程序化像素 VFX＋3D→像素 IK 骨架綁定，特效與角色招式同步，可拆動靜分離 2.5D／橫捲場景並腳本檢查；MIT（遠端 MCP 素材另付費） | 2026-12-31 |
+| [[WhiteTowerAI-ohmygame-skills\|OhMyGame Skills]] | ⭐28 | OhMyGame 官方 72 個遊戲製作 skills＋簽章市集（美術、引擎、手感、QA、發行）；pixel-liquid-gif 不耗 AI 額度程序產生 100 款 64×64 像素液體動畫；Apache-2.0 | 2026-12-31 |
 | [[sergebulaev-linkedin-skills\|LinkedIn Skills]] | ⭐7,284 | 12 個 LinkedIn 行銷 skills：Story Bank 語氣、20 種 hook 寫貼文、留言／回覆串、Humanizer 去 AI 味＋rubric 學習、7 天內容計畫、檔案優化；先草稿後核准，Apify 選配讀資料；Claude Code／Codex／claude.ai／OpenClaw／Hermes，MIT | 2026-12-27 |
-| [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]] | ⭐7,415 | 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環／色鎖→Godot／Aseprite／網頁匯出；v1.0 產出瀏覽器可玩 HD-2D Boss 戰、橫捲與活地圖；Claude Code／Codex／Grok／Antigravity | 2026-12-26 |
+| [[0x0funky-agent-sprite-forge\|Agent Sprite Forge]] | ⭐15,576 | 2D 遊戲美術 skills：定稿圖→每動作圖生影片→確定性 QA／去背／循環／色鎖→Godot／Aseprite／網頁匯出；v1.0 產出瀏覽器可玩 HD-2D Boss 戰、橫捲與活地圖；Claude Code／Codex／Grok／Antigravity | 2026-12-26 |
 | [[google-gemini-demolab\|Gemini DemoLab]] | ⭐9,396 | Google Gemini 團隊做 demo 用的 skills：deep-research 平行子 Agent 研究、gemini-frontend-design、nano-banana-parallax 4K 視差網站、research-visuals 研究圖表，附盲測勝率；Claude Code／Codex／Cursor／Antigravity | 2026-12-25 |
 | [[Leonxlnx-cinetic\|Cinetic]] | ⭐4,026 | Coding Agent 動態設計 skill：從 brief 寫腳本、做動畫、配樂剪輯並檢查匯出，交付發表影片＋可改原始碼；Codex／Claude Code plugin | 2026-12-19 |
 | [[google-gemini-gemini-skills\|Gemini Skills]] | ⭐5,957 | Google Gemini 官方 Agent Skills：6 個 skill 覆寫訓練資料中的過期模型與 API 寫法（Interactions API、Live、Embedding RAG、Genie 4），支援 Claude Code／Codex／Cursor／Antigravity。 | 2026-12-18 |
@@ -677,6 +690,8 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[mrdoob-three.js\|three.js]] | ⭐123,629 | 最主流 JavaScript 3D 函式庫，WebGL／WebGPU 渲染器、TSL shader、addons 載入器與控制器；Agent 做瀏覽器 3D 遊戲最常用的底層；MIT | 2026-12-31 |
+| [[pmndrs-react-three-fiber\|React Three Fiber]] | ⭐34,825 | three.js 的 React renderer，用 JSX 宣告 3D 場景，搭配 drei、rapier 物理、postprocessing；React 專案做 Web 3D 遊戲主流堆疊；MIT | 2026-12-31 |
 | [[yushui2022-Moltskin-Browser\|Moltskin Browser]] | ⭐1,162 | 開源反偵測指紋瀏覽器：Chromium 159＋10 個 C++ patch，每視窗獨立指紋／Cookie／代理、代理池與時區語系對齊、AdsPower／BitBrowser 相容；71 工具 MCP＋CLI＋Skill 給 Claude Code／Codex／Playwright 用，本地優先、MIT | 2026-12-28 |
 | [[future-agi-future-agi\|Future AGI]] | ⭐6,484 | 開源自架「自我改進 Agent」平台：OTel Tracing 50+ 框架 → 130+ eval／Agent-as-a-judge → 擬真使用者測試世界 → Epoch 自動修正 → Go 寫 OpenAI 相容 Gateway＋Guardrails；核心 Apache-2.0、`ee/` 企業授權，自架預設遙測 | 2026-12-27 |
 | [[google-or-tools\|OR-Tools]] | ⭐15,320 | Google 組合最佳化套件：CP-SAT 約束求解、Glop／PDLP 線性規劃、MathOpt 包裝 MIP 求解器、TSP／VRP 路由、背包／裝箱、圖論流演算法；C++＋Python／Java／C#，Apache-2.0；非 LLM，可當 Agent 建模後的確定性求解器 | 2026-12-27 |
