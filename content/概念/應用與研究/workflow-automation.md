@@ -29,6 +29,8 @@ language: zh-TW
 
 ## 各框架的做法
 
+- **Hatchet** → 程式碼優先的任務編排引擎，以 Postgres 持久化佇列與執行歷史，提供 cron、DAG、durable tasks、限流與公平排程，適合讓 AI Agent 長任務可重試、可觀測。詳見 [[hatchet-dev-hatchet]]。
+
 - **Horizon** → 用 profiles 驅動多來源篩選、去重與補充背景的中英文 AI 新聞簡報工具。 詳見 [[Thysrael-Horizon]]。
 
 - [[Usagi-org-ai-goofish-monitor]] — Playwright 搭配多模態 AI，定時監控閒魚商品並推送符合條件的結果。
@@ -78,6 +80,7 @@ language: zh-TW
 
 ## 相關概念
 
+- [[hatchet-dev-hatchet\|Hatchet]] — Durable execution 與任務佇列底層，讓工作流步驟可靠重試
 - [[AI-Agent\|AI Agent]] — Agent 編排是工作流自動化的 AI 進化形式
 - [[MCP]] — 讓 Agent 透過標準協議控制工作流
 - [[self-hosted\|自架 AI 平台]] — 提供工作流運行環境

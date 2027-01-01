@@ -185,6 +185,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[hatchet-dev-hatchet\|Hatchet]] | ⭐8,765 | Go 寫、以 Postgres 為持久層的背景任務／AI Agent／durable workflow 編排引擎：佇列、重試、cron、DAG、durable tasks、動態限流與公平排程、OTel 監控；Python／TS／Go／Ruby SDK，可替代 Temporal、Celery；MIT | 2027-01-01 |
 | [[Tencent-LoopForge\|LoopForge]] | ⭐914 | 自架 Coding Agent 交付工作台、SOP、腳本與人工核准；限可信團隊。 | 2026-11-15 |
 | [[ranxianglei-billion-context\|billion-context]] | ⭐4,615 | 增量上下文壓縮、還原、代理與宿主整合；授權含產品署名附加條款 | 2026-11-08 |
 | [[Orkas-AI-Orkas\|Orkas]] | ⭐6,217 | 桌面 Commander、多 Agent、CLI 協作、專案與排程 | 2026-11-01 |
@@ -258,6 +259,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[OpenBMB-MiniCPM-o\|MiniCPM-o／MiniCPM-V]] | ⭐28,048 | 清華 THUNLP＋面壁智能端側多模態模型：MiniCPM-o 5.5（35B-A3B MoE）原生全雙工全模態，邊看邊聽邊說並呼叫工具、可委派背景 Agent；M4 iPad 即時執行，vLLM／SGLang／llama.cpp-omni；另含 MiniCPM-V 4.7；Apache-2.0 | 2027-01-01 |
 | [[physicsdolphin-nv-uefi-unlocker\|nv-uefi-unlocker]] | ⭐5,890 | Rust UEFI 預驅動工具：開機前解除 GeForce RTX 20／30／40 FP32 累加張量半速限制（FP16／BF16／TF32／FP8 約 1.5–2×），另可開核、ReBAR；免刷 VBIOS、斷電還原，利於本地生圖與 LLM prefill | 2026-12-31 |
 | [[NVIDIA-warp\|NVIDIA Warp]] | ⭐8,081 | NVIDIA Python GPU 運算框架：`@wp.kernel` JIT 編譯成 CPU／CUDA kernel，可微分模擬、Mesh／BVH、FEM、tile 程式設計，與 PyTorch／JAX／Paddle 互通；機器人與物理 AI 的模擬底層，Apache-2.0，非 LLM | 2026-12-28 |
 | [[NVIDIA-physicsnemo\|PhysicsNeMo]] | ⭐3,824 | NVIDIA PyTorch 物理 AI／SciML 框架：FNO、MeshGraphNet、Transolver、GraphCast 代理模型＋CFD／氣象／結構食譜，ShardTensor 多 GPU；非 LLM | 2026-12-19 |

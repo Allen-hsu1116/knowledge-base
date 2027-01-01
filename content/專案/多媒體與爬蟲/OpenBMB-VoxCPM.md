@@ -2,7 +2,7 @@
 title: VoxCPM
 slug: OpenBMB-VoxCPM
 created: 2026-06-20
-updated: 2026-06-20
+updated: 2027-01-01
 stars: 31007
 language: Python
 topics:
@@ -135,13 +135,14 @@ curl http://localhost:8000/v1/audio/speech \
 | CosyVoice3 | 1.5B | ❌ | 2.02% | 71.8% | 阿里閉源 |
 | F5-TTS | 0.3B | ✅ | 2.00% | 67.0% | 輕量級 |
 | ElevenLabs | — | ❌ | — | — | 商業服務，多語言 WER 領先 |
+| [[OpenBMB-MiniCPM-o\|MiniCPM-o 5.5]] | 35B-A3B | ✅ | — | — | 同團隊全雙工全模態模型，語音只是其中一環 |
 
 **關鍵差異**：VoxCPM2 在開源 TTS 中 SIM（音色相似度）領先，30 語言 + Voice Design + 完全商用免費是最大賣點。
 
 ## 相關概念
 
 
-← [[generative-AI]] · [[AI-Agent]] · [[模型推論與部署]] · [[llm-internals]]
+← [[generative-AI]] · [[AI-Agent]] · [[模型推論與部署]] · [[llm-internals]] · [[OpenBMB-MiniCPM-o]]
 
 ## 來源
 
