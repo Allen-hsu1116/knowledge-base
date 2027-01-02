@@ -2,10 +2,17 @@
 title: 整理記錄
 slug: log
 created: 2026-06-13
-updated: 2026-12-28
+updated: 2027-01-02
 stars: —
 language: zh-TW
 ---
+
+## 2027-01-02（每日 LLM 熱門專案搜尋）
+
+- 新增 [[t8y2-motty]]：Agent 框架與工具（原生 SSH 客戶端＋AI 助理＋MCP）。
+- 新增 [[huggingface-speech-to-speech]]：多媒體與爬蟲（全本地語音 Agent 管線）。
+- 新增 [[LadybirdBrowser-ladybird]]、[[DavidHDev-react-bits]]、[[google-osv-scanner]]：基礎設施（獨立瀏覽器、React 動畫元件庫、依賴漏洞掃描，皆非 LLM 核心）。
+- 保存五份 README 與 metadata；建立十段專案頁，回頭更新 語音辨識、MCP、frontend-design 概念頁與 Trivy、Codex Security、Lightpanda、Desktop Commander MCP、VibeVoice 專案頁；未新建概念。
 
 ## 2026-12-28（每日 LLM 熱門專案搜尋）
 

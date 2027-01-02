@@ -82,7 +82,7 @@ Desktop Commander MCP 是目前功能最全面的本地 MCP Server 之一，同�
 ## 相關概念
 
 
-← [[MCP]] · [[AI-Agent]] · [[sandbox]] · [[code-intelligence]] · [[Coding-Agent-CLI]]
+← [[MCP]] · [[AI-Agent]] · [[sandbox]] · [[code-intelligence]] · [[Coding-Agent-CLI]] · [[t8y2-motty]]
 
 ## 來源
 

@@ -78,7 +78,7 @@ cs scans show
 
 ## 相關概念
 
-← [[AI-Agent]] · [[Coding-Agent-CLI]] · [[pentesting]]
+← [[AI-Agent]] · [[Coding-Agent-CLI]] · [[pentesting]] · [[google-osv-scanner]]
 
 ## 來源
 

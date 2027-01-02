@@ -166,6 +166,8 @@ MCP 採用沙盒化安全設計——Server 端控制存取權限，Client 端�
 - [[zed-industries-zed]] — 以 Rust 打造的多人協作編輯器，整合原生 Agent、ACP 外部 Agent 與終端工作流程。
 - [[hindsightai-hindsight]] — 每個記憶庫內建 MCP 端點，把 retain／recall／reflect 暴露為工具。
 - [[langbot-app-LangBot]] — IM 機器人平台，插件系統支援 MCP 工具。
+- [[t8y2-motty]] — 原生 SSH 客戶端，內建 HTTP／stdio MCP 讓 Agent 操作已授權主機。
+- [[DavidHDev-react-bits]] — React 動畫元件庫，透過 shadcn MCP 讓 Coding Agent 搜尋安裝元件。
 
 ## 來源
 - MCP 官方規範與相關原始資料

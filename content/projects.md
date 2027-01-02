@@ -4,7 +4,7 @@ slug: projects
 language: zh-TW
 stars: —
 created: 2025-06-07
-updated: 2026-12-28
+updated: 2027-01-02
 ---
 
 # 專案索引
@@ -17,6 +17,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[t8y2-motty\|Motty]] | ⭐6,910 | Go 原生桌面 SSH 客戶端（無 webview）：終端、SFTP、端口轉發、VNC／RDP、資源監控＋AI 助理 Ask／Agent 模式（機密遮蔽、風險核准閘門）；可選 HTTP／stdio MCP 讓外部 Agent 操作已授權主機，Docker 瀏覽器版；Apache-2.0 | 2027-01-02 |
 | [[lusor-ai-lusor\|Lusor]] | ⭐1,752 | 把 AI Agent 帶到真實 iPhone／Android：確定性 `phone.*` 腳本＋世代式 `{ ref, seq }` 快照（StaleRefError），畫面變了交給 Pi Agent 接手；`scrape`／`crawl` App 畫面成 Markdown、Kits＋App Skills、遠端 MCP；本地 CLI 免帳號，雲端手機／Vault／SIM 簡訊另付費，MIT 為主 | 2026-12-28 |
 | [[anthropics-claude-code-action\|Claude Code Action]] | ⭐11,021 | Anthropic 官方 GitHub Action：PR／Issue 留言 @claude、指派或貼標籤即在自家 runner 跑 Claude Code，回答問題、Code Review、實作並開分支；`prompt` 跑排程自動化、結構化 JSON 輸出、plugins／MCP，支援 API／OAuth／OIDC、Bedrock、Vertex、Foundry，MIT | 2026-12-27 |
 | [[agegr-pi-web\|Pi Web]] | ⭐9,304 | pi coding agent 的本地瀏覽器 UI：共用 `~/.pi/agent` session 與設定，專案分組續聊、兩種分支、`#` 跨對話引用、Git diff／worktree／多格式預覽、網頁管理模型與 skills；npm／Mac／Windows／Docker，繁中介面，MIT | 2026-12-27 |
@@ -319,6 +320,7 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[huggingface-speech-to-speech\|Speech To Speech]] | ⭐14,762 | Hugging Face 全本地語音 Agent：Silero VAD → Parakeet TDT → Qwen3.5-4B → Qwen3-TTS，每段可換；OpenAI Realtime 協定伺服器（WS／WebRTC）、tool call、LLM Proxy、Reachy Mini 生產使用；Apache-2.0 | 2027-01-02 |
 | [[00vchannel-00GameDevs-VFX-Library\|00GameDevs VFX Library]] | ⭐315 | 109 個 three.js 程序化 3D 特效，零貼圖零 GLB，標示 GPU 負載等級，一行 CLI 安裝，讓 Web 遊戲招式與打擊特效更精緻；MIT | 2026-12-31 |
 | [[shinyobjectz-raea\|raea]] | ⭐7,802 | Agent-first 渲染引擎：Agent 寫 React／TypeScript，Rust＋Bevy 在本機 GPU 渲出影片、動態圖像、3D 與遊戲；`raea check` 自檢、Claude Code skill／plugin；FSL 授權 | 2026-12-30 |
 | [[kalil0321-reverse-api-engineer\|Reverse API Engineer]] | ⭐10,007 | 把網站變 API：人或 Agent 操作瀏覽器錄 HAR，Claude Code／Codex／OpenCode 等讀流量寫出型別化 client（10 種語言）＋CLI＋MCP，批次、成本上限、srt 沙箱、本機 isolated 模式 | 2026-12-25 |
@@ -692,6 +694,9 @@ updated: 2026-12-28
 
 | 專案 | Stars | 概念 | 收錄日期 |
 |------|-------|------|----------|
+| [[LadybirdBrowser-ladybird\|Ladybird]] | ⭐73,625 | 真正獨立的瀏覽器：不基於 Chromium／WebKit／Gecko，自製 LibWeb／LibJS／Wasm／TLS，多程序沙箱；alpha 版可下載，非營利開發；BSD-2-Clause，非 LLM | 2027-01-02 |
+| [[DavidHDev-react-bits\|React Bits]] | ⭐56,709 | 220+ React／Next.js 動畫元件與 shader 背景，JS／TS × CSS／Tailwind 四口味；shadcn registry＋MCP 讓 Coding Agent 直接安裝，附 5 個創意工具；MIT + Commons Clause（不可轉售元件） | 2027-01-02 |
+| [[google-osv-scanner\|OSV-Scanner]] | ⭐12,635 | Google 官方 OSV.dev 漏洞掃描 CLI：lockfile／容器映像／OS 套件／vendored C/C++，呼叫分析降誤報、授權掃描、離線模式、Guided Remediation 升版；Agent 改依賴後的供應鏈閘門；Apache-2.0，非 LLM | 2027-01-02 |
 | [[mrdoob-three.js\|three.js]] | ⭐123,629 | 最主流 JavaScript 3D 函式庫，WebGL／WebGPU 渲染器、TSL shader、addons 載入器與控制器；Agent 做瀏覽器 3D 遊戲最常用的底層；MIT | 2026-12-31 |
 | [[pmndrs-react-three-fiber\|React Three Fiber]] | ⭐34,825 | three.js 的 React renderer，用 JSX 宣告 3D 場景，搭配 drei、rapier 物理、postprocessing；React 專案做 Web 3D 遊戲主流堆疊；MIT | 2026-12-31 |
 | [[yushui2022-Moltskin-Browser\|Moltskin Browser]] | ⭐1,162 | 開源反偵測指紋瀏覽器：Chromium 159＋10 個 C++ patch，每視窗獨立指紋／Cookie／代理、代理池與時區語系對齊、AdsPower／BitBrowser 相容；71 工具 MCP＋CLI＋Skill 給 Claude Code／Codex／Playwright 用，本地優先、MIT | 2026-12-28 |

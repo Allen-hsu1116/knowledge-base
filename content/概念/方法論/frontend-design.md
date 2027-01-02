@@ -83,6 +83,7 @@ language: zh-TW
 - [[angular-angular]] — 以 TypeScript 為主的 Web 應用開發平台，提供元件、CLI 與完整工具生態。
 
 - [[rails-rails]] — 以 MVC 組織資料庫驅動 Web 應用的 Ruby 全端框架。
+- [[DavidHDev-react-bits]] — React 動畫元件庫，透過 shadcn MCP 讓 Coding Agent 搜尋安裝元件。
 
 ## 來源
 

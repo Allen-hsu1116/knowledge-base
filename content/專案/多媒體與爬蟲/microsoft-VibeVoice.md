@@ -74,7 +74,7 @@ ASR Playground 線上試玩：<https://aka.ms/vibevoice-asr>
 
 ## 相關概念
 
-← [[Whisper]] · [[OpenBMB-VoxCPM]] · [[語音辨識]] · [[OpenMOSS-MOSS-TTS]]
+← [[Whisper]] · [[OpenBMB-VoxCPM]] · [[語音辨識]] · [[OpenMOSS-MOSS-TTS]] · [[huggingface-speech-to-speech]]
 
 ## 來源
 

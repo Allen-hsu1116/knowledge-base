@@ -77,7 +77,7 @@ lightpanda run session.js
 
 ## 相關概念
 
-← [[AI-Agent]] · [[MCP]] · [[computer-use-agent]]
+← [[AI-Agent]] · [[MCP]] · [[computer-use-agent]] · [[LadybirdBrowser-ladybird]]
 
 ## 來源
 

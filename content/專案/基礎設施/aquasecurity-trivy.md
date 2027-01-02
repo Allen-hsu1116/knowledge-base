@@ -81,13 +81,14 @@ trivy k8s --report summary cluster
 |------|---------|------|------|
 | **Trivy** | 映像、FS、Git、VM、K8s；CVE／IaC／secret／授權／SBOM | 開源 CLI | 一站式 DevSecOps 掃描器 |
 | Grype + Syft | 弱點（Grype）＋SBOM（Syft） | 開源 CLI | Anchore 的拆分式組合 |
+| [[google-osv-scanner\|OSV-Scanner]] | lockfile、容器映像、OS 套件、vendored C/C++；授權 | 開源 CLI（Google） | OSV.dev 開放資料、呼叫分析降誤報、Guided Remediation |
 | Docker Scout | 映像弱點與 SBOM | Docker 內建服務 | Docker 生態整合 |
 | [[goharbor-harbor\|Harbor]] | 倉庫層掃描（內建 Trivy） | 自架映像倉庫 | 存放＋掃描＋簽章 |
 | [[openai-codex-security\|Codex Security]] | 程式碼安全發現與修補 | LLM 驅動 CLI／SDK | AI 找漏洞＋驗證＋修補 |
 
 此比較為依各專案公開說明整理的編輯分析，非實測。Trivy 屬「規則／資料庫比對」的確定性掃描，結果可重現；[[openai-codex-security\|Codex Security]] 這類 LLM 驅動工具擅長找邏輯漏洞但結果需驗證。兩者適合互補：Trivy 守住已知 CVE 與設定錯誤，LLM 工具處理需要推理的問題。
 
-← [[pentesting]] · [[goharbor-harbor]] · [[self-hosted]] · [[Infisical-infisical]] · [[openai-codex-security]]
+← [[pentesting]] · [[goharbor-harbor]] · [[self-hosted]] · [[Infisical-infisical]] · [[openai-codex-security]] · [[google-osv-scanner]]
 
 ## 來源
 
